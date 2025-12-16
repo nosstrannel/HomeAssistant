@@ -1,0 +1,179 @@
+Fatal Python error: Segmentation fault
+
+Thread 0x00007f4d95a0bb30 (most recent call first):
+  <no Python frame>
+
+Thread 0x00007f4d7f47fb30 (most recent call first):
+  File "/usr/local/lib/python3.13/concurrent/futures/thread.py", line 90 in _worker
+  File "/usr/src/homeassistant/homeassistant/components/recorder/executor.py", line 22 in _worker_with_shutdown_hook
+  File "/usr/local/lib/python3.13/threading.py", line 994 in run
+  File "/usr/local/lib/python3.13/threading.py", line 1043 in _bootstrap_inner
+  File "/usr/local/lib/python3.13/threading.py", line 1014 in _bootstrap
+
+Thread 0x00007f4d896cfb30 (most recent call first):
+  File "/usr/local/lib/python3.13/concurrent/futures/thread.py", line 90 in _worker
+  File "/usr/src/homeassistant/homeassistant/components/recorder/executor.py", line 22 in _worker_with_shutdown_hook
+  File "/usr/local/lib/python3.13/threading.py", line 994 in run
+  File "/usr/local/lib/python3.13/threading.py", line 1043 in _bootstrap_inner
+  File "/usr/local/lib/python3.13/threading.py", line 1014 in _bootstrap
+
+Thread 0x00007f4d8eb6fb30 (most recent call first):
+  <no Python frame>
+
+Thread 0x00007f4d943a9b30 (most recent call first):
+  File "/usr/local/lib/python3.13/concurrent/futures/thread.py", line 90 in _worker
+  File "/usr/src/homeassistant/homeassistant/components/recorder/executor.py", line 22 in _worker_with_shutdown_hook
+  File "/usr/local/lib/python3.13/threading.py", line 994 in run
+  File "/usr/local/lib/python3.13/threading.py", line 1043 in _bootstrap_inner
+  File "/usr/local/lib/python3.13/threading.py", line 1014 in _bootstrap
+
+Thread 0x00007f4d947dcb30 (most recent call first):
+  File "/usr/local/lib/python3.13/selectors.py", line 452 in select
+  File "/usr/local/lib/python3.13/site-packages/pychromecast/socket_client.py", line 582 in _run_once
+  File "/usr/local/lib/python3.13/site-packages/pychromecast/socket_client.py", line 548 in run
+  File "/usr/local/lib/python3.13/threading.py", line 1043 in _bootstrap_inner
+  File "/usr/local/lib/python3.13/threading.py", line 1014 in _bootstrap
+
+Thread 0x00007f4d9490fb30 (most recent call first):
+  File "/usr/local/lib/python3.13/selectors.py", line 452 in select
+  File "/usr/local/lib/python3.13/site-packages/pychromecast/socket_client.py", line 582 in _run_once
+  File "/usr/local/lib/python3.13/site-packages/pychromecast/socket_client.py", line 548 in run
+  File "/usr/local/lib/python3.13/threading.py", line 1043 in _bootstrap_inner
+  File "/usr/local/lib/python3.13/threading.py", line 1014 in _bootstrap
+
+Thread 0x00007f4d9524eb30 (most recent call first):
+  File "/usr/src/homeassistant/homeassistant/util/loop.py", line 201 in protected_loop_func
+  File "/usr/local/lib/python3.13/site-packages/pychromecast/socket_client.py", line 437 in initialize_connection
+  File "/usr/local/lib/python3.13/site-packages/pychromecast/socket_client.py", line 690 in _check_connection
+  File "/usr/local/lib/python3.13/site-packages/pychromecast/socket_client.py", line 568 in _run_once
+  File "/usr/local/lib/python3.13/site-packages/pychromecast/socket_client.py", line 548 in run
+  File "/usr/local/lib/python3.13/threading.py", line 1043 in _bootstrap_inner
+  File "/usr/local/lib/python3.13/threading.py", line 1014 in _bootstrap
+
+Thread 0x00007f4d95585b30 (most recent call first):
+  File "/usr/local/lib/python3.13/threading.py", line 363 in wait
+  File "/usr/local/lib/python3.13/threading.py", line 659 in wait
+  File "/usr/local/lib/python3.13/site-packages/pychromecast/discovery.py", line 341 in run
+  File "/usr/local/lib/python3.13/threading.py", line 1043 in _bootstrap_inner
+  File "/usr/local/lib/python3.13/threading.py", line 1014 in _bootstrap
+
+Thread 0x00007f4d956b8b30 (most recent call first):
+  File "/usr/local/lib/python3.13/threading.py", line 1043 in _bootstrap_inner
+  File "/usr/local/lib/python3.13/threading.py", line 1014 in _bootstrap
+
+Thread 0x00007f4dbc240b38 (most recent call first):
+  <no Python frame>
+
+Thread 0x00007f4db2d5fb38 (most recent call first):
+  File "/usr/local/lib/python3.13/site-packages/pycares/__init__.py", line 348 in _run_safe_shutdown_loop
+  File "/usr/local/lib/python3.13/threading.py", line 994 in run
+  File "/usr/local/lib/python3.13/threading.py", line 1043 in _bootstrap_inner
+  File "/usr/local/lib/python3.13/threading.py", line 1014 in _bootstrap
+
+Thread 0x00007f4db386fb38 (most recent call first):
+  File "/usr/local/lib/python3.13/site-packages/sqlalchemy/engine/default.py", line 943 in do_execute
+  File "/usr/local/lib/python3.13/site-packages/sqlalchemy/engine/base.py", line 1963 in _exec_single_context
+  File "/usr/local/lib/python3.13/site-packages/sqlalchemy/engine/base.py", line 1842 in _execute_context
+  File "/usr/local/lib/python3.13/site-packages/sqlalchemy/engine/base.py", line 1637 in _execute_clauseelement
+  File "/usr/local/lib/python3.13/site-packages/sqlalchemy/sql/lambdas.py", line 594 in _execute_on_connection
+  File "/usr/local/lib/python3.13/site-packages/sqlalchemy/engine/base.py", line 1415 in execute
+  File "/usr/src/homeassistant/homeassistant/components/recorder/util.py", line 191 in execute_stmt_lambda_element
+  File "/usr/src/homeassistant/homeassistant/components/recorder/table_managers/state_attributes.py", line 110 in _load_from_hashes
+  File "/usr/src/homeassistant/homeassistant/components/recorder/table_managers/state_attributes.py", line 97 in get_many
+  File "/usr/src/homeassistant/homeassistant/components/recorder/table_managers/state_attributes.py", line 76 in get
+  File "/usr/src/homeassistant/homeassistant/components/recorder/core.py", line 1166 in _process_state_changed_event_into_session
+  File "/usr/src/homeassistant/homeassistant/components/recorder/core.py", line 1046 in _process_one_event
+  File "/usr/src/homeassistant/homeassistant/components/recorder/core.py", line 899 in _process_one_task_or_event_or_recover
+  File "/usr/src/homeassistant/homeassistant/components/recorder/core.py", line 887 in _guarded_process_one_task_or_event_or_recover
+  File "/usr/src/homeassistant/homeassistant/components/recorder/core.py", line 853 in _run_event_loop
+  File "/usr/src/homeassistant/homeassistant/components/recorder/core.py", line 812 in _run
+  File "/usr/src/homeassistant/homeassistant/components/recorder/core.py", line 690 in run
+  File "/usr/local/lib/python3.13/threading.py", line 1043 in _bootstrap_inner
+  File "/usr/local/lib/python3.13/threading.py", line 1014 in _bootstrap
+
+Thread 0x00007f4db4c7bb38 (most recent call first):
+  File "/usr/local/lib/python3.13/concurrent/futures/thread.py", line 90 in _worker
+  File "/usr/local/lib/python3.13/threading.py", line 994 in run
+  File "/usr/local/lib/python3.13/threading.py", line 1043 in _bootstrap_inner
+  File "/usr/local/lib/python3.13/threading.py", line 1014 in _bootstrap
+
+Thread 0x00007f4db4d7fb38 (most recent call first):
+  File "/usr/local/lib/python3.13/concurrent/futures/thread.py", line 90 in _worker
+  File "/usr/local/lib/python3.13/threading.py", line 994 in run
+  File "/usr/local/lib/python3.13/threading.py", line 1043 in _bootstrap_inner
+  File "/usr/local/lib/python3.13/threading.py", line 1014 in _bootstrap
+
+Thread 0x00007f4db91fbb38 (most recent call first):
+  File "/usr/local/lib/python3.13/concurrent/futures/thread.py", line 90 in _worker
+  File "/usr/local/lib/python3.13/threading.py", line 994 in run
+  File "/usr/local/lib/python3.13/threading.py", line 1043 in _bootstrap_inner
+  File "/usr/local/lib/python3.13/threading.py", line 1014 in _bootstrap
+
+Thread 0x00007f4db92ffb38 (most recent call first):
+  File "/usr/local/lib/python3.13/concurrent/futures/thread.py", line 90 in _worker
+  File "/usr/local/lib/python3.13/threading.py", line 994 in run
+  File "/usr/local/lib/python3.13/threading.py", line 1043 in _bootstrap_inner
+  File "/usr/local/lib/python3.13/threading.py", line 1014 in _bootstrap
+
+Thread 0x00007f4db9bffb38 (most recent call first):
+  File "/usr/local/lib/python3.13/concurrent/futures/thread.py", line 90 in _worker
+  File "/usr/local/lib/python3.13/threading.py", line 994 in run
+  File "/usr/local/lib/python3.13/threading.py", line 1043 in _bootstrap_inner
+  File "/usr/local/lib/python3.13/threading.py", line 1014 in _bootstrap
+
+Thread 0x00007f4dba1ffb38 (most recent call first):
+  File "/usr/local/lib/python3.13/concurrent/futures/thread.py", line 90 in _worker
+  File "/usr/local/lib/python3.13/threading.py", line 994 in run
+  File "/usr/local/lib/python3.13/threading.py", line 1043 in _bootstrap_inner
+  File "/usr/local/lib/python3.13/threading.py", line 1014 in _bootstrap
+
+Thread 0x00007f4dba7ffb38 (most recent call first):
+  File "/usr/local/lib/python3.13/concurrent/futures/thread.py", line 90 in _worker
+  File "/usr/local/lib/python3.13/threading.py", line 994 in run
+  File "/usr/local/lib/python3.13/threading.py", line 1043 in _bootstrap_inner
+  File "/usr/local/lib/python3.13/threading.py", line 1014 in _bootstrap
+
+Thread 0x00007f4dbadfbb38 (most recent call first):
+  File "/usr/local/lib/python3.13/concurrent/futures/thread.py", line 90 in _worker
+  File "/usr/local/lib/python3.13/threading.py", line 994 in run
+  File "/usr/local/lib/python3.13/threading.py", line 1043 in _bootstrap_inner
+  File "/usr/local/lib/python3.13/threading.py", line 1014 in _bootstrap
+
+Thread 0x00007f4dbaeffb38 (most recent call first):
+  File "/usr/local/lib/python3.13/concurrent/futures/thread.py", line 90 in _worker
+  File "/usr/local/lib/python3.13/threading.py", line 994 in run
+  File "/usr/local/lib/python3.13/threading.py", line 1043 in _bootstrap_inner
+  File "/usr/local/lib/python3.13/threading.py", line 1014 in _bootstrap
+
+Thread 0x00007f4dbcb7fb38 (most recent call first):
+  File "/usr/local/lib/python3.13/concurrent/futures/thread.py", line 90 in _worker
+  File "/usr/local/lib/python3.13/threading.py", line 994 in run
+  File "/usr/local/lib/python3.13/threading.py", line 1043 in _bootstrap_inner
+  File "/usr/local/lib/python3.13/threading.py", line 1014 in _bootstrap
+
+Thread 0x00007f4dbdd5cb38 (most recent call first):
+  File "/usr/local/lib/python3.13/logging/handlers.py", line 1539 in dequeue
+  File "/usr/local/lib/python3.13/logging/handlers.py", line 1593 in _monitor
+  File "/usr/local/lib/python3.13/threading.py", line 994 in run
+  File "/usr/local/lib/python3.13/threading.py", line 1043 in _bootstrap_inner
+  File "/usr/local/lib/python3.13/threading.py", line 1014 in _bootstrap
+
+Thread 0x00007f4dbde84b38 (most recent call first):
+  File "/usr/local/lib/python3.13/concurrent/futures/thread.py", line 90 in _worker
+  File "/usr/local/lib/python3.13/threading.py", line 994 in run
+  File "/usr/local/lib/python3.13/threading.py", line 1043 in _bootstrap_inner
+  File "/usr/local/lib/python3.13/threading.py", line 1014 in _bootstrap
+
+Current thread 0x00007f4dc8d73b28 (most recent call first):
+  File "/usr/local/lib/python3.13/asyncio/selector_events.py", line 1234 in _read_ready
+  File "/usr/local/lib/python3.13/asyncio/events.py", line 89 in _run
+  File "/usr/local/lib/python3.13/asyncio/base_events.py", line 2050 in _run_once
+  File "/usr/local/lib/python3.13/asyncio/base_events.py", line 683 in run_forever
+  File "/usr/local/lib/python3.13/asyncio/base_events.py", line 712 in run_until_complete
+  File "/usr/src/homeassistant/homeassistant/runner.py", line 271 in run
+  File "/usr/src/homeassistant/homeassistant/__main__.py", line 215 in main
+  File "/usr/src/homeassistant/homeassistant/__main__.py", line 229 in <module>
+  File "<frozen runpy>", line 88 in _run_code
+  File "<frozen runpy>", line 198 in _run_module_as_main
+
+Extension modules: _cffi_backend, ciso8601, yaml._yaml, propcache._helpers_c, ulid_transform._ulid_impl, multidict._multidict, yarl._quoting_c, markupsafe._speedups, _brotli, aiohttp._http_writer, aiohttp._http_parser, aiohttp._websocket.mask, aiohttp._websocket.reader_c, frozenlist._frozenlist, annotatedyaml.reference, annotatedyaml.constructors, _awscrt, charset_normalizer.md, simplejson._speedups, requests.packages.charset_normalizer.md, requests.packages.chardet.md, regex._regex, dbus_fast.signature, dbus_fast._private.marshaller, dbus_fast.message, dbus_fast.service, dbus_fast._private.address, dbus_fast.unpack, dbus_fast.message_bus, dbus_fast._private.unmarshaller, dbus_fast.aio.message_reader, habluetooth.models, habluetooth.advertisement_tracker, bluetooth_data_tools.gap, bluetooth_data_tools._time_impl, bluetooth_data_tools._utils_impl, bluetooth_data_tools.utils, habluetooth.scanner, habluetooth.channels.bluez, habluetooth.manager, habluetooth.base_scanner, zeroconf._utils.time, zeroconf._dns, zeroconf._protocol.outgoing, zeroconf._protocol.incoming, zeroconf._cache, zeroconf._record_update, zeroconf._history, zeroconf._updates, zeroconf._services, zeroconf._utils.ipaddress, zeroconf._services.info, zeroconf._services.registry, zeroconf._handlers.answers, zeroconf._handlers.multicast_outgoing_queue, zeroconf._handlers.query_handler, zeroconf._handlers.record_manager, zeroconf._listener, zeroconf._services.browser, sqlalchemy.cyextension.collections, sqlalchemy.cyextension.immutabledict, sqlalchemy.cyextension.processors, sqlalchemy.cyextension.resultproxy, sqlalchemy.cyextension.util, greenlet._greenlet, fnv_hash_fast._fnv_impl, PIL._imaging, isal.igzip_lib, isal.isal_zlib, cached_ipaddress.ipaddress, cchardet._cchardet, lxml._elementpath, lxml.etree, audioop._audioop, numpy._core._multiarray_umath, numpy.linalg._umath_linalg, av._core, av.logging, av.bytesource, av.buffer, av.audio.format, av.enum, av.error, av.utils, av.option, av.descriptor, av.container.pyio, av.dictionary, av.format, av.stream, av.container.streams, av.sidedata.motionvectors, av.sidedata.sidedata, av.opaque, av.packet, av.container.input, av.container.output, av.container.core, av.codec.context, av.video.format, av.video.reformatter, av.plane, av.video.plane, av.video.frame, av.video.stream, av.codec.codec, av.frame, av.audio.layout, av.audio.plane, av.audio.frame, av.audio.stream, av.filter.pad, av.filter.link, av.filter.context, av.filter.graph, av.filter.filter, av.audio.resampler, av.audio.codeccontext, av.audio.fifo, av.bitstream, av.video.codeccontext, websockets.speedups, google._upb._message, psutil._psutil_linux, psutil._psutil_posix, lxml.builder, _cbor2, DTLSSocket.dtls, kasa_crypt._crypt_impl, grpc._cython.cygrpc, convertertools.impl, psycopg2._psycopg (total: 132)

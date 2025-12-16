@@ -1,0 +1,27 @@
+
+# Configure a default setup of Home Assistant (frontend, api, etc)
+default_config:
+
+# Text to speech
+tts:
+  - platform: google_translate
+    cache: true
+    cache_dir: /tmp/tts
+    time_memory: 300
+    base_url: http://192.168.0.2
+    service_name: google_say
+homeassistant:
+  external_url: "http://mtesnas.mtesservices.net:8123"
+  internal_url: "http://192.168.0.2:8123"
+group: !include groups.yaml
+automation: !include automations.yaml
+script: !include scripts.yaml
+scene: !include scenes.yaml
+spotify: 
+  client_id: 4d6e2e515177426291f7e7a2cbd8ffed
+  client_secret: 4815b38734ca45e5b92a80fdd78b5c30
+
+sonoff:
+  username: 'markus.lennartsson@gmail.com'
+  password: 'Tu551lag036a'
+  reload: always

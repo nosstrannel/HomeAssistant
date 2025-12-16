@@ -1,0 +1,3454 @@
+- id: '1604951938280'
+  alias: GarageportÖppen
+  description: ''
+  trigger:
+  - platform: state
+    entity_id: binary_sensor.openclose_2
+    attribute: 'on'
+    from: 'Off'
+    to: 'On'
+  condition: []
+  action:
+  - condition: state
+    state: 'On'
+    attribute: friendly_name
+    entity_id: input_boolean.garage
+  mode: single
+- id: '1636480840577'
+  alias: Notify if garage open late
+  description: ''
+  trigger:
+  - platform: time
+    at: '22:00:00'
+  - platform: time
+    at: '23:00:00'
+  condition:
+  - type: is_open
+    condition: device
+    device_id: a5738690b1300f5eed192f8558c5967b
+    entity_id: binary_sensor.garageporten_contact
+    domain: binary_sensor
+  action:
+  - action: notify.mobile_app_markus_16_pro
+    data:
+      message: Garaget är öppet!
+  - if:
+    - type: is_temperature
+      condition: device
+      device_id: a13600039fe9cbcd308e10a838bed7f8
+      entity_id: ebeea4724512a52c3d926fcfae0673a2
+      domain: sensor
+      below: 5
+    then:
+    - type: turn_on
+      device_id: 8db13e3fdc653f0eb31724b5a5723a5b
+      entity_id: 3de474d61210e46389366553b17da0b8
+      domain: switch
+    - type: turn_off
+      device_id: 20514f67cc40568fa979dd888c6f3cc5
+      entity_id: 5b0c7e1e69da810e365a942817955039
+      domain: switch
+    - data:
+        message: Stängde garaget för det var öppet och det är kallt
+      action: notify.mobile_app_markus_16_pro
+  mode: single
+- id: '1636485763221'
+  alias: Notify if garage opens
+  description: ''
+  trigger:
+  - type: opened
+    platform: device
+    device_id: a5738690b1300f5eed192f8558c5967b
+    entity_id: binary_sensor.garageporten_contact
+    domain: binary_sensor
+  condition: []
+  action:
+  - action: notify.mobile_app_markus_16_pro
+    data:
+      message: 'Garaget öppnades '
+  mode: single
+- id: '1636485835581'
+  alias: Notify if garage closes
+  description: ''
+  trigger:
+  - type: not_opened
+    platform: device
+    device_id: a5738690b1300f5eed192f8558c5967b
+    entity_id: binary_sensor.garageporten_contact
+    domain: binary_sensor
+  condition: []
+  action:
+  - action: notify.mobile_app_markus_16_pro
+    data:
+      message: 'Garaget stängdes '
+  mode: single
+- id: '1637870059272'
+  alias: Firealarm
+  description: ''
+  trigger:
+  - platform: device
+    type: turned_on
+    device_id: 591e62c8d80b572cf0453628aeadfb35
+    entity_id: light.hall1
+    domain: light
+    for:
+      hours: 0
+      minutes: 0
+      seconds: 1
+  condition: []
+  action:
+  - data: {}
+    entity_id: all
+    service: sonos.snapshot
+  - service: media_player.volume_set
+    data:
+      volume_level: 0.05
+    target:
+      entity_id: media_player.vardagsrum, media_player.kok
+  - service: sonos.join
+    data:
+      master: media_player.vardagsrum
+    entity_id: media_player.kok
+  - service: media_player.play_media
+    data:
+      media_content_id: http://192.168.0.177:8123/local/beep.wav
+      media_content_type: music
+    target:
+      entity_id: media_player.vardagsrum
+  - service: media_player.volume_set
+    data:
+      volume_level: 0.2
+    entity_id: media_player.vardagsrum, media_player.kok
+  - delay: 00:00:01
+  - service: media_player.play_media
+    data:
+      media_content_id: http://192.168.0.2:8123/local/beep.wav
+      media_content_type: music
+    entity_id: media_player.vardagsrum
+  - service: media_player.volume_set
+    data:
+      volume_level: 0.3
+    entity_id: media_player.vardagsrum, media_player.kok
+  - delay: 00:00:01
+  - service: media_player.play_media
+    data:
+      media_content_id: http://192.168.0.2:8123/local/beep.wav
+      media_content_type: music
+    entity_id: media_player.vardagsrum
+  - service: media_player.volume_set
+    data:
+      volume_level: 0.4
+    entity_id: media_player.vardagsrum, media_player.kok
+  - delay: 00:00:01
+  - service: media_player.play_media
+    data:
+      media_content_id: http://192.168.0.2:8123/local/beep.wav
+      media_content_type: music
+    entity_id: media_player.vardagsrum
+  - service: media_player.volume_set
+    data:
+      volume_level: 0.5
+    entity_id: media_player.vardagsrum, media_player.kok
+  - delay: 00:00:01
+  - service: media_player.play_media
+    data:
+      media_content_id: http://192.168.0.2:8123/local/beep.wav
+      media_content_type: music
+    entity_id: media_player.vardagsrum
+  - service: media_player.volume_set
+    data:
+      volume_level: 0.6
+    entity_id: media_player.vardagsrum, media_player.kok
+  - delay: 00:00:01
+  - service: media_player.play_media
+    data:
+      media_content_id: http://192.168.0.2:8123/local/beep.wav
+      media_content_type: music
+    entity_id: media_player.vardagsrum
+  - service: media_player.volume_set
+    data:
+      volume_level: 0.7
+    entity_id: media_player.vardagsrum, media_player.kok
+  - delay: 00:00:01
+  - service: media_player.play_media
+    data:
+      media_content_id: http://192.168.0.2:8123/local/beep.wav
+      media_content_type: music
+    entity_id: media_player.vardagsrum
+  - service: media_player.volume_set
+    data:
+      volume_level: 0.8
+    entity_id: media_player.vardagsrum, media_player.kok
+  - delay: 00:00:01
+  - service: media_player.play_media
+    data:
+      media_content_id: http://192.168.0.2:8123/local/beep.wav
+      media_content_type: music
+    entity_id: media_player.vardagsrum
+  mode: single
+- id: '1638820723821'
+  alias: Garage_Cold_Notify
+  description: ''
+  trigger:
+  - platform: numeric_state
+    entity_id: sensor.temp_garage_temperature
+    below: 4
+    for:
+      hours: 0
+      minutes: 10
+      seconds: 0
+      milliseconds: 0
+  condition: []
+  action:
+  - data:
+      entity_id: all
+    action: sonos.snapshot
+  - data:
+      volume_level: 0.7
+    target:
+      entity_id:
+      - media_player.kok
+      - media_player.vardagsrum
+    action: media_player.volume_set
+  - data:
+      entity_id: media_player.kok
+      message: Observera! Det är under fyra grader i garaget!
+    action: tts.cloud_say
+  - delay:
+      hours: 0
+      minutes: 0
+      seconds: 7
+      milliseconds: 0
+  - data:
+      entity_id: all
+    action: sonos.restore
+  - action: notify.mobile_app_markus_16_pro
+    data:
+      message: Kallt i garaget!!
+  mode: single
+- id: '1638905062688'
+  alias: Kamera borta
+  description: ''
+  trigger:
+  - platform: state
+    entity_id:
+    - input_boolean.away
+    from: 'off'
+    to: 'on'
+  condition: []
+  action:
+  - type: turn_off
+    device_id: 4aa2fb405869a19e29b90d54e0de17a1
+    entity_id: switch.tplink1_privacy
+    domain: switch
+  - device_id: 4aa2fb405869a19e29b90d54e0de17a1
+    domain: select
+    entity_id: select.tplink1_move_to_preset
+    type: select_option
+    option: Borta
+  - type: turn_off
+    device_id: 1c4de9ab44a8310061fcbfcd721b9c55
+    entity_id: 60617a4ad8388bdf551971de5a886794
+    domain: switch
+  mode: single
+- id: '1639077709074'
+  alias: Tina uppedags
+  description: ''
+  trigger:
+  - platform: state
+    entity_id: sensor.tinas_iphone_2_battery_state
+    to: Not Charging
+  condition:
+  - condition: time
+    after: 04:00:00
+    before: 06:30:00
+    weekday:
+    - mon
+    - tue
+    - wed
+    - thu
+    - fri
+    - sat
+  action:
+  - service: scene.turn_on
+    target:
+      entity_id: scene.mysbelysning
+    metadata: {}
+  - service: light.turn_on
+    data:
+      brightness_pct: 25
+      transition: 180
+    target:
+      device_id: 58d9f77197629f2a7424ddfcb080726e
+  mode: single
+- id: '1639079415204'
+  alias: Markus uppedags
+  description: ''
+  trigger:
+  - platform: state
+    entity_id:
+    - sensor.markus_iphone_2_battery_state
+    to: Not Charging
+  condition:
+  - condition: time
+    after: 05:30:00
+    before: 08:00:00
+    weekday:
+    - mon
+    - tue
+    - wed
+    - thu
+    - fri
+  - condition: state
+    entity_id: automation.hemstatus_markus
+    state: 'on'
+  action:
+  - service: light.turn_on
+    target:
+      area_id:
+      - 9353bebe8099c4365955909d6b988c60
+      - 58ab39505d8e01f926f6795dd8529877
+      - 2d7aa3b6de06a182945e34e5814ef7a1
+      device_id:
+      - 99b3c45a1d26c6b7ce8865b54df87a0c
+      - 403d8c8cd7796067fd916ad70c67e66b
+    data:
+      transition: 180
+      brightness_pct: 30
+  - service: switch.turn_on
+    target:
+      device_id:
+      - a83c8e96d9532abd277ac903a48338f5
+      entity_id:
+      - switch.ledslinga
+    data: {}
+  - service: media_player.volume_set
+    data:
+      volume_level: 0.23
+    target:
+      entity_id:
+      - media_player.kok
+      - media_player.vardagsrum
+      device_id: 9b38b36725fd5cdd154c5987026771c2
+  - service: media_player.play_media
+    target:
+      entity_id: media_player.vardagsrum
+    data:
+      media_content_id: FV:2/1
+      media_content_type: favorite_item_id
+    metadata:
+      title: P4 Östergötland
+      thumbnail: https://static-cdn.sr.se/images/160/7bac93cd-2fff-489e-a92c-a042f1ab7c94.jpg?preset=api-default-square
+      media_class: genre
+      children_media_class:
+      navigateIds:
+      - {}
+      - media_content_type: favorites
+        media_content_id: ''
+      - media_content_type: favorites_folder
+        media_content_id: object.item.audioItem.audioBroadcast
+  - service: media_player.play_media
+    target:
+      entity_id: media_player.kok
+    data:
+      media_content_id: FV:2/1
+      media_content_type: favorite_item_id
+    metadata:
+      title: P4 Östergötland
+      thumbnail: https://static-cdn.sr.se/images/160/7bac93cd-2fff-489e-a92c-a042f1ab7c94.jpg?preset=api-default-square
+      media_class: genre
+      children_media_class:
+      navigateIds:
+      - {}
+      - media_content_type: favorites
+        media_content_id: ''
+      - media_content_type: favorites_folder
+        media_content_id: object.item.audioItem.audioBroadcast
+  - service: media_player.play_media
+    target:
+      entity_id: media_player.matrum
+    data:
+      media_content_id: FV:2/1
+      media_content_type: favorite_item_id
+    metadata:
+      title: P4 Östergötland
+      thumbnail: https://static-cdn.sr.se/images/160/7bac93cd-2fff-489e-a92c-a042f1ab7c94.jpg?preset=api-default-square
+      media_class: genre
+      children_media_class:
+      navigateIds:
+      - {}
+      - media_content_type: favorites
+        media_content_id: ''
+      - media_content_type: favorites_folder
+        media_content_id: object.item.audioItem.audioBroadcast
+  - service: script.visa_elpriset
+    data: {}
+  - delay:
+      hours: 0
+      minutes: 1
+      seconds: 0
+      milliseconds: 0
+  - service: script.visa_kontrollpanel_knapp
+    data: {}
+  mode: single
+- id: '1639579071817'
+  alias: Charging Car On
+  description: ''
+  trigger:
+  - type: power
+    platform: device
+    device_id: c0f162cba336b798c3af22b7278f3cdf
+    entity_id: sensor.ehlzgv7w_power
+    domain: sensor
+    above: 4
+    for:
+      hours: 0
+      minutes: 2
+      seconds: 0
+      milliseconds: 0
+  condition: []
+  action:
+  - data:
+      message: Laddboxen började ladda
+    action: notify.mobile_app_markus_16_pro
+  mode: single
+- id: '1639579101369'
+  alias: Charging Car Off
+  description: ''
+  trigger:
+  - type: power
+    platform: device
+    device_id: c0f162cba336b798c3af22b7278f3cdf
+    entity_id: sensor.ehlzgv7w_power
+    domain: sensor
+    below: 4
+    for:
+      hours: 0
+      minutes: 2
+      seconds: 0
+      milliseconds: 0
+  condition: []
+  action:
+  - data:
+      message: Laddboxen slutade ladda
+    action: notify.mobile_app_markus_16_pro
+  mode: single
+- id: '1639946800241'
+  alias: Tina åker - släck huset
+  description: ''
+  triggers:
+  - entity_id: sensor.ehlzgv7w_status
+    to: disconnected
+    for:
+      hours: 0
+      minutes: 0
+      seconds: 0
+    trigger: state
+  conditions:
+  - condition: time
+    after: 04:30:00
+    before: 06:50:00
+    weekday:
+    - mon
+    - tue
+    - wed
+    - thu
+    - fri
+  actions:
+  - target:
+      entity_id: scene.god_natt
+    data:
+      transition: 20
+    action: scene.turn_on
+    enabled: false
+  - action: script.turn_on
+    metadata: {}
+    data: {}
+    target:
+      entity_id: script.turn_off_all_lights
+  - delay:
+      hours: 0
+      minutes: 0
+      seconds: 30
+      milliseconds: 0
+  - action: script.turn_on
+    metadata: {}
+    data: {}
+    target:
+      entity_id: script.turn_off_all_lights
+  - delay:
+      hours: 0
+      minutes: 0
+      seconds: 30
+      milliseconds: 0
+  - action: script.turn_on
+    metadata: {}
+    data: {}
+    target:
+      entity_id: script.turn_off_all_lights
+  mode: single
+- id: '1639993449578'
+  alias: Restart HA
+  description: ''
+  trigger:
+  - platform: time
+    at: 03:00:00
+  condition:
+  - condition: time
+    after: 02:55:00
+    before: 03:05:00
+  action:
+  - service: homeassistant.restart
+  mode: single
+- id: '1648151438456'
+  alias: Laddbox urkopplad
+  description: ''
+  trigger:
+  - platform: time
+    at: '20:15:00'
+  condition:
+  - condition: state
+    state: disconnected
+    for:
+      hours: 0
+      minutes: 0
+      seconds: 1
+      milliseconds: 0
+    entity_id: sensor.ehlzgv7w_status
+  - condition: time
+    after: '20:00:00'
+    before: '22:00:00'
+    weekday:
+    - mon
+    - tue
+    - wed
+    - thu
+    - fri
+    - sun
+  action:
+  - data: {}
+    entity_id: all
+    action: sonos.snapshot
+  - data:
+      volume_level: 0.5
+    target:
+      entity_id: media_player.vardagsrum, media_player.kok
+    action: media_player.volume_set
+  - data:
+      entity_id: media_player.kok
+      language: sv
+      message: Observera! Laddboxen är inte inkopplad i bilen!
+    action: tts.google_say
+  - delay:
+      hours: 0
+      minutes: 0
+      seconds: 7
+      milliseconds: 0
+  - data: {}
+    entity_id: all
+    action: sonos.restore
+  - action: notify.mobile_app_markus_16_pro
+    data:
+      message: Observera! Laddboxen är inte inkoppladk i bilen!
+  mode: single
+- id: '1648821135279'
+  alias: Smartladdning på
+  description: ''
+  trigger:
+  - platform: numeric_state
+    entity_id: sensor.electricity_price_hagen
+    above: '1.000'
+    for:
+      hours: 0
+      minutes: 5
+      seconds: 5
+      milliseconds: 0
+  condition: []
+  action:
+  - type: turn_on
+    device_id: c0f162cba336b798c3af22b7278f3cdf
+    entity_id: switch.ehlzgv7w_smart_charging
+    domain: switch
+  - service: notify.mobile_app_markus_iphone
+    data:
+      message: Smartladdning påslagen pga elpris över 1:-
+      title: Smartladdning på!
+  mode: single
+- id: '1648821465230'
+  alias: Smartladdning av
+  description: ''
+  trigger:
+  - platform: numeric_state
+    entity_id: sensor.electricity_price_hagen
+    below: '1.000'
+    for:
+      hours: 0
+      minutes: 5
+      seconds: 5
+      milliseconds: 0
+  condition: []
+  action:
+  - type: turn_off
+    device_id: c0f162cba336b798c3af22b7278f3cdf
+    entity_id: switch.ehlzgv7w_smart_charging
+    domain: switch
+  - service: notify.mobile_app_markus_iphone
+    data:
+      message: Smartladdning avstängd pga elpris under 1:-
+      title: Smartladdning av!
+  mode: single
+- id: '1649783961737'
+  alias: Släck badrum när ingen är där
+  description: ''
+  triggers:
+  - type: no_motion
+    device_id: 521a70c9019b0ef2c71e46b4da5bd4e9
+    entity_id: binary_sensor.motion_sensor_badrum_uppe_occupancy
+    domain: binary_sensor
+    for:
+      hours: 1
+      minutes: 30
+      seconds: 0
+    trigger: device
+  conditions:
+  - condition: time
+    before: '22:00:00'
+    after: 06:00:00
+  actions:
+  - delay:
+      hours: 1
+      minutes: 30
+      seconds: 0
+      milliseconds: 0
+    enabled: true
+  - metadata: {}
+    action: scene.turn_on
+    data: {}
+    target:
+      entity_id: scene.slack_badrum
+  mode: single
+- id: '1650824311191'
+  alias: Släck badrum när ingen är där på natten
+  description: ''
+  triggers:
+  - type: no_motion
+    device_id: 521a70c9019b0ef2c71e46b4da5bd4e9
+    entity_id: binary_sensor.motion_sensor_badrum_uppe_occupancy
+    domain: binary_sensor
+    trigger: device
+  conditions:
+  - condition: time
+    before: 06:00:00
+    after: '22:00:00'
+  actions:
+  - delay:
+      hours: 0
+      minutes: 20
+      seconds: 10
+      milliseconds: 0
+  - metadata: {}
+    action: scene.turn_on
+    data: {}
+    target:
+      entity_id: scene.slack_badrum
+  mode: single
+- id: '1652124515176'
+  alias: Starta Tibber laddning
+  description: ''
+  trigger:
+  - platform: time
+    at: 00:04:00
+  condition: []
+  action:
+  - service: easee.action_command
+    data:
+      device_id: c0f162cba336b798c3af22b7278f3cdf
+      action_command: resume
+  - service: easee.action_command
+    data:
+      device_id: c0f162cba336b798c3af22b7278f3cdf
+      action_command: start
+  mode: single
+- id: '1652124562155'
+  alias: Stoppa Tibber laddning
+  description: ''
+  trigger:
+  - platform: time
+    at: 05:00:00
+  condition: []
+  action:
+  - service: easee.pause
+    data:
+      charger_id: EHLZGV7W
+  mode: single
+- id: '1655306992152'
+  alias: Stäng av kameran
+  description: ''
+  trigger:
+  - platform: event
+    event_type: call_service
+    event_data:
+      domain: scene
+      service: turn_on
+      service_data:
+        entity_id: scene.kamera_hemma
+  condition: []
+  action:
+  - device_id: 4aa2fb405869a19e29b90d54e0de17a1
+    domain: select
+    entity_id: select.tplink1_move_to_preset
+    type: select_option
+    option: Hemma
+  - type: turn_on
+    device_id: 4aa2fb405869a19e29b90d54e0de17a1
+    entity_id: switch.tplink1_privacy
+    domain: switch
+  mode: single
+- id: '1655321275805'
+  alias: Sätt på kameran
+  description: ''
+  trigger:
+  - platform: event
+    event_type: call_service
+    event_data:
+      domain: scene
+      service: turn_on
+      service_data:
+        entity_id: scene.kamera_borta
+  condition: []
+  action:
+  - type: turn_off
+    device_id: 4aa2fb405869a19e29b90d54e0de17a1
+    entity_id: switch.tplink1_privacy
+    domain: switch
+  - device_id: 4aa2fb405869a19e29b90d54e0de17a1
+    domain: select
+    entity_id: select.tplink1_move_to_preset
+    type: select_option
+    option: Borta
+  mode: single
+- id: '1655468941959'
+  alias: Stäng av Apple tv
+  description: ''
+  trigger:
+  - platform: event
+    event_type: call_service
+    event_data:
+      domain: scene
+      service: turn_on
+      service_data:
+        entity_id: scene.stang_av_appletv
+  condition: []
+  action:
+  - type: turn_off
+    device_id: 5fd6c80b3b905ead4bd08b2be4f0e5eb
+    entity_id: remote.hemmabio
+    domain: remote
+  mode: single
+- id: '1655470908235'
+  alias: Slå på Apple TV
+  description: ''
+  trigger:
+  - platform: event
+    event_type: call_service
+    event_data:
+      domain: scene
+      service: turn_on
+      service_data:
+        entity_id: scene.sla_pa_appletv
+  condition: []
+  action:
+  - type: turn_on
+    device_id: 5fd6c80b3b905ead4bd08b2be4f0e5eb
+    entity_id: remote.hemmabio
+    domain: remote
+  mode: single
+- id: '1658854709171'
+  alias: Visa Elpris
+  description: ''
+  trigger: []
+  condition: []
+  action:
+  - service: media_player.turn_on
+    data: {}
+    target:
+      entity_id: media_player.nesthub350f
+  - service: cast.show_lovelace_view
+    data:
+      entity_id: media_player.nesthub350f
+      dashboard_path: lovelace-cast
+      view_path: cast
+  mode: single
+- id: '1660308256092'
+  alias: Vattenrenare behov av salt
+  description: ''
+  triggers:
+  - at: '19:40:00'
+    trigger: time
+  conditions:
+  - type: is_not_open
+    condition: device
+    device_id: c555d465950681a2ba81095f5f4843c6
+    entity_id: binary_sensor.vattenrenaren_level_contact
+    domain: binary_sensor
+  actions:
+  - data:
+      entity_id: media_player.kok
+      with_group: true
+    action: sonos.snapshot
+  - data:
+      volume_level: 0.45
+    target:
+      entity_id: media_player.kok
+    action: media_player.volume_set
+  - data:
+      language: sv
+      message: Observera! Vattenrenaren behöver fyllas på med salt!
+      entity_id: media_player.kok
+      cache: false
+    action: tts.google_say
+  - delay:
+      hours: 0
+      minutes: 0
+      seconds: 7
+      milliseconds: 0
+  - data:
+      entity_id: media_player.kok
+      with_group: true
+    action: sonos.restore
+  mode: single
+- id: '1664780905168'
+  alias: Prisadaption
+  description: ''
+  use_blueprint:
+    path: komakino/tibber-electricity-price-threshold-trigger.yaml
+    input:
+      tibber_price_sensor: sensor.electricity_price_hagen
+      threshold: NORMAL
+      below_actions:
+      - if:
+        - condition: state
+          entity_id: input_boolean.away
+          state: 'off'
+        then:
+        - data: {}
+          target:
+            entity_id: input_boolean.prisadaption
+          action: input_boolean.turn_off
+        - data:
+            message: Prisadaption av
+          action: notify.mobile_app_markus_iphone
+      above_actions:
+      - data:
+          message: Prisadaption på
+        enabled: true
+        action: notify.mobile_app_markus_iphone
+      - data: {}
+        target:
+          entity_id: input_boolean.prisadaption
+        action: input_boolean.turn_on
+- id: '1665119511750'
+  alias: Kyl altan av eller på
+  description: ''
+  use_blueprint:
+    path: komakino/tibber-electricity-price-threshold-trigger.yaml
+    input:
+      tibber_price_sensor: sensor.electricity_price_hagen
+      threshold: VERY_CHEAP
+      below_actions:
+      - type: turn_on
+        device_id: cfe2b146c20ca25ad949d62c6acc1ada
+        entity_id: switch.kylskap
+        domain: switch
+      - service: notify.mobile_app_markus_iphone
+        data:
+          message: Kyl altan på
+      above_actions:
+      - type: turn_off
+        device_id: cfe2b146c20ca25ad949d62c6acc1ada
+        entity_id: switch.kylskap
+        domain: switch
+      - service: notify.mobile_app_markus_iphone
+        data:
+          message: Kyl altan av
+- id: '1665327957548'
+  alias: Prisadaption av under en krona
+  description: ''
+  trigger:
+  - platform: time_pattern
+    minutes: /7
+  condition:
+  - type: is_value
+    condition: device
+    device_id: 7b8065e7485b605f5f752eff6343afaa
+    entity_id: sensor.electricity_price_hagen
+    domain: sensor
+    below: 1
+  - condition: state
+    entity_id: input_boolean.away
+    state: 'off'
+    enabled: false
+  action:
+  - service: input_boolean.turn_off
+    data: {}
+    target:
+      entity_id: input_boolean.prisadaption
+  mode: single
+- id: '1666815198248'
+  alias: Visa energiflödet
+  description: ''
+  trigger: []
+  condition: []
+  action:
+  - service: media_player.turn_on
+    data: {}
+    target:
+      entity_id: media_player.nesthub350f
+  - service: cast.show_lovelace_view
+    data:
+      entity_id: media_player.nesthub350f
+      view_path: energy
+      dashboard_path: .
+  mode: single
+- id: '1667331860579'
+  alias: Värmepump startade
+  description: ''
+  trigger:
+  - type: vibration
+    platform: device
+    device_id: da50b381bfe9c83c8fc78b650fc683fd
+    entity_id: binary_sensor.vibrationssensor_vibration
+    domain: binary_sensor
+    for:
+      hours: 0
+      minutes: 0
+      seconds: 1
+  condition: []
+  action:
+  - service: notify.mobile_app_markus_iphone
+    data:
+      message: Värmepumpen startade
+  mode: single
+- id: '1667331912985'
+  alias: 'Värmepump stoppade '
+  description: ''
+  trigger:
+  - type: no_vibration
+    platform: device
+    device_id: da50b381bfe9c83c8fc78b650fc683fd
+    entity_id: binary_sensor.vibrationssensor_vibration
+    domain: binary_sensor
+  condition: []
+  action:
+  - service: notify.mobile_app_markus_iphone
+    data:
+      message: Värmepumpen stoppade
+  mode: single
+- id: '1667412174814'
+  alias: Visa temperaturer
+  description: ''
+  trigger: []
+  condition: []
+  action:
+  - service: media_player.turn_on
+    data: {}
+    target:
+      entity_id: media_player.nesthub350f
+  - service: cast.show_lovelace_view
+    data:
+      entity_id: media_player.nesthub350f
+      dashboard_path: lovelace-hagens
+      view_path: hagens
+  mode: single
+- id: '1668452618525'
+  alias: Miniträd av
+  description: ''
+  trigger:
+  - platform: sun
+    event: sunset
+    offset: '6'
+  - platform: device
+    type: turned_off
+    device_id: 591e62c8d80b572cf0453628aeadfb35
+    entity_id: light.hall1
+    domain: light
+    for:
+      hours: 0
+      minutes: 0
+      seconds: 2
+  condition: []
+  action:
+  - type: turn_off
+    device_id: fb60cec24ed4b635cfc2ed360cd60633
+    entity_id: switch.minitradet
+    domain: switch
+  mode: single
+- id: '1668452670188'
+  alias: Miniträdet på
+  description: ''
+  trigger:
+  - platform: sun
+    event: sunset
+    offset: 0
+  - platform: device
+    type: turned_on
+    device_id: 591e62c8d80b572cf0453628aeadfb35
+    entity_id: light.hall1
+    domain: light
+    for:
+      hours: 0
+      minutes: 0
+      seconds: 2
+  condition:
+  - condition: time
+    before: 00:00:00
+    after: '15:00:00'
+  action:
+  - type: turn_on
+    device_id: fb60cec24ed4b635cfc2ed360cd60633
+    entity_id: switch.minitradet
+    domain: switch
+  mode: single
+- id: '1670723726131'
+  alias: Frostvakt av om garage öppet
+  description: ''
+  trigger:
+  - type: opened
+    platform: device
+    device_id: a5738690b1300f5eed192f8558c5967b
+    entity_id: binary_sensor.garageporten_contact
+    domain: binary_sensor
+    for:
+      hours: 0
+      minutes: 0
+      seconds: 1
+  condition:
+  - condition: device
+    type: is_on
+    device_id: fbc2567b541d14190701fd34c1ffa02f
+    entity_id: switch.drankpump
+    domain: switch
+    for:
+      hours: 0
+      minutes: 0
+      seconds: 1
+  action:
+  - type: turn_off
+    device_id: fbc2567b541d14190701fd34c1ffa02f
+    entity_id: switch.drankpump
+    domain: switch
+  mode: single
+- id: '1670724830631'
+  alias: Frostvakt på om garage stängs
+  description: ''
+  trigger:
+  - type: not_opened
+    platform: device
+    device_id: a5738690b1300f5eed192f8558c5967b
+    entity_id: binary_sensor.garageporten_contact
+    domain: binary_sensor
+    for:
+      hours: 0
+      minutes: 0
+      seconds: 1
+  condition:
+  - type: is_temperature
+    condition: device
+    device_id: a13600039fe9cbcd308e10a838bed7f8
+    entity_id: sensor.temp_garage_temperature
+    domain: sensor
+    below: 6
+  action:
+  - type: turn_on
+    device_id: fbc2567b541d14190701fd34c1ffa02f
+    entity_id: switch.drankpump
+    domain: switch
+  mode: single
+- id: '1670724908206'
+  alias: Frostvakt av om över 6 grader
+  description: ''
+  trigger:
+  - type: temperature
+    platform: device
+    device_id: a13600039fe9cbcd308e10a838bed7f8
+    entity_id: sensor.temp_garage_temperature
+    domain: sensor
+    above: 6
+    for:
+      hours: 0
+      minutes: 0
+      seconds: 1
+  - platform: time_pattern
+    minutes: /10
+  condition:
+  - condition: device
+    type: is_on
+    device_id: fbc2567b541d14190701fd34c1ffa02f
+    entity_id: switch.drankpump
+    domain: switch
+    for:
+      hours: 0
+      minutes: 0
+      seconds: 1
+  - type: is_temperature
+    condition: device
+    device_id: a13600039fe9cbcd308e10a838bed7f8
+    entity_id: sensor.temp_garage_temperature
+    domain: sensor
+    above: 6
+  action:
+  - type: turn_off
+    device_id: fbc2567b541d14190701fd34c1ffa02f
+    entity_id: switch.drankpump
+    domain: switch
+  mode: single
+- id: '1671295466085'
+  alias: Frostvakt på om under 5 grader
+  description: ''
+  trigger:
+  - type: temperature
+    platform: device
+    device_id: a13600039fe9cbcd308e10a838bed7f8
+    entity_id: sensor.temp_garage_temperature
+    domain: sensor
+    for:
+      hours: 0
+      minutes: 0
+      seconds: 1
+    below: 5
+  condition:
+  - condition: device
+    type: is_off
+    device_id: fbc2567b541d14190701fd34c1ffa02f
+    entity_id: switch.drankpump
+    domain: switch
+  action:
+  - type: turn_on
+    device_id: fbc2567b541d14190701fd34c1ffa02f
+    entity_id: switch.drankpump
+    domain: switch
+  mode: single
+- id: '1673626605011'
+  alias: Varmvattenberedare på om solpaneler levererar
+  description: Om solpanelerna levererar över 2,5kw ska varmvattenberedaren slås på
+  trigger:
+  - platform: numeric_state
+    entity_id: sensor.hagens_ne_35374596_realtime_power
+    for:
+      hours: 1
+      minutes: 30
+      seconds: 0
+    above: 2.5
+  condition:
+  - condition: and
+    conditions:
+    - condition: state
+      entity_id: switch.shelly_vvb
+      state: 'on'
+  - condition: and
+    conditions:
+    - condition: state
+      entity_id: input_boolean.away
+      state: 'off'
+  action:
+  - type: turn_off
+    device_id: 8828a317fdd3b0b840a2f25fd5c54844
+    entity_id: switch.shelly_vvb
+    domain: switch
+  - service: homeassistant.turn_on
+    data: {}
+    target:
+      entity_id: input_boolean.soligt
+  - service: notify.mobile_app_markus_iphone
+    data:
+      message: Soligt! VVB på!
+  mode: single
+- id: '1673626946993'
+  alias: Varmvattenberedare av om solpanelerna inte levererar och det är dyr el
+  description: Om solpanelerna levererar över 2,5kw ska varmvattenberedaren slås på
+  trigger:
+  - platform: numeric_state
+    entity_id: sensor.hagens_ne_35374596_realtime_power
+    for:
+      hours: 1
+      minutes: 30
+      seconds: 0
+    below: 2.5
+  condition:
+  - condition: and
+    conditions:
+    - condition: state
+      entity_id: switch.shelly_vvb
+      state: 'off'
+    - condition: or
+      conditions:
+      - condition: state
+        entity_id: sensor.tibber_price_level
+        state: EXPENSIVE
+        enabled: false
+      - condition: state
+        entity_id: sensor.tibber_price_level
+        state: VERY_EXPENSIVE
+        enabled: false
+  action:
+  - type: turn_on
+    device_id: 8828a317fdd3b0b840a2f25fd5c54844
+    entity_id: switch.shelly_vvb
+    domain: switch
+  - service: homeassistant.turn_off
+    data: {}
+    target:
+      entity_id: input_boolean.soligt
+  - service: notify.mobile_app_markus_iphone
+    data:
+      message: Molnigt och dyrt! VVB av!
+  mode: single
+- id: '1675301556726'
+  alias: Laddbox avstängd, larma
+  description: ''
+  trigger:
+  - platform: device
+    type: turned_off
+    device_id: c0f162cba336b798c3af22b7278f3cdf
+    entity_id: switch.ehlzgv7w_is_enabled
+    domain: switch
+    for:
+      hours: 0
+      minutes: 0
+      seconds: 1
+  condition: []
+  action:
+  - data:
+      message: Laddboxen stängde av sig! Sätter igång den igen men kolla Easee så
+        den är på!
+      title: Laddboxen stängde av sig!!
+    action: notify.mobile_app_markus_16_pro
+  - type: turn_on
+    device_id: c0f162cba336b798c3af22b7278f3cdf
+    entity_id: switch.ehlzgv7w_is_enabled
+    domain: switch
+  mode: single
+- id: '1677475814538'
+  alias: Soligt av
+  description: ''
+  trigger:
+  - platform: sun
+    event: sunset
+    offset: 0
+  condition: []
+  action:
+  - service: homeassistant.turn_off
+    data: {}
+    target:
+      entity_id: input_boolean.soligt
+  mode: single
+- id: '1677630983070'
+  alias: Kamera Hemma
+  description: ''
+  trigger:
+  - platform: state
+    entity_id:
+    - input_boolean.away
+    from: 'on'
+    to: 'off'
+  condition: []
+  action:
+  - device_id: 4aa2fb405869a19e29b90d54e0de17a1
+    domain: select
+    entity_id: select.tplink1_move_to_preset
+    type: select_option
+    option: Hemma
+  - type: turn_on
+    device_id: 4aa2fb405869a19e29b90d54e0de17a1
+    entity_id: switch.tplink1_privacy
+    domain: switch
+  - type: turn_on
+    device_id: 1c4de9ab44a8310061fcbfcd721b9c55
+    entity_id: 60617a4ad8388bdf551971de5a886794
+    domain: switch
+  mode: single
+- id: '1678621705875'
+  alias: Garageportsstatus
+  description: ''
+  trigger: []
+  condition: []
+  action:
+  - if:
+    - type: is_open
+      condition: device
+      device_id: a5738690b1300f5eed192f8558c5967b
+      entity_id: binary_sensor.garageporten_contact
+      domain: binary_sensor
+    then:
+    - service: tts.cloud_say
+      data:
+        cache: false
+        entity_id: media_player.kok
+        message: Garageporten är öppen
+    else:
+    - service: tts.cloud_say
+      data:
+        cache: false
+        entity_id: media_player.kok
+        message: 'Garageporten är stängd '
+  mode: single
+- id: '1679226194699'
+  alias: Tina ring mig
+  description: ''
+  trigger: []
+  condition: []
+  action:
+  - service: tts.cloud_say
+    data:
+      cache: false
+      entity_id: media_player.kok
+      message: Hej! Kan du ringa mig. Med vänliga hälsningar din kära pappa!
+  - service: tts.cloud_say
+    data:
+      cache: false
+      entity_id: media_player.vardagsrum
+      message: Hej! Kan du ringa mig. Med vänliga hälsningar din kära sambo!
+  mode: single
+- id: '1679757620333'
+  alias: Golvvärme på under en krona
+  description: ''
+  trigger:
+  - platform: time_pattern
+    minutes: /7
+  condition:
+  - type: is_value
+    condition: device
+    device_id: 7b8065e7485b605f5f752eff6343afaa
+    entity_id: sensor.electricity_price_hagen
+    domain: sensor
+    below: 1
+  - condition: and
+    conditions:
+    - condition: state
+      entity_id: input_boolean.away
+      state: 'off'
+  action:
+  - data:
+      temperature: 26
+    target:
+      device_id: 07ac9202b2a9dfce97a43d41d3e89457
+    action: climate.set_temperature
+  mode: single
+- id: '1679768134489'
+  alias: Golvvärme SPA
+  description: ''
+  trigger:
+  - platform: state
+    entity_id:
+    - input_boolean.prisadaption
+    from:
+    to:
+    for:
+      hours: 0
+      minutes: 0
+      seconds: 1
+  condition: []
+  action:
+  - if:
+    - condition: state
+      entity_id: input_boolean.prisadaption
+      state: 'off'
+    then:
+    - if:
+      - condition: state
+        entity_id: input_boolean.away
+        state: 'off'
+      then:
+      - data:
+          temperature: 26
+        target:
+          device_id: 07ac9202b2a9dfce97a43d41d3e89457
+        action: climate.set_temperature
+    else:
+    - data:
+        temperature: 22
+      target:
+        device_id: 07ac9202b2a9dfce97a43d41d3e89457
+      action: climate.set_temperature
+  mode: single
+- &id001
+  id: '1679818509399'
+  alias: 'Golvvärme temperatur '
+  description: ''
+  trigger:
+  - platform: time_pattern
+    minutes: /3
+  condition: []
+  action:
+  - service: mqtt.publish
+    data:
+      qos: 0
+      retain: false
+      topic: zigbee2mqtt/0x1fff000100000b89/get
+      payload: '{"outdoor_temperature": ""}'
+  - service: mqtt.publish
+    data:
+      qos: 0
+      retain: false
+      topic: zigbee2mqtt/0x1fff000100000b89/get
+      payload: '{"local_temperature": ""}'
+  - service: mqtt.publish
+    data:
+      qos: 0
+      retain: false
+      topic: zigbee2mqtt/0x1fff000100000b89/get
+      payload: '{"running_state": ""}'
+  mode: single
+- *id001
+- id: '1679949971520'
+  alias: Prisadaption hemkomst
+  description: ''
+  trigger:
+  - platform: state
+    entity_id:
+    - input_boolean.away
+    from: 'on'
+    to: 'off'
+  condition:
+  - condition: or
+    conditions:
+    - condition: state
+      entity_id: sensor.tibber_price_level
+      state: NORMAL
+    - condition: state
+      entity_id: sensor.tibber_price_level
+      state: CHEAP
+    - condition: state
+      entity_id: sensor.tibber_price_level
+      state: VERY_CHEAP
+  action:
+  - service: input_boolean.turn_off
+    data: {}
+    target:
+      entity_id: input_boolean.prisadaption
+  mode: single
+- id: '1679955518462'
+  alias: Prisadaption vid Away
+  description: ''
+  trigger:
+  - platform: state
+    entity_id:
+    - input_boolean.away
+    from: 'off'
+    to: 'on'
+  condition: []
+  action:
+  - service: input_boolean.turn_on
+    data: {}
+    target:
+      entity_id: input_boolean.prisadaption
+  mode: single
+- id: '1681905321405'
+  alias: Markus hemstatus
+  description: ''
+  trigger:
+  - platform: state
+    entity_id:
+    - input_boolean.markus_hemma
+    from: 'on'
+    to: 'off'
+  - platform: state
+    entity_id:
+    - input_boolean.markus_hemma
+    from: 'off'
+    to: 'on'
+  condition: []
+  action:
+  - if:
+    - condition: state
+      entity_id: input_boolean.markus_hemma
+      state: 'on'
+    then:
+    - data:
+        message: Markus är hemma!
+      action: notify.mobile_app_markus_16_pro
+    else:
+    - data:
+        message: Markus åkte hemifrån!
+      action: notify.mobile_app_markus_16_pro
+  mode: single
+- id: '1681912839766'
+  alias: Tina hemstatus
+  description: ''
+  trigger:
+  - platform: state
+    entity_id:
+    - input_boolean.tina_hemma
+    from: 'on'
+    to: 'off'
+  - platform: state
+    entity_id:
+    - input_boolean.tina_hemma
+    from: 'off'
+    to: 'on'
+  condition: []
+  action:
+  - if:
+    - condition: state
+      entity_id: input_boolean.tina_hemma
+      state: 'on'
+    then:
+    - data:
+        message: Tina är hemma!
+      action: notify.mobile_app_markus_16_pro
+    else:
+    - data:
+        message: Tina åkte hemifrån!
+      action: notify.mobile_app_markus_16_pro
+  mode: single
+- id: '1681912954432'
+  alias: Signe hemstatus
+  description: ''
+  trigger:
+  - platform: state
+    entity_id:
+    - input_boolean.signe_hemma
+    from: 'on'
+    to: 'off'
+  - platform: state
+    entity_id:
+    - input_boolean.signe_hemma
+    from: 'off'
+    to: 'on'
+  condition: []
+  action:
+  - if:
+    - condition: state
+      entity_id: input_boolean.signe_hemma
+      state: 'on'
+    then:
+    - data:
+        message: Signe är hemma!
+      action: notify.mobile_app_markus_16_pro
+    else:
+    - data:
+        message: Signe åkte hemifrån!
+      action: notify.mobile_app_markus_16_pro
+  mode: single
+- id: '1681913015411'
+  alias: Elsa hemstatus
+  description: ''
+  trigger:
+  - platform: state
+    entity_id:
+    - input_boolean.elsa_hemma
+    from: 'on'
+    to: 'off'
+  - platform: state
+    entity_id:
+    - input_boolean.elsa_hemma
+    from: 'off'
+    to: 'on'
+  condition:
+  - condition: time
+    after: 06:00:00
+    before: '21:00:00'
+  action:
+  - if:
+    - condition: state
+      entity_id: input_boolean.elsa_hemma
+      state: 'on'
+    then:
+    - data:
+        message: Elsa är hemma!
+      action: notify.mobile_app_markus_16_pro
+    else:
+    - data:
+        message: Elsa åkte hemifrån!
+      action: notify.mobile_app_markus_iphone
+  mode: single
+- id: '1682084182207'
+  alias: Inverter update sensor
+  description: Uppdatera Huawei inverter active power var 10 sekund
+  trigger:
+  - platform: time_pattern
+    seconds: /10
+  condition: []
+  action:
+  - service: homeassistant.update_entity
+    data: {}
+    target:
+      entity_id: sensor.inverter_active_power
+  mode: single
+- id: '1682872375941'
+  alias: 'Vattenrenaren larma salt nivå '
+  description: ''
+  trigger:
+  - type: not_opened
+    platform: device
+    device_id: c555d465950681a2ba81095f5f4843c6
+    entity_id: binary_sensor.vattenrenaren_level_contact
+    domain: binary_sensor
+  condition: []
+  action:
+  - device_id: 443f939b5f174d3e3bad6e1738f0674d
+    domain: mobile_app
+    type: notify
+    message: Vattenrenaren behöver fyllas på med salt
+    title: Fyll på salt i vattenrenaren!
+  mode: single
+- id: '1682965881936'
+  alias: Wifistatus_Markus
+  description: Togglar hemstatus för Markus om på eller av Wifi Hagens
+  trigger:
+  - platform: state
+    entity_id:
+    - device_tracker.markus_16_pro_2
+    to: not_home
+  - platform: state
+    entity_id:
+    - device_tracker.markus_16_pro_2
+    from: not_home
+    to: home
+  - platform: time_pattern
+    minutes: /1
+  condition: []
+  action:
+  - if:
+    - condition: state
+      state: home
+      entity_id: device_tracker.markus_16_pro_2
+    then:
+    - data: {}
+      target:
+        entity_id: input_boolean.markus_hemma
+      action: homeassistant.turn_on
+    else:
+    - data: {}
+      target:
+        entity_id: input_boolean.markus_hemma
+      action: homeassistant.turn_off
+  mode: single
+- id: '1682966642517'
+  alias: Wifistatus_Signe
+  description: Togglar hemstatus för Signe om på eller av Wifi Hagens
+  trigger:
+  - platform: state
+    entity_id:
+    - device_tracker.markus_iphone_2
+    from: home
+    to: not_home
+  - platform: state
+    entity_id:
+    - device_tracker.markus_iphone_2
+    from: not_home
+    to: home
+  - platform: time_pattern
+    minutes: /1
+  condition: []
+  action:
+  - if:
+    - condition: state
+      state: home
+      entity_id: device_tracker.markus_iphone_2
+    then:
+    - service: homeassistant.turn_on
+      data: {}
+      target:
+        entity_id: input_boolean.signe_hemma
+    else:
+    - service: homeassistant.turn_off
+      data: {}
+      target:
+        entity_id: input_boolean.signe_hemma
+  mode: single
+- id: '1682967024115'
+  alias: Wifistatus_Tina
+  description: Togglar hemstatus för Tina om på eller av Wifi Hagens
+  trigger:
+  - platform: state
+    entity_id:
+    - device_tracker.tinas_iphone_2_2
+    from: home
+    to: not_home
+  - platform: state
+    entity_id:
+    - device_tracker.tinas_iphone_2_2
+    from: not_home
+    to: home
+  - platform: time_pattern
+    minutes: /1
+  condition: []
+  action:
+  - if:
+    - condition: state
+      entity_id: device_tracker.tinas_iphone_2_2
+      state: home
+    then:
+    - service: homeassistant.turn_on
+      data: {}
+      target:
+        entity_id: input_boolean.tina_hemma
+    else:
+    - service: homeassistant.turn_off
+      data: {}
+      target:
+        entity_id: input_boolean.tina_hemma
+  mode: single
+- id: '1682970176770'
+  alias: Wifistatus_Elsa
+  description: Togglar hemstatus för Elsa om på eller av Wifi Hagens
+  trigger:
+  - platform: state
+    entity_id:
+    - device_tracker.iphone_12
+    from: home
+    to: not_home
+  - platform: state
+    entity_id:
+    - device_tracker.iphone_12
+    from: not_home
+    to: home
+  - platform: time_pattern
+    minutes: /1
+  condition: []
+  action:
+  - if:
+    - condition: state
+      state: home
+      entity_id: device_tracker.iphone_12
+    then:
+    - service: homeassistant.turn_on
+      data: {}
+      target:
+        entity_id: input_boolean.elsa_hemma
+    else:
+    - service: homeassistant.turn_off
+      data: {}
+      target:
+        entity_id: input_boolean.elsa_hemma
+  mode: single
+- id: '1682970803397'
+  alias: Away på
+  description: Togglar helpern "Away" om alla är av wifi eller någon är på
+  trigger:
+  - platform: state
+    entity_id:
+    - input_boolean.elsa_hemma
+    - input_boolean.signe_hemma
+    - input_boolean.tina_hemma
+    - input_boolean.markus_hemma
+    from: 'on'
+    to: 'off'
+  condition:
+  - condition: and
+    conditions:
+    - condition: state
+      entity_id: input_boolean.elsa_hemma
+      state: 'off'
+    - condition: state
+      entity_id: input_boolean.signe_hemma
+      state: 'off'
+    - condition: state
+      entity_id: input_boolean.tina_hemma
+      state: 'off'
+    - condition: state
+      entity_id: input_boolean.markus_hemma
+      state: 'off'
+  action:
+  - service: homeassistant.turn_on
+    data: {}
+    target:
+      entity_id: input_boolean.away
+  mode: single
+- id: '1682971556157'
+  alias: Away av
+  description: Togglar helpern "Away" om alla är av wifi eller någon är på
+  trigger:
+  - platform: state
+    entity_id:
+    - input_boolean.elsa_hemma
+    - input_boolean.signe_hemma
+    - input_boolean.tina_hemma
+    - input_boolean.markus_hemma
+    to: 'on'
+    from: 'off'
+  condition:
+  - condition: state
+    entity_id: input_boolean.away
+    state: 'on'
+  action:
+  - service: homeassistant.turn_off
+    data: {}
+    target:
+      entity_id: input_boolean.away
+  mode: single
+- id: '1683053508570'
+  alias: Köket läckage
+  description: Larmar när läckdetektorn i köket blir blöt
+  trigger:
+  - type: moist
+    platform: device
+    device_id: b112b9d72f59d9f3840481058c971d03
+    entity_id: binary_sensor.kitchen_leak_water_leak
+    domain: binary_sensor
+  condition: []
+  action:
+  - data:
+      message: Läcka i köket!
+      title: OBS!!! Läckage i köket!
+    action: notify.mobile_app_markus_16_pro
+  mode: single
+- id: '1683053748119'
+  alias: Kök läcksensor dåligt batteri
+  description: Larmar när läckdetektorn i köket har dåligt batteri
+  trigger:
+  - type: bat_low
+    platform: device
+    device_id: b112b9d72f59d9f3840481058c971d03
+    entity_id: binary_sensor.kitchen_leak_battery_low
+    domain: binary_sensor
+  condition: []
+  action:
+  - data:
+      message: Läcksensorn i köket har dåligt batteri
+      title: OBS! Läcksensorn i köket har dåligt batteri
+    action: notify.mobile_app_markus_16_pro
+  mode: single
+- id: '1683054584834'
+  alias: Sonos_Visa Sonos
+  description: Visar SOnos dashboard när någon av Sonosenheterna börjar spela
+  trigger:
+  - platform: device
+    device_id: 9b38b36725fd5cdd154c5987026771c2
+    domain: media_player
+    entity_id: media_player.matrum
+    type: playing
+  - platform: device
+    device_id: 9569558f02edb8b29c0559cbcd07a1bc
+    domain: media_player
+    entity_id: media_player.kok
+    type: playing
+  - platform: device
+    device_id: 3cdda2e9d985068c007650b2332fda59
+    domain: media_player
+    entity_id: media_player.vardagsrum
+    type: playing
+  condition: []
+  action:
+  - service: script.visa_sonos
+    data: {}
+  mode: single
+- id: '1683054934519'
+  alias: Sonos_Visa Elpriset
+  description: Visar Elpriset dashboard när alla Sonosenheterna slutat spela
+  trigger:
+  - platform: device
+    device_id: 9b38b36725fd5cdd154c5987026771c2
+    domain: media_player
+    entity_id: media_player.matrum
+    type: idle
+  - platform: device
+    device_id: 9569558f02edb8b29c0559cbcd07a1bc
+    domain: media_player
+    entity_id: media_player.kok
+    type: idle
+  - platform: device
+    device_id: 3cdda2e9d985068c007650b2332fda59
+    domain: media_player
+    entity_id: media_player.vardagsrum
+    type: idle
+  condition:
+  - condition: not
+    conditions:
+    - condition: device
+      device_id: 9b38b36725fd5cdd154c5987026771c2
+      domain: media_player
+      entity_id: media_player.matrum
+      type: is_playing
+    - condition: device
+      device_id: 9569558f02edb8b29c0559cbcd07a1bc
+      domain: media_player
+      entity_id: media_player.kok
+      type: is_playing
+    - condition: device
+      device_id: 3cdda2e9d985068c007650b2332fda59
+      domain: media_player
+      entity_id: media_player.vardagsrum
+      type: is_playing
+  action:
+  - service: script.visa_elpriset
+    data: {}
+  mode: single
+- id: '1692109905098'
+  alias: Glassbilen
+  description: Spelar glassbilljudet den dagen glassbilen kommer samt visar glassbil-dashboarden
+    på Nest
+  triggers:
+  - entity_id:
+    - input_boolean.away
+    from: 'on'
+    to: 'off'
+    trigger: state
+  - at: '16:00:00'
+    trigger: time
+  - at: '17:30:00'
+    trigger: time
+  conditions:
+  - condition: state
+    entity_id: sensor.glassbilen
+    attribute: truckIsActiveToday
+    state: true
+  actions:
+  - delay:
+      hours: 0
+      minutes: 2
+      seconds: 8
+      milliseconds: 0
+  - data: {}
+    entity_id: all
+    action: sonos.snapshot
+  - data:
+      volume_level: 0.5
+    target:
+      entity_id: media_player.vardagsrum, media_player.kok
+    action: media_player.volume_set
+  - data:
+      media_content_id: http://192.168.0.172:8123/local/hemglassljud.wav
+      media_content_type: music
+    target:
+      entity_id:
+      - media_player.kok
+      - media_player.vardagsrum
+    action: media_player.play_media
+  - delay:
+      hours: 0
+      minutes: 0
+      seconds: 8
+      milliseconds: 0
+  - data:
+      media_content_id: http://192.168.0.172:8123/local/hemglassljud.wav
+      media_content_type: music
+    target:
+      entity_id:
+      - media_player.kok
+      - media_player.vardagsrum
+    action: media_player.play_media
+  - delay:
+      hours: 0
+      minutes: 0
+      seconds: 7
+      milliseconds: 0
+  - data: {}
+    entity_id: all
+    action: sonos.restore
+  - data: {}
+    target:
+      entity_id: media_player.nesthub350f
+    action: media_player.turn_on
+  - data:
+      entity_id: media_player.nesthub350f
+      dashboard_path: dashboard-glassbilen
+      view_path: '0'
+    action: cast.show_lovelace_view
+  - data:
+      message: Glassbilen tutade hemma!
+    action: notify.mobile_app_markus_16_pro
+  mode: single
+- id: '1692552825315'
+  alias: Kameran ute natt
+  description: Sätter på kameran ute mellan 22-09:00
+  trigger:
+  - platform: time
+    at: '22:00:00'
+  condition: []
+  action:
+  - type: turn_off
+    device_id: 1c4de9ab44a8310061fcbfcd721b9c55
+    entity_id: 60617a4ad8388bdf551971de5a886794
+    domain: switch
+  mode: single
+- id: '1692552948097'
+  alias: Kameran ute av på dagen
+  description: Stänger av kameran ute kl. 09:00 om någon är hemma
+  trigger:
+  - platform: time
+    at: 09:00:00
+  condition:
+  - condition: state
+    entity_id: input_boolean.away
+    state: 'off'
+  action:
+  - type: turn_on
+    device_id: 1c4de9ab44a8310061fcbfcd721b9c55
+    entity_id: 60617a4ad8388bdf551971de5a886794
+    domain: switch
+  mode: single
+- &id002
+  id: '1693379689470'
+  alias: Tänd huset vid away off
+  description: ''
+  triggers:
+  - entity_id:
+    - input_boolean.away
+    from: 'on'
+    to: 'off'
+    trigger: state
+  conditions:
+  - condition: sun
+    after: sunset
+    after_offset: -01:00:00
+  actions:
+  - target:
+      entity_id: scene.tand_huset
+    metadata: {}
+    action: scene.turn_on
+    data: {}
+    enabled: true
+  - target:
+      entity_id: scene.tand_huset
+    metadata: {}
+    action: scene.turn_on
+    data: {}
+  - action: script.turn_on_all_lights
+    data: {}
+  - data: {}
+    action: script.visa_elpriset
+  - delay:
+      hours: 0
+      minutes: 1
+      seconds: 0
+      milliseconds: 0
+  - data: {}
+    action: script.visa_kontrollpanel_knapp
+  mode: single
+- *id002
+- id: '1693379773185'
+  alias: Släck huset vid away
+  description: ''
+  triggers:
+  - entity_id:
+    - input_boolean.away
+    from: 'off'
+    to: 'on'
+    trigger: state
+  conditions: []
+  actions:
+  - target:
+      entity_id: scene.slack_huset
+    metadata: {}
+    action: scene.turn_on
+    data: {}
+    enabled: true
+  - data: {}
+    target:
+      entity_id:
+      - media_player.matrum
+      - media_player.kok
+      - media_player.vardagsrum
+    action: media_player.media_stop
+  - action: script.turn_on
+    metadata: {}
+    data: {}
+    target:
+      entity_id: script.turn_off_all_lights
+  - delay:
+      hours: 0
+      minutes: 0
+      seconds: 30
+      milliseconds: 0
+  - action: script.turn_on
+    metadata: {}
+    data: {}
+    target:
+      entity_id: script.turn_off_all_lights
+  - delay:
+      hours: 0
+      minutes: 0
+      seconds: 30
+      milliseconds: 0
+  - action: script.turn_on
+    metadata: {}
+    data: {}
+    target:
+      entity_id: script.turn_off_all_lights
+  mode: single
+- id: '1693379894445'
+  alias: Strömavbrott i garaget
+  description: 'Om shelly för garageporten blir unavailable, larma om strömavbrott '
+  trigger:
+  - platform: state
+    entity_id:
+    - switch.garageport
+    from:
+    to: unavailable
+    for:
+      hours: 0
+      minutes: 10
+      seconds: 0
+  condition: []
+  action:
+  - data:
+      message: Strömavbrott i garaget?
+    action: notify.mobile_app_markus_16_pro
+  mode: single
+- id: '1693380163365'
+  alias: Strömavbrott i huset?
+  description: 'Om shelly för utebelysning blir unavailable, larma om strömavbrott '
+  trigger:
+  - platform: state
+    entity_id:
+    - switch.utebelysning
+    from:
+    to: unavailable
+    for:
+      hours: 0
+      minutes: 10
+      seconds: 0
+  condition: []
+  action:
+  - data:
+      message: Strömavbrott i huset?
+    action: notify.mobile_app_markus_16_pro
+  mode: single
+- id: '1694100842906'
+  alias: Kameran på om den slås av
+  description: Om uttaget för utomhuskameran stängs av och är avslaget i mer än två
+    minuter, sätt på den igen
+  trigger:
+  - platform: state
+    entity_id:
+    - switch.kameran
+    from: 'on'
+    to: 'off'
+    for:
+      hours: 0
+      minutes: 2
+      seconds: 0
+  condition:
+  - condition: state
+    entity_id: switch.kameran
+    state: 'off'
+  action:
+  - type: turn_on
+    device_id: cfe2b146c20ca25ad949d62c6acc1ada
+    entity_id: 0a5dff4516d5d587df60471bcb49c172
+    domain: switch
+  - data:
+      message: 'Kameran slogs på efter att uttaget varit av i mer än två minuter '
+    action: notify.mobile_app_markus_16_pro
+  mode: single
+- id: '1694776938260'
+  alias: Stäng garage vid away
+  description: ''
+  trigger:
+  - platform: state
+    entity_id:
+    - input_boolean.away
+    from: 'off'
+    to: 'on'
+    for:
+      hours: 0
+      minutes: 30
+      seconds: 0
+  condition:
+  - type: is_open
+    condition: device
+    device_id: a5738690b1300f5eed192f8558c5967b
+    entity_id: 3e12a810de8e07afd2ac3673dd2dc62b
+    domain: binary_sensor
+  - condition: not
+    conditions:
+    - condition: zone
+      entity_id: device_tracker.elsas_iphone
+      zone: zone.hemma
+  - condition: not
+    conditions:
+    - condition: zone
+      entity_id: device_tracker.markus_iphone_2_2
+      zone: zone.hemma
+  - condition: not
+    conditions:
+    - condition: zone
+      entity_id: device_tracker.tinas_iphone_2
+      zone: zone.hemma
+  action:
+  - service: script.stang_garaget
+    data: {}
+  mode: single
+- id: '1694777415148'
+  alias: Stäng garaget om det är kallt
+  description: ''
+  trigger:
+  - type: temperature
+    platform: device
+    device_id: a13600039fe9cbcd308e10a838bed7f8
+    entity_id: ebeea4724512a52c3d926fcfae0673a2
+    domain: sensor
+    for:
+      hours: 0
+      minutes: 30
+      seconds: 0
+    below: 5
+  condition:
+  - type: is_open
+    condition: device
+    device_id: a5738690b1300f5eed192f8558c5967b
+    entity_id: 3e12a810de8e07afd2ac3673dd2dc62b
+    domain: binary_sensor
+  action:
+  - service: script.stang_garaget
+    data: {}
+  - service: notify.mobile_app_markus_iphone
+    data:
+      message: Garaget stängdes för det är kallt!
+  mode: single
+- id: '1694975127943'
+  alias: Stäng garaget om det är sent
+  description: ''
+  trigger:
+  - platform: time
+    at: '22:00:00'
+  condition:
+  - type: is_open
+    condition: device
+    device_id: a5738690b1300f5eed192f8558c5967b
+    entity_id: 3e12a810de8e07afd2ac3673dd2dc62b
+    domain: binary_sensor
+  - condition: or
+    conditions:
+    - condition: state
+      entity_id: weather.hagen
+      state: windy-variant
+    - condition: or
+      conditions:
+      - condition: state
+        entity_id: weather.hagen
+        state: windy-variant
+    - condition: or
+      conditions:
+      - condition: state
+        entity_id: weather.hagen
+        state: lightning-rainy
+    - condition: or
+      conditions:
+      - condition: state
+        entity_id: weather.hagen
+        state: lightning
+    - condition: or
+      conditions:
+      - condition: state
+        entity_id: weather.hagen
+        state: pouring
+    - condition: or
+      conditions:
+      - condition: state
+        entity_id: weather.hagen
+        state: rainy
+    - condition: or
+      conditions:
+      - condition: state
+        entity_id: weather.hagen
+        state: snowy
+  action:
+  - service: script.stang_garaget
+    data: {}
+  - service: notify.mobile_app_markus_iphone
+    data:
+      message: Garaget stängdes eftersom det är sent och dåligt väder
+  mode: single
+- &id003
+  id: '1694980055250'
+  alias: Släck huset när utebelysning släcks efter 21:30
+  description: ''
+  triggers:
+  - type: turned_off
+    device_id: 503987c70c05a91e0555a428f7a6d0d4
+    entity_id: 5244868de3b21cbbd9087504065f7dc0
+    domain: switch
+    trigger: device
+  conditions:
+  - condition: time
+    after: '20:30:00'
+  actions:
+  - metadata: {}
+    action: scene.turn_on
+    data: {}
+    target:
+      entity_id: scene.slack_huset
+    enabled: false
+  - action: script.turn_on
+    metadata: {}
+    data: {}
+    target:
+      entity_id: script.turn_off_all_lights
+  - delay:
+      hours: 0
+      minutes: 0
+      seconds: 30
+      milliseconds: 0
+  - action: script.turn_on
+    metadata: {}
+    data: {}
+    target:
+      entity_id: script.turn_off_all_lights
+  - delay:
+      hours: 0
+      minutes: 0
+      seconds: 30
+      milliseconds: 0
+  - action: script.turn_on
+    metadata: {}
+    data: {}
+    target:
+      entity_id: script.turn_off_all_lights
+  mode: single
+- *id003
+- id: '1695061219275'
+  alias: Öppna garaget
+  description: Automation som kör script öppna garaget om knapp Öppna garaget trycks
+    ned
+  trigger:
+  - platform: state
+    entity_id:
+    - input_button.oppna_garaget
+  condition: []
+  action:
+  - service: script.oppna_garaget
+    data: {}
+  mode: single
+- id: '1695061286829'
+  alias: Stäng garaget
+  description: Automation som kör script stäng garaget om knapp Stäng garaget trycks
+    ned
+  trigger:
+  - platform: state
+    entity_id:
+    - input_button.stang_garaget
+  condition: []
+  action:
+  - service: script.stang_garaget
+    data: {}
+  mode: single
+- id: '1695095869893'
+  alias: Starta om kameran ute om den inte svarar
+  description: ''
+  trigger:
+  - platform: state
+    entity_id:
+    - switch.utomhus_privacy
+    from:
+    to: unavailable
+    for:
+      hours: 0
+      minutes: 2
+      seconds: 0
+  condition: []
+  action:
+  - type: turn_off
+    device_id: cfe2b146c20ca25ad949d62c6acc1ada
+    entity_id: 0a5dff4516d5d587df60471bcb49c172
+    domain: switch
+  - delay:
+      hours: 0
+      minutes: 0
+      seconds: 10
+      milliseconds: 0
+  - type: turn_on
+    device_id: cfe2b146c20ca25ad949d62c6acc1ada
+    entity_id: 0a5dff4516d5d587df60471bcb49c172
+    domain: switch
+  - service: notify.mobile_app_markus_iphone
+    data:
+      message: Startade om kameran ute eftersom den blev unavailable
+  mode: single
+- id: '1695146333875'
+  alias: 'Tänd på kvällen '
+  description: 'Tänder huset och utebelysningen 1 timme innan solnedgång '
+  triggers:
+  - event: sunset
+    offset: -02:00:00
+    trigger: sun
+  conditions:
+  - condition: time
+    before: '22:00:00'
+    weekday:
+    - mon
+    - tue
+    - wed
+    - thu
+    - fri
+    - sat
+    - sun
+  - condition: state
+    entity_id: input_boolean.away
+    state: 'off'
+  actions:
+  - action: scene.turn_on
+    metadata: {}
+    data: {}
+    target:
+      entity_id: scene.tand_huset
+  - delay:
+      hours: 0
+      minutes: 0
+      seconds: 10
+      milliseconds: 0
+  - action: scene.turn_on
+    metadata: {}
+    data: {}
+    target:
+      entity_id: scene.tand_huset
+  mode: single
+- id: '1695618432101'
+  alias: Släck ute vid soluppgång
+  description: 'Släcker utebelysningen 1 timme efter soluppgång '
+  trigger:
+  - platform: sun
+    event: sunrise
+    offset: 00:30:00
+  condition: []
+  action:
+  - type: turn_off
+    device_id: 503987c70c05a91e0555a428f7a6d0d4
+    entity_id: 5244868de3b21cbbd9087504065f7dc0
+    domain: switch
+  - type: turn_off
+    device_id: fb60cec24ed4b635cfc2ed360cd60633
+    entity_id: 4af747d10fa2f84d91098553aad91655
+    domain: switch
+  mode: single
+- id: '1697586802252'
+  alias: Motion-activated Light
+  description: ''
+  use_blueprint:
+    path: homeassistant/motion_light.yaml
+    input:
+      motion_entity: binary_sensor.motion_sensor_badrum_uppe_occupancy
+      light_target:
+        area_id: 3e25344f9402e2f7b18062b3920e0c21
+- id: '1697586919315'
+  alias: Tvättstugan motion
+  description: 'Tänder i tvättstugan '
+  use_blueprint:
+    path: homeassistant/motion_light.yaml
+    input:
+      motion_entity: binary_sensor.motion_sensor_occupancy
+      light_target:
+        area_id: 3e25344f9402e2f7b18062b3920e0c21
+- id: '1698515840099'
+  alias: Lampan vid soptunnan
+  description: ''
+  trigger:
+  - platform: device
+    type: changed_states
+    device_id: 503987c70c05a91e0555a428f7a6d0d4
+    entity_id: 5244868de3b21cbbd9087504065f7dc0
+    domain: switch
+    for:
+      hours: 0
+      minutes: 0
+      seconds: 2
+  condition: []
+  action:
+  - if:
+    - condition: device
+      type: is_on
+      device_id: 503987c70c05a91e0555a428f7a6d0d4
+      entity_id: 5244868de3b21cbbd9087504065f7dc0
+      domain: switch
+    then: []
+  mode: single
+- id: '1700834675876'
+  alias: Frostvakt SPA
+  description: ''
+  trigger:
+  - platform: state
+    entity_id:
+    - input_boolean.prisadaption
+    from:
+    to:
+  condition: []
+  action:
+  - if:
+    - condition: state
+      entity_id: input_boolean.prisadaption
+      state: 'off'
+    then:
+    - type: turn_on
+      device_id: fbc2567b541d14190701fd34c1ffa02f
+      entity_id: bcd964988e80d152ede32e9f24a1521a
+      domain: switch
+    else:
+    - type: turn_off
+      device_id: fbc2567b541d14190701fd34c1ffa02f
+      entity_id: bcd964988e80d152ede32e9f24a1521a
+      domain: switch
+  mode: single
+- id: '1700835038514'
+  alias: Varmvatten SPA
+  description: ''
+  trigger:
+  - platform: state
+    entity_id:
+    - input_boolean.prisadaption
+    from:
+    to:
+  condition: []
+  action:
+  - if:
+    - condition: state
+      entity_id: input_boolean.prisadaption
+      state: 'off'
+    then:
+    - type: turn_off
+      device_id: 8828a317fdd3b0b840a2f25fd5c54844
+      entity_id: 9fe3c93d4ac1c53d06d614efb2d20823
+      domain: switch
+    else:
+    - type: turn_on
+      device_id: 8828a317fdd3b0b840a2f25fd5c54844
+      entity_id: 9fe3c93d4ac1c53d06d614efb2d20823
+      domain: switch
+  mode: single
+- id: '1700837292017'
+  alias: Brandlarm
+  description: ''
+  trigger:
+  - platform: numeric_state
+    entity_id:
+    - sensor.termometrar
+    for:
+      hours: 0
+      minutes: 0
+      seconds: 5
+    above: 45
+  condition: []
+  action:
+  - data:
+      message: Varmt i huset!! Kolla upp!!
+      title: Varmt i huset!! Kolla alla tempgivare!!
+      data:
+        push:
+          sound:
+            name: default
+            critical: 1
+            volume: 1
+    action: notify.mobile_app_markus_16_pro
+  mode: single
+- id: '1700917604399'
+  alias: 'Prisadaption periodisk '
+  description: ''
+  trigger:
+  - platform: time_pattern
+    minutes: /30
+  condition:
+  - condition: or
+    conditions:
+    - condition: state
+      entity_id: sensor.tibber_price_level
+      state: VERY_EXPENSIVE
+    - condition: state
+      entity_id: sensor.tibber_price_level
+      state: EXPENSIVE
+      enabled: false
+  - condition: state
+    entity_id: input_boolean.prisadaption
+    state: 'off'
+  action:
+  - service: input_boolean.turn_on
+    data: {}
+    target:
+      entity_id: input_boolean.prisadaption
+  mode: single
+- id: '1706276308282'
+  alias: Ledstrip demo
+  description: ''
+  trigger: []
+  condition: []
+  action:
+  - delay:
+      hours: 0
+      minutes: 0
+      seconds: 5
+      milliseconds: 0
+  - service: light.turn_on
+    data:
+      brightness_pct: 100
+      transition: 2
+    target:
+      device_id: 58d9f77197629f2a7424ddfcb080726e
+  - delay:
+      hours: 0
+      minutes: 0
+      seconds: 3
+      milliseconds: 0
+  - service: light.turn_off
+    data:
+      transition: 2
+    target:
+      device_id: 58d9f77197629f2a7424ddfcb080726e
+  mode: single
+- id: '1713703156228'
+  alias: Barskåpet
+  description: ''
+  trigger:
+  - type: opened
+    platform: device
+    device_id: a9034f70254ad1350c87d3d5cd93aee5
+    entity_id: b4ac5b363b4927f660c7d3d1d62a7e1f
+    domain: binary_sensor
+  condition: []
+  action:
+  - action: notify.mobile_app_markus_16_pro
+    data:
+      message: 'Barskåpet i vardagsrummet öppnades '
+  mode: single
+- id: '1713815228996'
+  alias: Poolpump SPA
+  description: Kör poolpumpen när det är billig el
+  trigger:
+  - platform: state
+    entity_id:
+    - input_boolean.prisadaption
+    from:
+    for:
+      hours: 0
+      minutes: 0
+      seconds: 1
+  condition: []
+  action:
+  - if:
+    - condition: state
+      entity_id: input_boolean.prisadaption
+      state: 'on'
+      for:
+        hours: 0
+        minutes: 0
+        seconds: 0
+    then:
+    - service: notify.mobile_app_markus_iphone
+      data:
+        message: Poolpumpen stannade pga prisadaption
+    else:
+    - if:
+      - condition: state
+        entity_id: input_boolean.prisadaption
+        state: 'off'
+        for:
+          hours: 0
+          minutes: 0
+          seconds: 0
+      then:
+      - service: notify.mobile_app_markus_iphone
+        data:
+          message: Poolpumpen startade pga prisadaption
+  mode: single
+- id: '1714415794464'
+  alias: Barskåpskollen i matrum
+  description: ''
+  trigger:
+  - type: opened
+    platform: device
+    device_id: a9034f70254ad1350c87d3d5cd93aee5
+    entity_id: b4ac5b363b4927f660c7d3d1d62a7e1f
+    domain: binary_sensor
+  condition: []
+  action:
+  - action: notify.mobile_app_markus_16_pro
+    data:
+      message: 'Barskåpet i matrummet öppnades '
+  mode: single
+- id: '1714484748717'
+  alias: Kyl kollen
+  description: ''
+  trigger:
+  - type: opened
+    platform: device
+    device_id: f848c5bf79790df3afb3d108b3b7f23c
+    entity_id: 86f23af9aae3cad6636b49762e6b831d
+    domain: binary_sensor
+  condition: []
+  action:
+  - data:
+      message: 'Kylen utomhus öppnades '
+    action: notify.mobile_app_markus_16_pro
+  mode: single
+- id: '1715590252828'
+  alias: Backspola
+  description: ''
+  triggers:
+  - type: power
+    device_id: bee57999ba859dcc80557ed18e52e2f2
+    entity_id: 704d2c39723b3d0502c08332dc631952
+    domain: sensor
+    below: 530
+    for:
+      hours: 1
+      minutes: 0
+      seconds: 10
+    trigger: device
+  conditions:
+  - condition: state
+    entity_id: input_boolean.backspola
+    state: 'off'
+  - condition: device
+    type: is_on
+    device_id: bee57999ba859dcc80557ed18e52e2f2
+    entity_id: 43e8b744186ab889c8008ae5a4a319d1
+    domain: switch
+  - condition: state
+    entity_id: input_boolean.poolpump_paused
+    state: 'off'
+  actions:
+  - metadata: {}
+    data: {}
+    target:
+      entity_id: input_boolean.backspola
+    action: input_boolean.turn_on
+  - action: notify.mobile_app_markus_16_pro
+    data:
+      message: Backspola!
+  mode: single
+- id: '1715624363628'
+  alias: Poolpump paus
+  description: ''
+  triggers:
+  - type: power
+    device_id: bee57999ba859dcc80557ed18e52e2f2
+    entity_id: 704d2c39723b3d0502c08332dc631952
+    domain: sensor
+    below: 510
+    for:
+      hours: 0
+      minutes: 0
+      seconds: 3
+    trigger: device
+  conditions:
+  - condition: device
+    type: is_on
+    device_id: bee57999ba859dcc80557ed18e52e2f2
+    entity_id: 43e8b744186ab889c8008ae5a4a319d1
+    domain: switch
+  actions:
+  - type: turn_off
+    device_id: bee57999ba859dcc80557ed18e52e2f2
+    entity_id: 43e8b744186ab889c8008ae5a4a319d1
+    domain: switch
+  - target:
+      entity_id: input_boolean.poolpump_paused
+    data: {}
+    action: input_boolean.turn_on
+  - metadata: {}
+    data:
+      message: Pausade poolpumpen
+      title: Poolpumpen pausades
+    action: notify.mobile_app_markus_16_pro
+  - delay:
+      hours: 0
+      minutes: 15
+      seconds: 0
+      milliseconds: 0
+  - type: turn_on
+    device_id: bee57999ba859dcc80557ed18e52e2f2
+    entity_id: 43e8b744186ab889c8008ae5a4a319d1
+    domain: switch
+  - target:
+      entity_id: input_boolean.poolpump_paused
+    data: {}
+    action: input_boolean.turn_off
+  mode: single
+- id: '1715624632663'
+  alias: Backspola av
+  description: ''
+  trigger:
+  - type: power
+    platform: device
+    device_id: bee57999ba859dcc80557ed18e52e2f2
+    entity_id: 704d2c39723b3d0502c08332dc631952
+    domain: sensor
+    for:
+      hours: 1
+      minutes: 0
+      seconds: 10
+    above: 530
+  condition:
+  - condition: state
+    entity_id: input_boolean.backspola
+    state: 'on'
+  - condition: device
+    type: is_on
+    device_id: bee57999ba859dcc80557ed18e52e2f2
+    entity_id: 43e8b744186ab889c8008ae5a4a319d1
+    domain: switch
+  action:
+  - service: input_boolean.turn_off
+    target:
+      entity_id: input_boolean.backspola
+    data: {}
+  - service: notify.mobile_app_markus_iphone
+    data:
+      message: Backspolning ej längre nödvändig
+      title: Backspola avslaget
+  mode: single
+- id: '1732739461937'
+  alias: Stäng av prisadaption kl 04
+  description: ''
+  trigger:
+  - platform: time
+    at: 04:00:00
+  condition: []
+  action:
+  - action: input_boolean.turn_off
+    metadata: {}
+    data: {}
+    target:
+      entity_id: input_boolean.prisadaption
+  mode: single
+- id: '1735514622429'
+  alias: Släck i tvättstugan
+  description: ''
+  triggers:
+  - type: no_motion
+    device_id: e75b5efdd94b9ea2cf6105aa3fa71300
+    entity_id: 53f707952e2f5e8a9bbac451358df20c
+    domain: binary_sensor
+    for:
+      hours: 0
+      minutes: 7
+      seconds: 0
+    trigger: device
+    enabled: true
+  - type: no_motion
+    device_id: 521a70c9019b0ef2c71e46b4da5bd4e9
+    entity_id: 90e79e8c1c35b09e2a4838eb7f565853
+    domain: binary_sensor
+    trigger: device
+    enabled: false
+  conditions: []
+  actions:
+  - type: turn_off
+    device_id: 645014266dd274186b3b2d56aadcff0c
+    entity_id: 01ee1484e32f7a495c61bf55763a94d8
+    domain: light
+  - type: turn_off
+    device_id: 776558f384150ac1d83c66dc3fd2d9c9
+    entity_id: 165918c980bf664e8a1c87160bddcd02
+    domain: light
+  - type: turn_off
+    device_id: bed258104ac407f0df3c998f36499838
+    entity_id: 4da24bdf0fb4d679b810544445399755
+    domain: light
+  mode: single
+- id: '1735514675107'
+  alias: Tänd i tvättstugan
+  description: ''
+  triggers:
+  - type: motion
+    device_id: e75b5efdd94b9ea2cf6105aa3fa71300
+    entity_id: 53f707952e2f5e8a9bbac451358df20c
+    domain: binary_sensor
+    trigger: device
+    enabled: true
+  - type: motion
+    device_id: 521a70c9019b0ef2c71e46b4da5bd4e9
+    entity_id: 90e79e8c1c35b09e2a4838eb7f565853
+    domain: binary_sensor
+    trigger: device
+    enabled: false
+  conditions: []
+  actions:
+  - type: turn_on
+    device_id: 645014266dd274186b3b2d56aadcff0c
+    entity_id: 01ee1484e32f7a495c61bf55763a94d8
+    domain: light
+    brightness_pct: 100
+  - type: turn_on
+    device_id: 776558f384150ac1d83c66dc3fd2d9c9
+    entity_id: 165918c980bf664e8a1c87160bddcd02
+    domain: light
+    brightness_pct: 100
+  - type: turn_on
+    device_id: bed258104ac407f0df3c998f36499838
+    entity_id: 4da24bdf0fb4d679b810544445399755
+    domain: light
+    brightness_pct: 100
+  mode: single
+- id: '1738046923176'
+  alias: Tänd ute på morgonen
+  description: ''
+  triggers:
+  - type: turned_on
+    device_id: 403d8c8cd7796067fd916ad70c67e66b
+    entity_id: 1909e5570a7d6489e8290a6865ebb710
+    domain: light
+    trigger: device
+    for:
+      hours: 0
+      minutes: 0
+      seconds: 2
+  conditions:
+  - condition: time
+    after: 04:50:00
+    before: 08:00:00
+  - condition: state
+    entity_id: sun.sun
+    state: below_horizon
+  actions:
+  - type: turn_on
+    device_id: 503987c70c05a91e0555a428f7a6d0d4
+    entity_id: 5244868de3b21cbbd9087504065f7dc0
+    domain: switch
+  mode: single
+- id: '1741424736798'
+  alias: 'badrum motion sensor status '
+  description: Slår på när motion sensor detekterar rörelse, slår av efter 1:30
+  triggers:
+  - type: motion
+    device_id: 521a70c9019b0ef2c71e46b4da5bd4e9
+    entity_id: 90e79e8c1c35b09e2a4838eb7f565853
+    domain: binary_sensor
+    trigger: device
+  conditions: []
+  actions:
+  - action: input_boolean.turn_on
+    metadata: {}
+    data: {}
+    target:
+      entity_id: input_boolean.badrum_motion_sensor_status
+  - delay:
+      hours: 1
+      minutes: 30
+      seconds: 0
+      milliseconds: 0
+  - action: input_boolean.turn_off
+    metadata: {}
+    data: {}
+    target:
+      entity_id: input_boolean.badrum_motion_sensor_status
+  mode: single
+- id: '1742760632346'
+  alias: Ledstrip show
+  description: ''
+  triggers: []
+  conditions: []
+  actions:
+  - delay:
+      hours: 0
+      minutes: 0
+      seconds: 5
+      milliseconds: 0
+  - action: light.turn_on
+    metadata: {}
+    data:
+      brightness_pct: 100
+      transition: 4
+    target:
+      device_id: 5ca24f3faa19428c2d3ede7e2262b356
+  - delay:
+      hours: 0
+      minutes: 0
+      seconds: 1
+      milliseconds: 0
+  - action: light.turn_off
+    metadata: {}
+    data:
+      transition: 4
+    target:
+      device_id: 5ca24f3faa19428c2d3ede7e2262b356
+  mode: single
+- id: '1742921902036'
+  alias: Tänd ute på kvällen
+  description: 'Tänder utebelysningen 1 timme innan solnedgång '
+  triggers:
+  - event: sunset
+    offset: -02:00:00
+    trigger: sun
+  conditions:
+  - condition: time
+    before: '22:00:00'
+    weekday:
+    - mon
+    - tue
+    - wed
+    - thu
+    - fri
+    - sat
+    - sun
+  actions:
+  - type: turn_on
+    device_id: 503987c70c05a91e0555a428f7a6d0d4
+    entity_id: 5244868de3b21cbbd9087504065f7dc0
+    domain: switch
+  - type: turn_on
+    device_id: fb60cec24ed4b635cfc2ed360cd60633
+    entity_id: 4af747d10fa2f84d91098553aad91655
+    domain: switch
+  mode: single
+- id: '1745499411351'
+  alias: Poolvärmare start
+  description: ''
+  triggers:
+  - trigger: numeric_state
+    entity_id:
+    - sensor.heat_pump_ambient_temperature
+    for:
+      hours: 0
+      minutes: 30
+      seconds: 0
+    above: 10
+  - trigger: state
+    entity_id:
+    - input_boolean.prisadaption
+    from: 'on'
+    to: 'off'
+  conditions:
+  - condition: state
+    entity_id: switch.heat_pump_on_off
+    state: 'off'
+  - condition: state
+    entity_id: input_boolean.prisadaption
+    state: 'off'
+  - condition: numeric_state
+    entity_id: sensor.heat_pump_ambient_temperature
+    above: 10
+  actions:
+  - action: input_boolean.turn_on
+    metadata: {}
+    data: {}
+    target:
+      entity_id: input_boolean.poolvarmare_borstatus
+  - delay:
+      hours: 0
+      minutes: 0
+      seconds: 2
+      milliseconds: 0
+  - action: switch.turn_on
+    target:
+      entity_id: switch.heat_pump_on_off
+    data: {}
+  - action: notify.mobile_app_markus_16_pro
+    metadata: {}
+    data:
+      message: Poolvärmaren startade
+      title: Poolvärmaren startade
+- id: '1745501202799'
+  alias: Poolvärmare stopp
+  description: ''
+  triggers:
+  - trigger: numeric_state
+    entity_id:
+    - sensor.heat_pump_ambient_temperature
+    for:
+      hours: 1
+      minutes: 30
+      seconds: 0
+    below: 10
+  - trigger: state
+    entity_id:
+    - input_boolean.prisadaption
+    from: 'off'
+    to: 'on'
+    for:
+      hours: 0
+      minutes: 5
+      seconds: 0
+  conditions:
+  - condition: state
+    entity_id: switch.heat_pump_on_off
+    state: 'on'
+  actions:
+  - action: input_boolean.turn_off
+    metadata: {}
+    data: {}
+    target:
+      entity_id: input_boolean.poolvarmare_borstatus
+  - delay:
+      hours: 0
+      minutes: 0
+      seconds: 2
+      milliseconds: 0
+  - action: switch.turn_off
+    target:
+      entity_id:
+      - switch.heat_pump_on_off
+    data: {}
+  - action: notify.mobile_app_markus_16_pro
+    metadata: {}
+    data:
+      message: Poolvärmaren stoppades
+      title: Poolvärmaren stoppades
+  mode: single
+- id: '1745522293034'
+  alias: Poolvärmare status stopp
+  description: ''
+  triggers:
+  - trigger: state
+    entity_id:
+    - switch.heat_pump_on_off
+    from: 'on'
+    to: 'off'
+  conditions:
+  - condition: state
+    entity_id: input_boolean.poolvarmare_borstatus
+    state: 'on'
+  actions:
+  - action: notify.mobile_app_markus_16_pro
+    metadata: {}
+    data:
+      message: 'Poolvärmaren stannade av sig själv '
+      title: Poolvärmaren stannade av sig själv
+  mode: single
+- id: '1745522370204'
+  alias: Poolvärmare status start
+  description: ''
+  triggers:
+  - trigger: state
+    entity_id:
+    - switch.heat_pump_on_off
+    from: 'off'
+    to: 'on'
+  conditions:
+  - condition: state
+    entity_id: input_boolean.poolvarmare_borstatus
+    state: 'off'
+  actions:
+  - action: notify.mobile_app_markus_16_pro
+    metadata: {}
+    data:
+      message: 'Poolvärmaren startade av sig själv '
+      title: Poolvärmaren startade av sig själv
+  mode: single
+- id: '1745525411812'
+  alias: Poolvärmare driftläge
+  description: ''
+  triggers:
+  - trigger: state
+    entity_id:
+    - input_select.heatpump_mode
+  conditions: []
+  actions:
+  - action: modbus.write_register
+    metadata: {}
+    data:
+      hub: modbustcp
+      address: 1002
+      slave: 1
+      value: "{% if trigger.to_state.state == 'Kylläge' %}\n  0\n{% elif trigger.to_state.state
+        == 'Autoläge' %}\n  1\n{% elif trigger.to_state.state == 'Värmeläge' %}\n
+        \ 2\n{% endif %}\n"
+  mode: single
+- id: '1749570894067'
+  alias: Dränkpump status
+  description: ''
+  triggers:
+  - type: power
+    device_id: fbc2567b541d14190701fd34c1ffa02f
+    entity_id: 94a6a3464ec84e81aa1de0855b0b5f37
+    domain: sensor
+    trigger: device
+    above: 30
+    for:
+      hours: 0
+      minutes: 0
+      seconds: 5
+  - type: power
+    device_id: fbc2567b541d14190701fd34c1ffa02f
+    entity_id: 94a6a3464ec84e81aa1de0855b0b5f37
+    domain: sensor
+    trigger: device
+    below: 30
+    for:
+      hours: 0
+      minutes: 0
+      seconds: 5
+  conditions: []
+  actions:
+  - if:
+    - type: is_power
+      condition: device
+      device_id: fbc2567b541d14190701fd34c1ffa02f
+      entity_id: 94a6a3464ec84e81aa1de0855b0b5f37
+      domain: sensor
+      above: 30
+    then:
+    - action: notify.mobile_app_markus_16_pro
+      metadata: {}
+      data:
+        message: Dränkpumpen startade!
+    else:
+    - if:
+      - type: is_power
+        condition: device
+        device_id: fbc2567b541d14190701fd34c1ffa02f
+        entity_id: 94a6a3464ec84e81aa1de0855b0b5f37
+        domain: sensor
+        below: 30
+      then:
+      - action: notify.mobile_app_markus_16_pro
+        metadata: {}
+        data:
+          message: Dränkpumpen stoppades!
+  mode: single
+- id: '1749571622028'
+  alias: Dränkpump spänning status
+  description: ''
+  triggers:
+  - trigger: state
+    entity_id:
+    - sensor.drankpump_power
+    attribute: voltage
+    to: '0'
+    for:
+      hours: 0
+      minutes: 0
+      seconds: 5
+  conditions: []
+  actions:
+  - action: notify.mobile_app_markus_16_pro
+    metadata: {}
+    data:
+      message: Dränkpumpens uttag har ingen spänning!
+  mode: single
+- id: '1753793732123'
+  alias: Controller - IKEA E2001/E2002 STYRBAR Remote control
+  description: ''
+  use_blueprint:
+    path: EPMatt/ikea_e2001_e2002_old.yaml
+    input:
+      integration: Zigbee2MQTT
+      controller_entity: sensor.0xb4e3f9fffe0c0772_0xb4e3f9fffe0c0772_action
+      action_button_left_short: []
+      helper_last_controller_event: input_text.last_controller_event
+      action_button_right_short: []
+- id: '1753796624113'
+  alias: Styrbar - Växla aktiv lampa
+  triggers:
+  - topic: zigbee2mqtt/0xb4e3f9fffe0c0772
+    trigger: mqtt
+  conditions:
+  - condition: template
+    value_template: '{{ trigger.payload_json.action in [''arrow_left_click'', ''arrow_right_click'']
+      }}
+
+      '
+  actions:
+  - variables:
+      current: '{{ states(''input_select.aktiv_lampa'') }}'
+      lampor:
+      - light.vardagsrum_1
+      - light.vardagsrum_2
+      - light.vardagsrum_3
+      - light.vardagsrum_4
+      index: '{{ lampor.index(current) }}
+
+        '
+  - data:
+      entity_id: input_select.aktiv_lampa
+      option: '{% set step = -1 if trigger.payload_json.action == ''arrow_left_click''
+        else 1 %} {% set new_index = (index + step) % lampor | length %} {{ lampor[new_index]
+        }}
+
+        '
+    action: input_select.select_option
+  - repeat:
+      count: 2
+      sequence:
+      - data:
+          entity_id: '{{ states(''input_select.aktiv_lampa'') }}'
+        action: light.turn_off
+      - delay:
+          hours: 0
+          minutes: 0
+          seconds: 0
+          milliseconds: 250
+      - data:
+          entity_id: '{{ states(''input_select.aktiv_lampa'') }}'
+        action: light.turn_on
+      - delay:
+          hours: 0
+          minutes: 0
+          seconds: 0
+          milliseconds: 250
+  - action: notify.mobile_app_markus_16_pro
+    metadata: {}
+    data:
+      message: 'Vald lampa: {{ states(''input_select.aktiv_lampa'') }}'
+    enabled: false
+- id: '1753796700538'
+  alias: Styrbar - Dimma upp och ner aktiv lampa
+  description: ''
+  triggers:
+  - topic: zigbee2mqtt/0xb4e3f9fffe0c0772
+    trigger: mqtt
+  conditions:
+  - condition: template
+    value_template: '{{ trigger.payload_json.action in [''on'', ''off''] }}'
+    enabled: true
+  actions:
+  - data:
+      entity_id: '{{ states(''input_select.aktiv_lampa'') }}'
+      brightness_step_pct: "{% if trigger.payload_json.action == 'on' %}\n  10\n{%
+        else %}\n  -10\n{% endif %}\n"
+    action: light.turn_on
+  - data:
+      message: 'Styrbar: {{ trigger.payload_json.action }}'
+    action: notify.mobile_app_markus_16_pro
+    enabled: false
+- id: '1753803872571'
+  alias: Styrbar - Tänd/släck hela huset
+  description: ''
+  triggers:
+  - topic: zigbee2mqtt/0xb4e3f9fffe0c0772
+    trigger: mqtt
+  conditions:
+  - condition: template
+    value_template: '{{ trigger.payload_json.action in [''brightness_move_up'', ''brightness_move_down'']
+      }}
+
+      '
+  actions:
+  - choose:
+    - conditions:
+      - condition: template
+        value_template: '{{ trigger.payload_json.action == ''brightness_move_up''
+          }}'
+      sequence:
+      - action: script.tand_huset
+    - conditions:
+      - condition: template
+        value_template: '{{ trigger.payload_json.action == ''brightness_move_down''
+          }}'
+      sequence:
+      - action: script.slack_huset
+  - data:
+      message: '{{ trigger.payload_json.action }}'
+    action: notify.mobile_app_markus_16_pro
+- id: '1755603303709'
+  alias: Backspola poolen reminder
+  description: ''
+  triggers:
+  - at: '18:15:00'
+    trigger: time
+  conditions:
+  - condition: state
+    entity_id: input_boolean.backspola
+    state: 'on'
+    for:
+      hours: 0
+      minutes: 30
+      seconds: 0
+  actions:
+  - data: {}
+    entity_id: all
+    action: sonos.snapshot
+  - data:
+      volume_level: 0.5
+    target:
+      entity_id: media_player.vardagsrum, media_player.kok
+    action: media_player.volume_set
+  - data:
+      entity_id: media_player.kok
+      language: sv
+      message: God afton! Det är dags att backspola poolen.
+    action: tts.google_say
+  - delay:
+      hours: 0
+      minutes: 0
+      seconds: 7
+      milliseconds: 0
+  - data: {}
+    entity_id: all
+    action: sonos.restore
+  - action: notify.mobile_app_markus_16_pro
+    data:
+      message: Påminnelse att backspola poolen!
+  mode: single
+- id: '1756190251699'
+  alias: Poolen stänga för säsong
+  description: ''
+  triggers:
+  - at: '18:22:00'
+    trigger: time
+    weekday:
+    - mon
+    - tue
+    - wed
+    - thu
+    - fri
+    - sat
+    - sun
+  conditions:
+  - condition: numeric_state
+    entity_id: sensor.heat_pump_inlet_temperature
+    below: 13
+  actions:
+  - data: {}
+    entity_id: all
+    action: sonos.snapshot
+  - data:
+      volume_level: 0.5
+    target:
+      entity_id: media_player.vardagsrum, media_player.kok
+    action: media_player.volume_set
+  - data:
+      entity_id: media_player.kok
+      language: sv
+      message: Nu kan det vara dags att stänga poolen
+    action: tts.google_say
+  - delay:
+      hours: 0
+      minutes: 0
+      seconds: 7
+      milliseconds: 0
+  - data: {}
+    entity_id: all
+    action: sonos.restore
+  - action: notify.mobile_app_markus_16_pro
+    data:
+      message: Nu kan det vara dags att stänga poolen
+  mode: single
+- id: '1758655464611'
+  alias: Tandtråd
+  description: ''
+  triggers:
+  - trigger: state
+    entity_id:
+    - script.turn_off_all_lights
+    from: 'off'
+    to: 'on'
+  conditions:
+  - condition: time
+    after: '20:30:00'
+    weekday:
+    - mon
+    - tue
+    - thu
+  actions:
+  - action: notify.mobile_app_markus_16_pro
+    metadata: {}
+    data:
+      message: Använd tandtråd!
+      title: Använd tandtråd!
+  mode: single
+- id: '1764882338127'
+  alias: Trädet följer andra switchen
+  description: ''
+  triggers:
+  - entity_id:
+    - switch.utebelysning
+    trigger: state
+  actions:
+  - choose:
+    - conditions:
+      - condition: template
+        value_template: '{{ trigger.to_state.state == ''on'' }}'
+      sequence:
+      - action: switch.turn_on
+        data: {}
+        target:
+          device_id: c1178e061331d493354ef825da0ca8d5
+    - conditions:
+      - condition: template
+        value_template: '{{ trigger.to_state.state == ''off'' }}'
+      sequence:
+      - action: switch.turn_off
+        target:
+          device_id: c1178e061331d493354ef825da0ca8d5
+        data: {}
+  mode: restart

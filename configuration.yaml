@@ -1,0 +1,281 @@
+# Configure a default setup of Home Assistant (frontend, api, etc)
+default_config:
+stream:
+# Text to speech
+tts:
+  - platform: google_translate
+    cache: true
+    cache_dir: /config/tts
+    time_memory: 300
+    #base_url: http://192.168.0.172:8123
+    service_name: google_say
+homeassistant:
+  external_url: "http://mtesnas.mtesservices.net:8123"
+  internal_url: "http://192.168.0.172:8123"
+  country: SE
+  packages:
+    cheapest_hours_non_sequential: !include advanced_cheapest_hours_non_sequential.yaml
+group: !include groups.yaml
+automation: !include automations.yaml
+script: !include scripts.yaml
+scene: !include scenes.yaml
+
+
+#  sonoff:
+#  username: "markus.lennartsson@gmail.com"
+# password: "Tu551lag036a"
+#reload: always
+
+sensor:
+  - platform: fusion_solar_kiosk
+    kiosks:
+      - url: "https://region02eu5.fusionsolar.huawei.com/pvmswebsite/nologin/assets/build/index.html#/kiosk?kk=gQocsdIDL1Dlb5pl4cChdFJr6G5vKosa"
+        name: "Hagens"
+
+  - platform: fusion_solar_openapi
+    credentials:
+      username: "Lundapi"
+      password: "dkjwei@493"
+    plants:
+      - id: "NE=35374596"
+        name: "Hagens"
+
+  - platform: template
+    sensors:
+      hus_el_kostnad_timme:
+        value_template: "{{ (states('sensor.power_hagen')| float / 1000 * states('sensor.electricity_price_hagen') |float)|round(2)}}"
+        unique_id: "el_kostnad_timme"
+        unit_of_measurement: "kr"
+
+  - platform: template
+    sensors:
+      elpris_avrundat:
+        value_template: "{{ (states('sensor.electricity_price_hagen')| float)|round(2)}}"
+        unique_id: "elpris_avrundat"
+        unit_of_measurement: "kr"
+
+  - platform: template
+    sensors:
+      el_inkomst:
+        value_template: "{{ (states('sensor.accumulated_reward_hagen')| float)|round(2)}}"
+        unique_id: "el_inkomst"
+        unit_of_measurement: "kr"
+
+  - platform: template
+    sensors:
+      el_consumption:
+        value_template: "{{ (states('sensor.accumulated_consumption_hagen')| float)|round(2)}}"
+        unique_id: "el_consumption"
+        unit_of_measurement: "Kw"
+
+  - platform: template
+    sensors:
+      el_production:
+        value_template: "{{ (states('sensor.accumulated_production_hagen')| float)|round(2)}}"
+        unique_id: "el_production"
+        unit_of_measurement: "Kw"
+
+  - platform: template
+    sensors:
+      solproduktion:
+        value_template: "{{ (states('sensor.power_production_hagen')| float / 1000|float)|round(2)}}"
+        unique_id: "el_solproduktion"
+        unit_of_measurement: "Kw"
+
+  - platform: template
+    sensors:
+      solel_produktion:
+        value_template: "{{ (states('sensor.inverter_active_power')| float / 1000|float)|round(2)}}"
+        unique_id: "solel_produktion"
+        unit_of_measurement: "Kw"
+
+  - platform: template
+    sensors:
+      tibber_accumulated_rounded:
+        #value_template: "{{ (states('sensor.accumulated_cost_hagen')| float)|round(2)}}"
+        value_template: "{{ (states('sensor.accumulated_cost_hagen')| float)|round(2) - states('sensor.accumulated_reward_hagen')|float|round(2)}}"
+        unique_id: "tibber_accumulated_rounded"
+        unit_of_measurement: "kr"
+
+  - platform: template
+    sensors:
+      tibber_price_level:
+        friendly_name: "Tibber prisnivå"
+        value_template: >-
+          {{ state_attr('sensor.electricity_price_hagen','price_level') }}
+
+
+  - platform: skolmat
+    name: ljungsbroskolan # Name of school here
+    url: "https://skolmaten.se/menu/d517f0c2-b66a-41b0-8fef-530ecee6ee07?school=dcc3ca8f-874f-4f39-ad57-85b259a7d302" # url to your rss here
+    unique_id: "my_skolmat_sensor" # Optional, better for managing entities, but will change the entity type.
+
+
+  - platform: time_date
+    display_options:
+      - "time"
+      - "date"
+      - "date_time"
+      - "date_time_utc"
+      - "date_time_iso"
+      - "time_date"
+      - "time_utc"
+          
+
+  #    - 'beat'
+
+  #- platform: feedparser
+  #  name: Signes skolmat
+  #  feed_url: "https://www.skolmaten.se/ljungsbro-skola/rss/days/"
+  #  date_format: "%a, %d %b %Y %H:%M:%S %Z"
+  #  scan_interval:
+  #    hours: 3
+  #  inclusions:
+  #    - title
+  #    - link
+  #    - description
+  #    - image
+  #    - pubDate
+  #  exclusions:
+  #    - language
+
+  #- platform: template
+  #  sensors: på
+  #    powermon_house_sun_consume:
+  #      friendly_name: "Solel till huset"
+  #      value_template: "{{ states('sensor.hagens_ne_35374596_realtime_power') | float - states('sensor.power_production_hagen') | float }}"
+  #      unit_of_measurement: 'watts'
+  #
+  #    powermon_total_consume:
+  #      friendly_name: "Husets consume"
+  #      value_template: "{{ states('sensor.power_hagen') | float + states('sensor.powermon_house_sun_consume') | float }}"
+  #      ##value_template: "{{ states('sensor.power_hagen') + states('sensor.powermon_house_sun_consume') }}"
+  #      unit_of_measurement: 'watts'
+  #
+modbus:
+  name: "modbustcp"
+  type: rtuovertcp
+  host: 192.168.0.26
+  port: 4002
+  delay: 2
+  timeout: 2
+  climates:
+    - name: "Heat Pump Setpoint"
+      address: 1016
+      slave: 1
+      ##count: 1
+      input_type: holding
+      ##data_type: uint16
+      max_temp: 30
+      min_temp: 20
+      offset: 0
+      precision: 1
+      scale: 0.1
+      target_temp_register: 1013
+      temp_step: 1
+      temperature_unit: C
+
+  switches:
+    - name: Heat Pump On / Off
+      address: 1011
+      slave: 1
+      write_type: holding
+      scan_interval: 20
+      command_on: 1
+      command_off: 0
+      verify:
+
+  sensors:
+    - name: Heat Pump Compressor Current
+      slave: 1
+      address: 2054
+      scale: 0.1
+      precision: 1
+      scan_interval: 36
+      unit_of_measurement: bar
+
+    - name: Heat Pump Electronic Expansion Valve Output
+      slave: 1
+      address: 2020
+      scan_interval: 36
+      unit_of_measurement: N
+
+    - name: Heat Pump Output Frequency of the Compressor
+      slave: 1
+      address: 2021
+      scan_interval: 36
+      unit_of_measurement: Hz
+
+    - name: Heat Pump Compressor Current
+      slave: 1
+      address: 2051
+      scale: 0.1
+      precision: 1
+      scan_interval: 36
+      unit_of_measurement: A
+
+    - name: Fan Speed
+      slave: 1
+      address: 2061
+      scan_interval: 34
+      unit_of_measurement: RPM
+
+    - name: Heat Pump Suction Temperature
+      unit_of_measurement: °C
+      slave: 1
+      address: 2045
+      scale: 0.1
+      precision: 1
+      scan_interval: 28
+
+    - name: Heat Pump Inlet Temperature
+      unit_of_measurement: °C
+      slave: 1
+      address: 2046
+      scale: 0.1
+      precision: 1
+      scan_interval: 30
+
+    - name: Heat Pump Outlet Temperature
+      unit_of_measurement: °C
+      slave: 1
+      address: 2047
+      scale: 0.1
+      precision: 1
+      scan_interval: 32
+
+    - name: Heat Pump Coil Temperature
+      unit_of_measurement: °C
+      slave: 1
+      address: 2048
+      scale: 0.1
+      precision: 1
+      scan_interval: 34
+
+    - name: Heat Pump Ambient Temperature
+      unit_of_measurement: °C
+      slave: 1
+      address: 2049
+      scale: 0.1
+      precision: 1
+      scan_interval: 38
+input_select:
+  heatpump_mode:
+    name: Driftläge
+    options:
+      - Kylläge
+      - Autoläge
+      - Värmeläge
+    initial: Autoläge
+    icon: mdi:hvac
+
+  aktiv_lampa:
+    name: Aktiv lampa
+    options:
+      - light.vardagsrum_1
+      - light.vardagsrum_2
+      - light.vardagsrum_3
+      - light.vardagsrum_4
+    initial: light.vardagsrum_1
+
+

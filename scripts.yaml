@@ -1,0 +1,357 @@
+'1636049953625':
+  alias: Check garage open
+  sequence:
+  - delay: '5'
+  - condition: state
+    entity_id: switch.sonoff_10001d4312
+    state: 'on'
+  - service: notify.mobile_app_iphone
+    data:
+      message: Garaget öppnades
+  mode: single
+check_garage_close:
+  alias: Check garage close
+  sequence:
+  - delay: '5'
+  - condition: state
+    entity_id: switch.sonoff_10001d4312
+    state: 'off'
+  - service: notify.mobile_app_iphone
+    data:
+      message: Garaget stängdes
+  mode: single
+visa_elpriset:
+  alias: Visa elpriset
+  sequence:
+  - service: media_player.turn_on
+    data: {}
+    target:
+      entity_id: media_player.nesthub350f
+  - service: cast.show_lovelace_view
+    data:
+      entity_id: media_player.nesthub350f
+      dashboard_path: lovelace-cast
+      view_path: cast
+  mode: single
+'1667413530827':
+  alias: Visa temperatur
+  sequence:
+  - service: media_player.turn_on
+    data: {}
+    target:
+      entity_id: media_player.nesthub350f
+  - service: cast.show_lovelace_view
+    data:
+      entity_id: media_player.nesthub350f
+      dashboard_path: lovelace-hagens
+      view_path: hagens
+  mode: single
+visa_medeltemp:
+  alias: Visa medeltemp
+  sequence:
+  - service: media_player.turn_on
+    data: {}
+    target:
+      entity_id: media_player.nesthub350f
+  - service: cast.show_lovelace_view
+    data:
+      entity_id: media_player.nesthub350f
+      dashboard_path: lovelace-medeltemp
+      view_path: '0'
+  mode: single
+garageportstatus:
+  alias: Garageportstatus
+  sequence:
+  - service: automation.trigger
+    data:
+      skip_condition: true
+    target:
+      entity_id: automation.garageporten_status
+  mode: single
+jag_ar_hemma:
+  alias: Jag är hemma
+  sequence:
+  - service: input_boolean.turn_off
+    data: {}
+    target:
+      entity_id: input_boolean.away
+  mode: single
+visa_sonos:
+  alias: Visa sonos
+  sequence:
+  - service: media_player.turn_on
+    data: {}
+    target:
+      entity_id: media_player.nesthub350f
+  - service: cast.show_lovelace_view
+    data:
+      entity_id: media_player.nesthub350f
+      dashboard_path: dashboard-sonos
+      view_path: '0'
+  mode: single
+visa_glassbilen:
+  alias: Visa glassbilen
+  sequence:
+  - service: media_player.turn_on
+    data: {}
+    target:
+      entity_id: media_player.nesthub350f
+  - service: cast.show_lovelace_view
+    data:
+      entity_id: media_player.nesthub350f
+      dashboard_path: dashboard-glassbilen
+      view_path: '0'
+  mode: single
+satt_pa_radion:
+  alias: Starta radion
+  sequence:
+  - service: media_player.play_media
+    target:
+      entity_id: media_player.kok
+    data:
+      media_content_id: FV:2/1
+      media_content_type: favorite_item_id
+    metadata:
+      title: P4 Östergötland
+      thumbnail: https://static-cdn.sr.se/images/160/7bac93cd-2fff-489e-a92c-a042f1ab7c94.jpg?preset=api-default-square
+      media_class: genre
+      children_media_class:
+      navigateIds:
+      - {}
+      - media_content_type: favorites
+        media_content_id: ''
+      - media_content_type: favorites_folder
+        media_content_id: object.item.audioItem.audioBroadcast
+  - service: media_player.play_media
+    target:
+      entity_id: media_player.vardagsrum
+    data:
+      media_content_id: FV:2/1
+      media_content_type: favorite_item_id
+    metadata:
+      title: P4 Östergötland
+      thumbnail: https://static-cdn.sr.se/images/160/7bac93cd-2fff-489e-a92c-a042f1ab7c94.jpg?preset=api-default-square
+      media_class: genre
+      children_media_class:
+      navigateIds:
+      - {}
+      - media_content_type: favorites
+        media_content_id: ''
+      - media_content_type: favorites_folder
+        media_content_id: object.item.audioItem.audioBroadcast
+  mode: single
+stang_garaget:
+  alias: Stäng garaget
+  sequence:
+  - if:
+    - type: is_open
+      condition: device
+      device_id: a5738690b1300f5eed192f8558c5967b
+      entity_id: 3e12a810de8e07afd2ac3673dd2dc62b
+      domain: binary_sensor
+    then:
+    - type: turn_on
+      device_id: 8db13e3fdc653f0eb31724b5a5723a5b
+      entity_id: 3de474d61210e46389366553b17da0b8
+      domain: switch
+    - type: turn_off
+      device_id: 446db4ef2e4f321cc60d2665ab615b47
+      entity_id: fd2739b72e1b14fc5efb1175fcf16143
+      domain: switch
+  mode: single
+oppna_garaget:
+  alias: Öppna garaget
+  sequence:
+  - if:
+    - type: is_not_open
+      condition: device
+      device_id: a5738690b1300f5eed192f8558c5967b
+      entity_id: 3e12a810de8e07afd2ac3673dd2dc62b
+      domain: binary_sensor
+    then:
+    - type: turn_on
+      device_id: 8db13e3fdc653f0eb31724b5a5723a5b
+      entity_id: 3de474d61210e46389366553b17da0b8
+      domain: switch
+    - type: turn_on
+      device_id: 446db4ef2e4f321cc60d2665ab615b47
+      entity_id: fd2739b72e1b14fc5efb1175fcf16143
+      domain: switch
+  mode: single
+visa_elpriset_knapp:
+  alias: Visa elpriset knapp
+  sequence:
+  - service: cast.show_lovelace_view
+    data:
+      entity_id: media_player.nesthub350f
+      dashboard_path: lovelace-cast
+      view_path: cast
+  mode: single
+visa_temperatur_knapp:
+  alias: Visa temperatur knapp
+  sequence:
+  - service: cast.show_lovelace_view
+    data:
+      entity_id: media_player.nesthub350f
+      dashboard_path: lovelace-hagens
+      view_path: hagens
+  mode: single
+visa_kontrollpanel_knapp:
+  alias: Visa kontrollpanel knapp
+  sequence:
+  - service: cast.show_lovelace_view
+    data:
+      entity_id: media_player.nesthub350f
+      view_path: cast
+      dashboard_path: dashboard-kontrollpanel
+  mode: single
+visa_skolmaten:
+  alias: Visa skolmaten
+  sequence:
+  - service: cast.show_lovelace_view
+    data:
+      entity_id: media_player.nesthub350f
+      dashboard_path: dashboard-skolmaten
+      view_path: '0'
+  mode: single
+visa_glassbilen_knapp:
+  alias: Visa glassbilen knapp
+  sequence:
+  - service: cast.show_lovelace_view
+    data:
+      entity_id: media_player.nesthub350f
+      dashboard_path: dashboard-glassbilen
+      view_path: '0'
+  mode: single
+visa_kameror_knapp:
+  alias: Visa kameror knapp
+  sequence:
+  - service: cast.show_lovelace_view
+    data:
+      entity_id: media_player.nesthub350f
+      dashboard_path: dashboard-kameror
+      view_path: '0'
+  mode: single
+visa_laddboxen_knapp:
+  alias: Visa laddboxen knapp
+  sequence:
+  - service: cast.show_lovelace_view
+    data:
+      entity_id: media_player.nesthub350f
+      dashboard_path: lovelace-laddboxen
+      view_path: '0'
+  mode: single
+visa_sonos_knapp:
+  alias: Visa sonos knapp
+  sequence:
+  - service: cast.show_lovelace_view
+    data:
+      entity_id: media_player.nesthub350f
+      dashboard_path: dashboard-sonos
+      view_path: '0'
+  mode: single
+visa_synology_knapp:
+  alias: Visa synology knapp
+  sequence:
+  - service: cast.show_lovelace_view
+    data:
+      entity_id: media_player.nesthub350f
+      dashboard_path: dashboard-synology
+      view_path: '0'
+  mode: single
+visa_solpaneler_knapp:
+  alias: Visa solpaneler knapp
+  sequence:
+  - service: cast.show_lovelace_view
+    data:
+      entity_id: media_player.nesthub350f
+      dashboard_path: dashboard-solpaneler
+      view_path: '0'
+  mode: single
+visa_energi_knapp:
+  alias: Visa overview knapp
+  sequence:
+  - service: cast.show_lovelace_view
+    data:
+      entity_id: media_player.nesthub350f
+      view_path: '0'
+      dashboard_path: lovelace
+  mode: single
+visa_belysning_knapp:
+  alias: Visa belysning knapp
+  sequence:
+  - service: cast.show_lovelace_view
+    data:
+      entity_id: media_player.nesthub350f
+      dashboard_path: dashboard-belysning
+      view_path: '0'
+  mode: single
+visa_garage_knapp:
+  alias: Visa garage knapp
+  sequence:
+  - service: cast.show_lovelace_view
+    data:
+      entity_id: media_player.nesthub350f
+      dashboard_path: dashboard-garage
+      view_path: '0'
+  mode: single
+turn_off_all_lights:
+  alias: Turn Off All Lights
+  description: Turn off all lights in the house
+  sequence:
+  - target:
+      entity_id: all
+    action: light.turn_off
+  mode: single
+turn_on_all_lights:
+  alias: Turn On All Lights
+  sequence:
+  - target:
+      entity_id: all
+    action: light.turn_on
+    data: {}
+  description: Turn off all lights in the house
+  mode: single
+mysbelysning:
+  alias: Mysbelysning
+  sequence:
+  - target:
+      entity_id: all
+    action: light.turn_on
+    data:
+      brightness: 110
+      color_temp: 360
+  description: Mysbelysning
+  mode: single
+turn_on_all_lights_duplicate:
+  alias: Turn On All Lights (Duplicate)
+  sequence:
+  - target:
+      entity_id: all
+    action: light.turn_on
+    data:
+      brightness: 130
+      color_temp: 400
+  description: Turn off all lights in the house
+  mode: single
+stadbelysning:
+  alias: Städbelysning
+  sequence:
+  - target:
+      entity_id: all
+    action: light.turn_on
+    data:
+      brightness: 255
+      color_temp: 153
+  description: Turn off all lights in the house
+  mode: single
+visa_poolen_knapp:
+  sequence:
+  - data:
+      entity_id: media_player.nesthub350f
+      dashboard_path: dashboard-poolen
+      view_path: '0'
+    action: cast.show_lovelace_view
+  alias: Visa poolen knapp
+  mode: single
+  description: ''

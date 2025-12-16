@@ -1,0 +1,60 @@
+
+# Configure a default setup of Home Assistant (frontend, api, etc)
+default_config:
+
+# Text to speech
+tts:
+  - platform: google_translate
+    cache: true
+    cache_dir: /config/tts
+    time_memory: 300
+    base_url: http://192.168.0.172:8123
+    service_name: google_say
+homeassistant:
+  external_url: "http://mtesnas.mtesservices.net:8123"
+  internal_url: "http://192.168.0.172:8123"
+group: !include groups.yaml
+automation: !include automations.yaml
+script: !include scripts.yaml
+scene: !include scenes.yaml
+spotify: 
+  client_id: 4d6e2e515177426291f7e7a2cbd8ffed
+  client_secret: 4815b38734ca45e5b92a80fdd78b5c30
+
+sonoff:
+  username: 'markus.lennartsson@gmail.com'
+  password: 'Tu551lag036a'
+  reload: always
+
+device_tracker:
+  - platform: bluetooth_tracker
+
+
+sensor:
+  - platform: fusion_solar_kiosk
+    kiosks:
+      - url: "https://region02eu5.fusionsolar.huawei.com/pvmswebsite/nologin/assets/build/index.html#/kiosk?kk=gQocsdIDL1Dlb5pl4cChdFJr6G5vKosa"
+        name: "Hagens"
+
+  - platform: fusion_solar_openapi
+    credentials:
+      username: 'Lundapi'
+      password: 'dkjwei@493'
+    plants:
+      - id: "NE=35374596"
+        name: "Hagens"
+        
+  
+  #- platform: template
+  #  sensors:
+  #    powermon_house_sun_consume:
+  #      friendly_name: "Solel till huset"
+  #      value_template: "{{ states('sensor.hagens_ne_35374596_realtime_power') | float - states('sensor.power_production_hagen') | float }}"
+  #      unit_of_measurement: 'watts'
+  #      
+  #    powermon_total_consume:
+  #      friendly_name: "Husets consume"
+  #      value_template: "{{ states('sensor.power_hagen') | float + states('sensor.powermon_house_sun_consume') | float }}"
+  #      ##value_template: "{{ states('sensor.power_hagen') + states('sensor.powermon_house_sun_consume') }}"
+  #      unit_of_measurement: 'watts'        
+  #

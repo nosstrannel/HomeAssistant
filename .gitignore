@@ -1,0 +1,15 @@
+# Home Assistant runtime
+home-assistant_v2.db
+home-assistant_v2.db-wal
+home-assistant_v2.db-shm
+.storage/
+.cloud/
+deps/
+tts/
+www/community/
+
+# editor/OS
+.vscode/
+.idea/
+.DS_Store
+*.log

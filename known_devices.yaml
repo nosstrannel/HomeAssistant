@@ -1,0 +1,98 @@
+
+carly_adapter:
+  name: Carly Adapter
+  mac: BT_8D:04:F8:16:BD:19
+  icon:
+  picture:
+  track: true
+
+ipad_3:
+  name: iPad (3)
+  mac: BT_78:E3:DE:EF:A0:86
+  icon:
+  picture:
+  track: true
+
+hpbt3052wt:
+  name: HPBT3052WT
+  mac: BT_D6:42:6E:03:A7:AB
+  icon:
+  picture:
+  track: true
+
+hpbt3052wt_2:
+  name: HPBT3052WT
+  mac: BT_37:70:3F:86:81:4A
+  icon:
+  picture:
+  track: true
+
+markus_iphone:
+  name: Markus iPhone
+  mac: BT_90:A2:5B:B2:90:F0
+  icon:
+  picture:
+  track: true
+
+desktop_prid8od:
+  name: DESKTOP-PRID8OD
+  mac: BT_C8:09:A8:8D:96:3A
+  icon:
+  picture:
+  track: true
+
+slayy:
+  name: slayy
+  mac: BT_88:C0:8B:20:AE:A6
+  icon:
+  picture:
+  track: true
+
+jbl_flip_5:
+  name: JBL Flip 5
+  mac: BT_28:FA:19:DA:D7:CA
+  icon:
+  picture:
+  track: true
+
+oneplus_8_pro:
+  name: OnePlus 8 Pro
+  mac: BT_5C:17:CF:2A:75:E6
+  icon:
+  picture:
+  track: true
+
+kycklingen:
+  name: KYCKLINGEN!!❤️
+  mac: BT_14:88:E6:DA:F4:74
+  icon:
+  picture:
+  track: true
+
+tildas_iphone:
+  name: Tildas iPhone
+  mac: BT_54:99:63:D4:21:E2
+  icon:
+  picture:
+  track: true
+
+desktop_8amttia:
+  name: DESKTOP-8AMTTIA
+  mac: BT_74:E5:43:56:4D:4D
+  icon:
+  picture:
+  track: true
+
+jays_x_seven_wireless:
+  name: JAYS x-Seven Wireless
+  mac: BT_40:DE:17:23:E2:2C
+  icon:
+  picture:
+  track: true
+
+elsa_airpods:
+  name: elsa – AirPods
+  mac: BT_00:C5:85:C2:88:B7
+  icon:
+  picture:
+  track: true

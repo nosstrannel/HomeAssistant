@@ -1,0 +1,5811 @@
+- id: '1604411658037'
+  name: Hallen
+  entities:
+    light.hall1:
+      brightness: 178
+      friendly_name: Hall1
+      supported_features: 33
+      state: 'on'
+    light.hall2:
+      brightness: 178
+      friendly_name: Hall2
+      supported_features: 33
+      state: 'on'
+- id: '1637843091856'
+  name: Mysbelysning_old
+  entities:
+    light.hall1:
+      supported_color_modes:
+      - brightness
+      color_mode: brightness
+      brightness: 76
+      friendly_name: Hall1
+      supported_features: 32
+      state: 'on'
+    light.hall2:
+      supported_color_modes:
+      - brightness
+      color_mode: brightness
+      brightness: 76
+      friendly_name: Hall2
+      supported_features: 32
+      state: 'on'
+    light.0xbc33acfffe7a9547:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode: color_temp
+      brightness: 66
+      color_temp_kelvin: 2570
+      color_temp: 389
+      hs_color:
+      - 28.696
+      - 70.045
+      rgb_color:
+      - 255
+      - 162
+      - 76
+      xy_color:
+      - 0.539
+      - 0.389
+      device:
+        applicationVersion: 33
+        dateCode: '20190312'
+        friendlyName: '0xbc33acfffe7a9547'
+        hardwareVersion: 1
+        ieeeAddr: '0xbc33acfffe7a9547'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1903C5/LED1835C6
+        networkAddress: 43379
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.087
+        stackVersion: 98
+        type: Router
+        zclVersion: 3
+      level_config:
+        on_level: previous
+      linkquality: 191
+      power_on_behavior:
+      update:
+        installed_version: 587757105
+        latest_version: 587757105
+        state: idle
+      update_available: false
+      friendly_name: Pianot
+      supported_features: 44
+      state: 'on'
+    light.vardagsrum_1:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode: color_temp
+      brightness: 48
+      color_temp_kelvin: 2747
+      color_temp: 364
+      hs_color:
+      - 28.295
+      - 64.242
+      rgb_color:
+      - 255
+      - 168
+      - 91
+      xy_color:
+      - 0.521
+      - 0.387
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0xccccccfffe36bc2f'
+        hardwareVersion: 1
+        ieeeAddr: '0xccccccfffe36bc2f'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 27878
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        stackVersion: 98
+        type: Router
+        zclVersion: 2
+      level_config:
+        on_level: previous
+      linkquality: 223
+      power_on_behavior:
+      update:
+        installed_version: 587814449
+        latest_version: 587814449
+        state: idle
+      update_available: false
+      friendly_name: Vardagsrum_1
+      supported_features: 44
+      state: 'on'
+    light.vardagsrum_2:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode: color_temp
+      brightness: 46
+      color_temp_kelvin: 2624
+      color_temp: 381
+      hs_color:
+      - 28.567
+      - 68.208
+      rgb_color:
+      - 255
+      - 164
+      - 81
+      xy_color:
+      - 0.533
+      - 0.389
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0x14b457fffef68ab5'
+        hardwareVersion: 1
+        ieeeAddr: '0x14b457fffef68ab5'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 48867
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        stackVersion: 98
+        type: Router
+        zclVersion: 2
+      level_config:
+        on_level: previous
+      linkquality: 247
+      power_on_behavior:
+      update:
+        installed_version: 587814449
+        latest_version: 587814449
+        state: idle
+      update_available: false
+      friendly_name: Vardagsrum_2
+      supported_features: 44
+      state: 'on'
+    light.vardagsrum_3:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      effect:
+      color_mode: brightness
+      brightness: 43
+      device:
+        applicationVersion: 32
+        dateCode: '20181203'
+        friendlyName: '0x842e14fffe8e3534'
+        hardwareVersion: 2
+        ieeeAddr: '0x842e14fffe8e3534'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1836G9
+        networkAddress: 25242
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.093
+        stackVersion: 99
+        type: Router
+        zclVersion: 3
+      level_config:
+        on_level: previous
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 587806257
+        latest_version: 587806257
+        state: idle
+      update_available: false
+      friendly_name: Vardagsrum_3
+      supported_features: 44
+      state: 'on'
+    light.vardagsrum_4:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      supported_color_modes:
+      - color_temp
+      - hs
+      color_mode: hs
+      brightness: 43
+      color_temp_kelvin:
+      color_temp:
+      hs_color:
+      - 30.422
+      - 64.704
+      rgb_color:
+      - 255
+      - 174
+      - 90
+      xy_color:
+      - 0.515
+      - 0.394
+      friendly_name: Vardagsrum_4
+      supported_features: 32
+      state: 'on'
+    switch.ledslinga:
+      device:
+        applicationVersion: 33
+        dateCode: '20211118'
+        friendlyName: '0x588e81fffe8e38d5'
+        hardwareVersion: 1
+        ieeeAddr: '0x588e81fffe8e38d5'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: E1603/E1702/E1708
+        networkAddress: 36474
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.089
+        stackVersion: 98
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 587765297
+        latest_version: 587765297
+        state: idle
+      update_available: false
+      friendly_name: Ledslinga
+      state: 'on'
+    light.matrum_1:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      effect:
+      color_mode: brightness
+      brightness: 195
+      device:
+        applicationVersion: 16
+        dateCode: '20200826'
+        friendlyName: '0x50325ffffec8d18c'
+        hardwareVersion: 1
+        ieeeAddr: '0x50325ffffec8d18c'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1934G3_E27
+        networkAddress: 58939
+        powerSource: Mains (single phase)
+        softwareBuildID: 1.0.010
+        stackVersion: 103
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 65552
+        latest_version: 16842756
+        state: available
+      update_available: true
+      friendly_name: Matrum_1
+      supported_features: 44
+      state: 'on'
+    light.matrum_2:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      effect:
+      color_mode: brightness
+      brightness: 54
+      device:
+        applicationVersion: 16
+        dateCode: '20200826'
+        friendlyName: '0x50325ffffec8f6df'
+        hardwareVersion: 1
+        ieeeAddr: '0x50325ffffec8f6df'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1934G3_E27
+        networkAddress: 65133
+        powerSource: Mains (single phase)
+        softwareBuildID: 1.0.010
+        stackVersion: 103
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 65552
+        latest_version: 16842756
+        state: available
+      update_available: true
+      friendly_name: Matrum_2
+      supported_features: 44
+      state: 'on'
+    light.kok_1:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode: color_temp
+      brightness: 184
+      color_temp_kelvin: 2398
+      color_temp: 417
+      hs_color:
+      - 29.157
+      - 76.348
+      rgb_color:
+      - 255
+      - 155
+      - 60
+      xy_color:
+      - 0.557
+      - 0.39
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0x842e14fffeb2a40e'
+        hardwareVersion: 1
+        ieeeAddr: '0x842e14fffeb2a40e'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 3043
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        stackVersion: 98
+        type: Router
+        zclVersion: 2
+      linkquality: 183
+      power_on_behavior:
+      update:
+        installed_version: 587814449
+        latest_version: 587814449
+        state: idle
+      update_available: false
+      friendly_name: Kök_1
+      supported_features: 44
+      state: 'on'
+    light.kok_2:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode: color_temp
+      brightness: 100
+      color_temp_kelvin: 2481
+      color_temp: 403
+      hs_color:
+      - 28.925
+      - 73.215
+      rgb_color:
+      - 255
+      - 158
+      - 68
+      xy_color:
+      - 0.549
+      - 0.389
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0x842e14fffe7dd957'
+        hardwareVersion: 1
+        ieeeAddr: '0x842e14fffe7dd957'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 31478
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        type: Router
+        zclVersion: 2
+      level_config:
+        on_level: previous
+      linkquality: 215
+      power_on_behavior:
+      update:
+        installed_version: 587814449
+        latest_version: 587814449
+        state: idle
+      update_available: false
+      friendly_name: Kök_2
+      supported_features: 44
+      state: 'on'
+    switch.ledlist:
+      device:
+        applicationVersion: 33
+        dateCode: '20211118'
+        friendlyName: '0xbc33acfffe727539'
+        hardwareVersion: 1
+        ieeeAddr: '0xbc33acfffe727539'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: E1603/E1702/E1708
+        networkAddress: 36579
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.089
+        stackVersion: 98
+        type: Router
+        zclVersion: 3
+      linkquality:
+      power_on_behavior: previous
+      update:
+        installed_version: 587765297
+        latest_version: 587765297
+        state: idle
+      update_available: false
+      friendly_name: Ledlist 0xbc33acfffe727539
+      state: 'on'
+    light.ledstrip:
+      min_color_temp_kelvin: 2000
+      max_color_temp_kelvin: 6666
+      min_mireds: 150
+      max_mireds: 500
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode: color_temp
+      brightness: 61
+      color_temp_kelvin: 2020
+      color_temp: 495
+      hs_color:
+      - 30.512
+      - 93.472
+      rgb_color:
+      - 255
+      - 138
+      - 17
+      xy_color:
+      - 0.596
+      - 0.384
+      device:
+        applicationVersion: 0
+        dateCode: '20221220'
+        friendlyName: '0xa4c13810d94b9718'
+        hardwareVersion: 2
+        ieeeAddr: '0xa4c13810d94b9718'
+        manufacturerID: 4687
+        manufacturerName: GLEDOPTO
+        model: GL-C-006P
+        networkAddress: 53637
+        powerSource: Mains (single phase)
+        softwareBuildID: '10951203'
+        stackVersion: 2
+        type: Router
+        zclVersion: 3
+      linkquality:
+      update:
+        installed_version: -1
+        latest_version: -1
+        state: idle
+      update_available: false
+      friendly_name: Ledstrip 0xa4c13810d94b9718
+      supported_features: 44
+      state: 'on'
+    switch.0xa4c138dc8f921e12:
+      child_lock: UNLOCK
+      current: 0
+      device:
+        applicationVersion: 77
+        dateCode: ''
+        friendlyName: '0xa4c138dc8f921e12'
+        hardwareVersion: 1
+        ieeeAddr: '0xa4c138dc8f921e12'
+        manufacturerID: 4417
+        manufacturerName: _TZ3000_gjnozsaz
+        model: TS011F_plug_1
+        networkAddress: 839
+        powerSource: Mains (single phase)
+        stackVersion: 0
+        type: Router
+        zclVersion: 3
+      energy: 7.66
+      indicator_mode: off/on
+      linkquality: 255
+      power: 0
+      power_outage_memory: restore
+      update:
+        installed_version: -1
+        latest_version: -1
+        state:
+      update_available:
+      voltage: 229
+      friendly_name: Hallspegeln 0xa4c138dc8f921e12
+      state: 'on'
+    lock.hallspegeln_child_lock:
+      child_lock: UNLOCK
+      current: 0
+      device:
+        applicationVersion: 77
+        dateCode: ''
+        friendlyName: '0xa4c138dc8f921e12'
+        hardwareVersion: 1
+        ieeeAddr: '0xa4c138dc8f921e12'
+        manufacturerID: 4417
+        manufacturerName: _TZ3000_gjnozsaz
+        model: TS011F_plug_1
+        networkAddress: 839
+        powerSource: Mains (single phase)
+        stackVersion: 0
+        type: Router
+        zclVersion: 3
+      energy: 7.66
+      indicator_mode: off/on
+      linkquality: 255
+      power: 0
+      power_outage_memory: restore
+      update:
+        installed_version: -1
+        latest_version: -1
+        state:
+      update_available:
+      voltage: 229
+      friendly_name: Hallspegeln child lock
+      supported_features: 0
+      state: unlocked
+    select.hallspegeln_indicator_mode:
+      options:
+      - 'off'
+      - off/on
+      - on/off
+      - 'on'
+      child_lock: UNLOCK
+      current: 0
+      device:
+        applicationVersion: 77
+        dateCode: ''
+        friendlyName: '0xa4c138dc8f921e12'
+        hardwareVersion: 1
+        ieeeAddr: '0xa4c138dc8f921e12'
+        manufacturerID: 4417
+        manufacturerName: _TZ3000_gjnozsaz
+        model: TS011F_plug_1
+        networkAddress: 839
+        powerSource: Mains (single phase)
+        stackVersion: 0
+        type: Router
+        zclVersion: 3
+      energy: 7.66
+      indicator_mode: off/on
+      linkquality: 255
+      power: 0
+      power_outage_memory: restore
+      update:
+        installed_version: -1
+        latest_version: -1
+        state:
+      update_available:
+      voltage: 229
+      friendly_name: Hallspegeln indicator mode
+      state: off/on
+    light.barskaplampa_0x842e14fffe4171ea:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      effect:
+      color_mode: brightness
+      brightness: 112
+      device:
+        applicationVersion: 32
+        dateCode: '20181203'
+        friendlyName: '0x842e14fffe4171ea'
+        hardwareVersion: 2
+        ieeeAddr: '0x842e14fffe4171ea'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1836G9
+        networkAddress: 52605
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.093
+        stackVersion: 99
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 587806257
+        latest_version: 587806257
+        state: idle
+      update_available: false
+      friendly_name: Barskåplampa
+      supported_features: 44
+      state: 'on'
+    light.ledstrip_0xa4c138e54c3428f5:
+      min_color_temp_kelvin: 2020
+      max_color_temp_kelvin: 6329
+      min_mireds: 158
+      max_mireds: 495
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      - xy
+      effect:
+      color_mode: color_temp
+      brightness: 18
+      color_temp_kelvin: 2242
+      color_temp: 446
+      hs_color:
+      - 29.65
+      - 82.775
+      rgb_color:
+      - 255
+      - 148
+      - 44
+      xy_color:
+      - 0.574
+      - 0.388
+      color:
+        x: 0.5016
+        y: 0.4153
+      device:
+        applicationVersion: 1
+        dateCode: '20241017'
+        friendlyName: '0xa4c138e54c3428f5'
+        hardwareVersion: 2
+        ieeeAddr: '0xa4c138e54c3428f5'
+        manufacturerID: 4687
+        manufacturerName: GLEDOPTO
+        model: GL-C-008P
+        networkAddress: 27215
+        powerSource: Mains (single phase)
+        softwareBuildID: '20951203'
+        stackVersion: 2
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      update:
+        installed_version: -1
+        latest_version: -1
+        state: idle
+      update_available: false
+      friendly_name: Ledstrip
+      supported_features: 44
+      state: 'on'
+  metadata:
+    light.barskaplampa_0x842e14fffe4171ea:
+      entity_only: true
+- id: '1637844408440'
+  name: Allt på max_old
+  entities:
+    light.hall1:
+      supported_color_modes:
+      - brightness
+      color_mode: brightness
+      brightness: 254
+      friendly_name: Hall1
+      supported_features: 32
+      state: 'on'
+    light.hall2:
+      supported_color_modes:
+      - brightness
+      color_mode: brightness
+      brightness: 254
+      friendly_name: Hall2
+      supported_features: 32
+      state: 'on'
+    light.vardagsrum_1:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode: color_temp
+      brightness: 84
+      color_temp_kelvin: 2747
+      color_temp: 364
+      hs_color:
+      - 28.295
+      - 64.242
+      rgb_color:
+      - 255
+      - 168
+      - 91
+      xy_color:
+      - 0.521
+      - 0.387
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0xccccccfffe36bc2f'
+        hardwareVersion: 1
+        ieeeAddr: '0xccccccfffe36bc2f'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 27878
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        stackVersion: 98
+        type: Router
+        zclVersion: 2
+      level_config:
+        on_level: previous
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 587814449
+        latest_version: 587814449
+        state: idle
+      update_available: false
+      friendly_name: Vardagsrum_1
+      supported_features: 44
+      state: 'on'
+    light.vardagsrum_2:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode: color_temp
+      brightness: 255
+      color_temp_kelvin: 2624
+      color_temp: 381
+      hs_color:
+      - 28.567
+      - 68.208
+      rgb_color:
+      - 255
+      - 164
+      - 81
+      xy_color:
+      - 0.533
+      - 0.389
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0x14b457fffef68ab5'
+        hardwareVersion: 1
+        ieeeAddr: '0x14b457fffef68ab5'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 48867
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        stackVersion: 98
+        type: Router
+        zclVersion: 2
+      level_config:
+        on_level: previous
+      linkquality: 223
+      power_on_behavior:
+      update:
+        installed_version: 587814449
+        latest_version: 587814449
+        state: idle
+      update_available: false
+      friendly_name: Vardagsrum_2
+      supported_features: 44
+      state: 'on'
+    light.vardagsrum_3:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      effect:
+      color_mode: brightness
+      brightness: 255
+      device:
+        applicationVersion: 32
+        dateCode: '20181203'
+        friendlyName: '0x842e14fffe8e3534'
+        hardwareVersion: 2
+        ieeeAddr: '0x842e14fffe8e3534'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1836G9
+        networkAddress: 25242
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.093
+        stackVersion: 99
+        type: Router
+        zclVersion: 3
+      level_config:
+        on_level: previous
+      linkquality: 231
+      power_on_behavior:
+      update:
+        installed_version: 587806257
+        latest_version: 587806257
+        state: idle
+      update_available: false
+      friendly_name: Vardagsrum_3
+      supported_features: 44
+      state: 'on'
+    light.vardagsrum_4:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      supported_color_modes:
+      - color_temp
+      - hs
+      color_mode: hs
+      brightness: 254
+      color_temp_kelvin:
+      color_temp:
+      hs_color:
+      - 30.422
+      - 64.704
+      rgb_color:
+      - 255
+      - 174
+      - 90
+      xy_color:
+      - 0.515
+      - 0.394
+      friendly_name: Vardagsrum_4
+      supported_features: 32
+      state: 'on'
+    switch.ledslinga:
+      device:
+        applicationVersion: 33
+        dateCode: '20211118'
+        friendlyName: '0x588e81fffe8e38d5'
+        hardwareVersion: 1
+        ieeeAddr: '0x588e81fffe8e38d5'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: E1603/E1702/E1708
+        networkAddress: 36474
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.089
+        stackVersion: 98
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 587765297
+        latest_version: 587765297
+        state: idle
+      update_available: false
+      friendly_name: Ledslinga
+      state: 'on'
+    light.matrum_1:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      effect:
+      color_mode: brightness
+      brightness: 195
+      device:
+        applicationVersion: 16
+        dateCode: '20200826'
+        friendlyName: '0x50325ffffec8d18c'
+        hardwareVersion: 1
+        ieeeAddr: '0x50325ffffec8d18c'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1934G3_E27
+        networkAddress: 58939
+        powerSource: Mains (single phase)
+        softwareBuildID: 1.0.010
+        stackVersion: 103
+        type: Router
+        zclVersion: 3
+      linkquality:
+      power_on_behavior:
+      update:
+        installed_version: 65552
+        latest_version: 16842756
+        state: available
+      update_available: true
+      friendly_name: Matrum_1
+      supported_features: 44
+      state: 'on'
+    light.matrum_2:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      effect:
+      color_mode: brightness
+      brightness: 54
+      device:
+        applicationVersion: 16
+        dateCode: '20200826'
+        friendlyName: '0x50325ffffec8f6df'
+        hardwareVersion: 1
+        ieeeAddr: '0x50325ffffec8f6df'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1934G3_E27
+        networkAddress: 65133
+        powerSource: Mains (single phase)
+        softwareBuildID: 1.0.010
+        stackVersion: 103
+        type: Router
+        zclVersion: 3
+      linkquality:
+      power_on_behavior:
+      update:
+        installed_version: 65552
+        latest_version: 16842756
+        state: available
+      update_available: true
+      friendly_name: Matrum_2
+      supported_features: 44
+      state: 'on'
+    light.kok_1:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode: color_temp
+      brightness: 255
+      color_temp_kelvin: 2398
+      color_temp: 417
+      hs_color:
+      - 29.157
+      - 76.348
+      rgb_color:
+      - 255
+      - 155
+      - 60
+      xy_color:
+      - 0.557
+      - 0.39
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0x842e14fffeb2a40e'
+        hardwareVersion: 1
+        ieeeAddr: '0x842e14fffeb2a40e'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 3043
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        stackVersion: 98
+        type: Router
+        zclVersion: 2
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 587814449
+        latest_version: 587814449
+        state: idle
+      update_available: false
+      friendly_name: Kök_1
+      supported_features: 44
+      state: 'on'
+    light.kok_2:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode: color_temp
+      brightness: 255
+      color_temp_kelvin: 2673
+      color_temp: 374
+      hs_color:
+      - 28.455
+      - 66.593
+      rgb_color:
+      - 255
+      - 166
+      - 85
+      xy_color:
+      - 0.528
+      - 0.388
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0x842e14fffe7dd957'
+        hardwareVersion: 1
+        ieeeAddr: '0x842e14fffe7dd957'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 31478
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        type: Router
+        zclVersion: 2
+      level_config:
+        on_level: previous
+      linkquality: 95
+      power_on_behavior:
+      update:
+        installed_version: 587814449
+        latest_version: 587814449
+        state: idle
+      update_available: false
+      friendly_name: Kök_2
+      supported_features: 44
+      state: 'on'
+    light.ledstrip:
+      min_color_temp_kelvin: 2000
+      max_color_temp_kelvin: 6666
+      min_mireds: 150
+      max_mireds: 500
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode: color_temp
+      brightness: 61
+      color_temp_kelvin: 2020
+      color_temp: 495
+      hs_color:
+      - 30.512
+      - 93.472
+      rgb_color:
+      - 255
+      - 138
+      - 17
+      xy_color:
+      - 0.596
+      - 0.384
+      device:
+        applicationVersion: 0
+        dateCode: '20221220'
+        friendlyName: '0xa4c13810d94b9718'
+        hardwareVersion: 2
+        ieeeAddr: '0xa4c13810d94b9718'
+        manufacturerID: 4687
+        manufacturerName: GLEDOPTO
+        model: GL-C-006P
+        networkAddress: 53637
+        powerSource: Mains (single phase)
+        softwareBuildID: '10951203'
+        stackVersion: 2
+        type: Router
+        zclVersion: 3
+      linkquality:
+      update:
+        installed_version: -1
+        latest_version: -1
+        state: idle
+      update_available: false
+      friendly_name: Ledstrip 0xa4c13810d94b9718
+      supported_features: 44
+      state: 'on'
+    switch.0xa4c138dc8f921e12:
+      child_lock: UNLOCK
+      current: 0
+      device:
+        applicationVersion: 77
+        dateCode: ''
+        friendlyName: '0xa4c138dc8f921e12'
+        hardwareVersion: 1
+        ieeeAddr: '0xa4c138dc8f921e12'
+        manufacturerID: 4417
+        manufacturerName: _TZ3000_gjnozsaz
+        model: TS011F_plug_1
+        networkAddress: 839
+        powerSource: Mains (single phase)
+        stackVersion: 0
+        type: Router
+        zclVersion: 3
+      energy: 7
+      indicator_mode: off/on
+      linkquality: 247
+      power: 0
+      power_outage_memory: restore
+      update:
+        installed_version: -1
+        latest_version: -1
+        state:
+      update_available:
+      voltage: 232
+      friendly_name: Hallspegeln 0xa4c138dc8f921e12
+      state: 'on'
+    lock.hallspegeln_child_lock:
+      child_lock: UNLOCK
+      current: 0
+      device:
+        applicationVersion: 77
+        dateCode: ''
+        friendlyName: '0xa4c138dc8f921e12'
+        hardwareVersion: 1
+        ieeeAddr: '0xa4c138dc8f921e12'
+        manufacturerID: 4417
+        manufacturerName: _TZ3000_gjnozsaz
+        model: TS011F_plug_1
+        networkAddress: 839
+        powerSource: Mains (single phase)
+        stackVersion: 0
+        type: Router
+        zclVersion: 3
+      energy: 7
+      indicator_mode: off/on
+      linkquality: 247
+      power: 0
+      power_outage_memory: restore
+      update:
+        installed_version: -1
+        latest_version: -1
+        state:
+      update_available:
+      voltage: 232
+      friendly_name: Hallspegeln child lock
+      supported_features: 0
+      state: unlocked
+    select.hallspegeln_indicator_mode:
+      options:
+      - 'off'
+      - off/on
+      - on/off
+      - 'on'
+      child_lock: UNLOCK
+      current: 0
+      device:
+        applicationVersion: 77
+        dateCode: ''
+        friendlyName: '0xa4c138dc8f921e12'
+        hardwareVersion: 1
+        ieeeAddr: '0xa4c138dc8f921e12'
+        manufacturerID: 4417
+        manufacturerName: _TZ3000_gjnozsaz
+        model: TS011F_plug_1
+        networkAddress: 839
+        powerSource: Mains (single phase)
+        stackVersion: 0
+        type: Router
+        zclVersion: 3
+      energy: 7
+      indicator_mode: off/on
+      linkquality: 247
+      power: 0
+      power_outage_memory: restore
+      update:
+        installed_version: -1
+        latest_version: -1
+        state:
+      update_available:
+      voltage: 232
+      friendly_name: Hallspegeln indicator mode
+      state: off/on
+    light.barskaplampa_0x842e14fffe4171ea:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      effect:
+      color_mode: brightness
+      brightness: 255
+      device:
+        applicationVersion: 32
+        dateCode: '20181203'
+        friendlyName: '0x842e14fffe4171ea'
+        hardwareVersion: 2
+        ieeeAddr: '0x842e14fffe4171ea'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1836G9
+        networkAddress: 52605
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.093
+        stackVersion: 99
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 587806257
+        latest_version: 587806257
+        state: idle
+      update_available: false
+      friendly_name: Barskåplampa
+      supported_features: 44
+      state: 'on'
+    light.ledstrip_0xa4c138e54c3428f5:
+      min_color_temp_kelvin: 2020
+      max_color_temp_kelvin: 6329
+      min_mireds: 158
+      max_mireds: 495
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      - xy
+      effect:
+      color_mode: color_temp
+      brightness: 255
+      color_temp_kelvin: 2242
+      color_temp: 446
+      hs_color:
+      - 29.65
+      - 82.775
+      rgb_color:
+      - 255
+      - 148
+      - 44
+      xy_color:
+      - 0.574
+      - 0.388
+      color:
+        x: 0.5016
+        y: 0.4153
+      device:
+        applicationVersion: 1
+        dateCode: '20241017'
+        friendlyName: '0xa4c138e54c3428f5'
+        hardwareVersion: 2
+        ieeeAddr: '0xa4c138e54c3428f5'
+        manufacturerID: 4687
+        manufacturerName: GLEDOPTO
+        model: GL-C-008P
+        networkAddress: 15345
+        powerSource: Mains (single phase)
+        softwareBuildID: '20951203'
+        stackVersion: 2
+        type: Router
+        zclVersion: 3
+      linkquality: 79
+      update:
+        installed_version: -1
+        latest_version: -1
+        state: idle
+      update_available: false
+      friendly_name: Ledstrip
+      supported_features: 44
+      state: 'on'
+  metadata: {}
+- id: '1637847585565'
+  name: Godnatt
+  entities:
+    light.hall1:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Hall1
+      supported_features: 32
+      state: 'off'
+    light.hall2:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Hall2
+      supported_features: 32
+      state: 'off'
+    light.tvatt1:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Tvätt1
+      supported_features: 32
+      state: 'off'
+    light.tvatt2:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Tvätt2
+      supported_features: 32
+      state: 'off'
+    light.tvatt3:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Tvätt3
+      supported_features: 32
+      state: 'off'
+    light.0xbc33acfffe7a9547:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode:
+      brightness:
+      color_temp_kelvin:
+      color_temp:
+      hs_color:
+      rgb_color:
+      xy_color:
+      device:
+        applicationVersion: 33
+        dateCode: '20190312'
+        friendlyName: '0xbc33acfffe7a9547'
+        hardwareVersion: 1
+        ieeeAddr: '0xbc33acfffe7a9547'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1903C5/LED1835C6
+        networkAddress: 43379
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.087
+        stackVersion: 98
+        type: Router
+        zclVersion: 3
+      level_config:
+        on_level: previous
+      linkquality: 239
+      power_on_behavior:
+      update:
+        installed_version: 587757105
+        latest_version: 587757105
+        state: idle
+      update_available: false
+      friendly_name: Pianot
+      supported_features: 44
+      state: 'off'
+    light.vardagsrum_1:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode:
+      brightness:
+      color_temp_kelvin:
+      color_temp:
+      hs_color:
+      rgb_color:
+      xy_color:
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0xccccccfffe36bc2f'
+        hardwareVersion: 1
+        ieeeAddr: '0xccccccfffe36bc2f'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 27878
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        stackVersion: 98
+        type: Router
+        zclVersion: 2
+      level_config:
+        on_level: previous
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 587814449
+        latest_version: 587814449
+        state: idle
+      update_available: false
+      friendly_name: Vardagsrum_1
+      supported_features: 44
+      state: 'off'
+    light.vardagsrum_2:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode:
+      brightness:
+      color_temp_kelvin:
+      color_temp:
+      hs_color:
+      rgb_color:
+      xy_color:
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0x14b457fffef68ab5'
+        hardwareVersion: 1
+        ieeeAddr: '0x14b457fffef68ab5'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 48867
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        stackVersion: 98
+        type: Router
+        zclVersion: 2
+      level_config:
+        on_level: previous
+      linkquality: 231
+      power_on_behavior:
+      update:
+        installed_version: 587814449
+        latest_version: 587814449
+        state: idle
+      update_available: false
+      friendly_name: Vardagsrum_2
+      supported_features: 44
+      state: 'off'
+    light.vardagsrum_3:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      effect:
+      color_mode: brightness
+      brightness: 76
+      device:
+        applicationVersion: 32
+        dateCode: '20181203'
+        friendlyName: '0x842e14fffe8e3534'
+        hardwareVersion: 2
+        ieeeAddr: '0x842e14fffe8e3534'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1836G9
+        networkAddress: 25242
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.093
+        stackVersion: 99
+        type: Router
+        zclVersion: 3
+      level_config:
+        on_level: previous
+      linkquality: 239
+      power_on_behavior:
+      update:
+        installed_version: 587806257
+        latest_version: 587806257
+        state: idle
+      update_available: false
+      friendly_name: Vardagsrum_3
+      supported_features: 44
+      state: 'on'
+    light.vardagsrum_4:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      supported_color_modes:
+      - color_temp
+      - hs
+      color_mode:
+      brightness:
+      color_temp_kelvin:
+      color_temp:
+      hs_color:
+      rgb_color:
+      xy_color:
+      friendly_name: Vardagsrum_4
+      supported_features: 32
+      state: 'off'
+    switch.ledslinga:
+      device:
+        applicationVersion: 33
+        dateCode: '20211118'
+        friendlyName: '0x588e81fffe8e38d5'
+        hardwareVersion: 1
+        ieeeAddr: '0x588e81fffe8e38d5'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: E1603/E1702/E1708
+        networkAddress: 36474
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.089
+        stackVersion: 98
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 587765297
+        latest_version: 587765297
+        state: idle
+      update_available: false
+      friendly_name: Ledslinga
+      state: 'off'
+    light.matrum_1:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      effect:
+      color_mode: brightness
+      brightness: 195
+      device:
+        applicationVersion: 16
+        dateCode: '20200826'
+        friendlyName: '0x50325ffffec8d18c'
+        hardwareVersion: 1
+        ieeeAddr: '0x50325ffffec8d18c'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1934G3_E27
+        networkAddress: 58939
+        powerSource: Mains (single phase)
+        softwareBuildID: 1.0.010
+        stackVersion: 103
+        type: Router
+        zclVersion: 3
+      linkquality:
+      power_on_behavior:
+      update:
+        installed_version: 65552
+        latest_version: 16842756
+        state: available
+      update_available: true
+      friendly_name: Matrum_1
+      supported_features: 44
+      state: 'on'
+    light.matrum_2:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      effect:
+      color_mode: brightness
+      brightness: 54
+      device:
+        applicationVersion: 16
+        dateCode: '20200826'
+        friendlyName: '0x50325ffffec8f6df'
+        hardwareVersion: 1
+        ieeeAddr: '0x50325ffffec8f6df'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1934G3_E27
+        networkAddress: 65133
+        powerSource: Mains (single phase)
+        softwareBuildID: 1.0.010
+        stackVersion: 103
+        type: Router
+        zclVersion: 3
+      linkquality:
+      power_on_behavior:
+      update:
+        installed_version: 65552
+        latest_version: 16842756
+        state: available
+      update_available: true
+      friendly_name: Matrum_2
+      supported_features: 44
+      state: 'on'
+    light.kok_1:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode:
+      brightness:
+      color_temp_kelvin:
+      color_temp:
+      hs_color:
+      rgb_color:
+      xy_color:
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0x842e14fffeb2a40e'
+        hardwareVersion: 1
+        ieeeAddr: '0x842e14fffeb2a40e'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 3043
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        stackVersion: 98
+        type: Router
+        zclVersion: 2
+      linkquality: 127
+      power_on_behavior:
+      update:
+        installed_version: 587814449
+        latest_version: 587814449
+        state: idle
+      update_available: false
+      friendly_name: Kök_1
+      supported_features: 44
+      state: 'off'
+    light.kok_2:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode:
+      brightness:
+      color_temp_kelvin:
+      color_temp:
+      hs_color:
+      rgb_color:
+      xy_color:
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0x842e14fffe7dd957'
+        hardwareVersion: 1
+        ieeeAddr: '0x842e14fffe7dd957'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 31478
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        type: Router
+        zclVersion: 2
+      level_config:
+        on_level: previous
+      linkquality: 103
+      power_on_behavior:
+      update:
+        installed_version: 587814449
+        latest_version: 587814449
+        state: idle
+      update_available: false
+      friendly_name: Kök_2
+      supported_features: 44
+      state: 'off'
+    switch.ledlist:
+      device:
+        applicationVersion: 33
+        dateCode: '20211118'
+        friendlyName: '0xbc33acfffe727539'
+        hardwareVersion: 1
+        ieeeAddr: '0xbc33acfffe727539'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: E1603/E1702/E1708
+        networkAddress: 36579
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.089
+        stackVersion: 98
+        type: Router
+        zclVersion: 3
+      linkquality:
+      power_on_behavior: previous
+      update:
+        installed_version: 587765297
+        latest_version: 587765297
+        state: idle
+      update_available: false
+      friendly_name: Ledlist 0xbc33acfffe727539
+      state: 'on'
+    light.ledstrip:
+      min_color_temp_kelvin: 2000
+      max_color_temp_kelvin: 6666
+      min_mireds: 150
+      max_mireds: 500
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode: color_temp
+      brightness: 61
+      color_temp_kelvin: 2020
+      color_temp: 495
+      hs_color:
+      - 30.512
+      - 93.472
+      rgb_color:
+      - 255
+      - 138
+      - 17
+      xy_color:
+      - 0.596
+      - 0.384
+      device:
+        applicationVersion: 0
+        dateCode: '20221220'
+        friendlyName: '0xa4c13810d94b9718'
+        hardwareVersion: 2
+        ieeeAddr: '0xa4c13810d94b9718'
+        manufacturerID: 4687
+        manufacturerName: GLEDOPTO
+        model: GL-C-006P
+        networkAddress: 53637
+        powerSource: Mains (single phase)
+        softwareBuildID: '10951203'
+        stackVersion: 2
+        type: Router
+        zclVersion: 3
+      linkquality:
+      update:
+        installed_version: -1
+        latest_version: -1
+        state: idle
+      update_available: false
+      friendly_name: Ledstrip 0xa4c13810d94b9718
+      supported_features: 44
+      state: 'on'
+    switch.0xa4c138dc8f921e12:
+      child_lock: UNLOCK
+      current: 0
+      device:
+        applicationVersion: 77
+        dateCode: ''
+        friendlyName: '0xa4c138dc8f921e12'
+        hardwareVersion: 1
+        ieeeAddr: '0xa4c138dc8f921e12'
+        manufacturerID: 4417
+        manufacturerName: _TZ3000_gjnozsaz
+        model: TS011F_plug_1
+        networkAddress: 839
+        powerSource: Mains (single phase)
+        stackVersion: 0
+        type: Router
+        zclVersion: 3
+      energy: 7
+      indicator_mode: off/on
+      linkquality: 247
+      power: 0
+      power_outage_memory: restore
+      update:
+        installed_version: -1
+        latest_version: -1
+        state:
+      update_available:
+      voltage: 232
+      friendly_name: Hallspegeln 0xa4c138dc8f921e12
+      state: 'on'
+    lock.hallspegeln_child_lock:
+      child_lock: UNLOCK
+      current: 0
+      device:
+        applicationVersion: 77
+        dateCode: ''
+        friendlyName: '0xa4c138dc8f921e12'
+        hardwareVersion: 1
+        ieeeAddr: '0xa4c138dc8f921e12'
+        manufacturerID: 4417
+        manufacturerName: _TZ3000_gjnozsaz
+        model: TS011F_plug_1
+        networkAddress: 839
+        powerSource: Mains (single phase)
+        stackVersion: 0
+        type: Router
+        zclVersion: 3
+      energy: 7
+      indicator_mode: off/on
+      linkquality: 247
+      power: 0
+      power_outage_memory: restore
+      update:
+        installed_version: -1
+        latest_version: -1
+        state:
+      update_available:
+      voltage: 232
+      friendly_name: Hallspegeln child lock
+      supported_features: 0
+      state: unlocked
+    select.hallspegeln_indicator_mode:
+      options:
+      - 'off'
+      - off/on
+      - on/off
+      - 'on'
+      child_lock: UNLOCK
+      current: 0
+      device:
+        applicationVersion: 77
+        dateCode: ''
+        friendlyName: '0xa4c138dc8f921e12'
+        hardwareVersion: 1
+        ieeeAddr: '0xa4c138dc8f921e12'
+        manufacturerID: 4417
+        manufacturerName: _TZ3000_gjnozsaz
+        model: TS011F_plug_1
+        networkAddress: 839
+        powerSource: Mains (single phase)
+        stackVersion: 0
+        type: Router
+        zclVersion: 3
+      energy: 7
+      indicator_mode: off/on
+      linkquality: 247
+      power: 0
+      power_outage_memory: restore
+      update:
+        installed_version: -1
+        latest_version: -1
+        state:
+      update_available:
+      voltage: 232
+      friendly_name: Hallspegeln indicator mode
+      state: off/on
+    switch.babylampa:
+      icon: mdi:lightbulb
+      friendly_name: Babylampa
+      state: 'off'
+    light.barskaplampa_0x842e14fffe4171ea:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      effect:
+      color_mode:
+      brightness:
+      device:
+        applicationVersion: 32
+        dateCode: '20181203'
+        friendlyName: '0x842e14fffe4171ea'
+        hardwareVersion: 2
+        ieeeAddr: '0x842e14fffe4171ea'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1836G9
+        networkAddress: 52605
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.093
+        stackVersion: 99
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 587806257
+        latest_version: 587806257
+        state: idle
+      update_available: false
+      friendly_name: Barskåplampa
+      supported_features: 44
+      state: 'off'
+    light.takspottar_badrum:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Takspottar - Badrum
+      supported_features: 0
+      state: 'off'
+    light.ledstrip_bastu_badrum:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Ledstrip bastu - Badrum
+      supported_features: 0
+      state: 'off'
+    light.lampa_over_spegel_badrum:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Lampa över spegel - Badrum
+      supported_features: 0
+      state: 'off'
+    light.spottar_vid_spegel_badrum:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Spottar vid spegel - Badrum
+      supported_features: 0
+      state: 'off'
+    light.ledstrip_0xa4c138e54c3428f5:
+      min_color_temp_kelvin: 2020
+      max_color_temp_kelvin: 6329
+      min_mireds: 158
+      max_mireds: 495
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      - xy
+      effect:
+      color_mode:
+      brightness:
+      color_temp_kelvin:
+      color_temp:
+      hs_color:
+      rgb_color:
+      xy_color:
+      color:
+        x: 0.5016
+        y: 0.4153
+      device:
+        applicationVersion: 1
+        dateCode: '20241017'
+        friendlyName: '0xa4c138e54c3428f5'
+        hardwareVersion: 2
+        ieeeAddr: '0xa4c138e54c3428f5'
+        manufacturerID: 4687
+        manufacturerName: GLEDOPTO
+        model: GL-C-008P
+        networkAddress: 15345
+        powerSource: Mains (single phase)
+        softwareBuildID: '20951203'
+        stackVersion: 2
+        type: Router
+        zclVersion: 3
+      linkquality: 79
+      update:
+        installed_version: -1
+        latest_version: -1
+        state: idle
+      update_available: false
+      friendly_name: Ledstrip
+      supported_features: 44
+      state: 'off'
+  metadata: {}
+- id: '1638823367021'
+  name: testscenario
+  entities:
+    light.vardagsrum1:
+      supported_color_modes:
+      - brightness
+      friendly_name: Vardagsrum1
+      supported_features: 32
+      color_mode: brightness
+      brightness: 254
+      state: 'on'
+  metadata: {}
+- id: '1639983852310'
+  name: Lämna Hemmet
+  entities:
+    light.hall1:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Hall1
+      supported_features: 32
+      state: 'off'
+    light.hall2:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Hall2
+      supported_features: 32
+      state: 'off'
+    light.tvatt1:
+      supported_color_modes:
+      - brightness
+      color_mode: brightness
+      brightness: 254
+      friendly_name: Tvätt1
+      supported_features: 32
+      state: 'on'
+    light.tvatt2:
+      supported_color_modes:
+      - brightness
+      color_mode: brightness
+      brightness: 254
+      friendly_name: Tvätt2
+      supported_features: 32
+      state: 'on'
+    light.tvatt3:
+      supported_color_modes:
+      - brightness
+      color_mode: brightness
+      brightness: 254
+      friendly_name: Tvätt3
+      supported_features: 32
+      state: 'on'
+    light.0xbc33acfffe7a9547:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode:
+      brightness:
+      color_temp_kelvin:
+      color_temp:
+      hs_color:
+      rgb_color:
+      xy_color:
+      device:
+        applicationVersion: 33
+        dateCode: '20190312'
+        friendlyName: '0xbc33acfffe7a9547'
+        hardwareVersion: 1
+        ieeeAddr: '0xbc33acfffe7a9547'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1903C5/LED1835C6
+        networkAddress: 8171
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.087
+        stackVersion: 98
+        type: Router
+        zclVersion: 3
+      level_config:
+        on_level: previous
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 587757105
+        latest_version: 587757105
+        state: idle
+      update_available: false
+      friendly_name: Pianot
+      supported_features: 44
+      state: 'off'
+    light.vardagsrum_1:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode:
+      brightness:
+      color_temp_kelvin:
+      color_temp:
+      hs_color:
+      rgb_color:
+      xy_color:
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0xccccccfffe36bc2f'
+        hardwareVersion: 1
+        ieeeAddr: '0xccccccfffe36bc2f'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 27878
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        stackVersion: 98
+        type: Router
+        zclVersion: 2
+      level_config:
+        on_level: previous
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 587814449
+        latest_version: 587814449
+        state: idle
+      update_available: false
+      friendly_name: Vardagsrum_1
+      supported_features: 44
+      state: 'off'
+    light.vardagsrum_2:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode:
+      brightness:
+      color_temp_kelvin:
+      color_temp:
+      hs_color:
+      rgb_color:
+      xy_color:
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0x14b457fffef68ab5'
+        hardwareVersion: 1
+        ieeeAddr: '0x14b457fffef68ab5'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 48867
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        stackVersion: 98
+        type: Router
+        zclVersion: 2
+      level_config:
+        on_level: previous
+      linkquality: 223
+      power_on_behavior:
+      update:
+        installed_version: 587814449
+        latest_version: 587814449
+        state: idle
+      update_available: false
+      friendly_name: Vardagsrum_2
+      supported_features: 44
+      state: 'off'
+    light.vardagsrum_3:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      effect:
+      color_mode:
+      brightness:
+      device:
+        applicationVersion: 32
+        dateCode: '20181203'
+        friendlyName: '0x842e14fffe8e3534'
+        hardwareVersion: 2
+        ieeeAddr: '0x842e14fffe8e3534'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1836G9
+        networkAddress: 25785
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.093
+        stackVersion: 99
+        type: Router
+        zclVersion: 3
+      level_config:
+        on_level: previous
+      linkquality: 183
+      power_on_behavior:
+      update:
+        installed_version: 587806257
+        latest_version: 587806257
+        state: idle
+      update_available: false
+      friendly_name: Vardagsrum_3
+      supported_features: 44
+      state: 'off'
+    light.vardagsrum_4:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      supported_color_modes:
+      - color_temp
+      - hs
+      color_mode:
+      brightness:
+      color_temp_kelvin:
+      color_temp:
+      hs_color:
+      rgb_color:
+      xy_color:
+      friendly_name: Vardagsrum_4
+      supported_features: 32
+      state: 'off'
+    media_player.vardagsrum_2:
+      device_class: speaker
+      friendly_name: Vardagsrum
+      supported_features: 152461
+      state: 'off'
+    switch.ledslinga:
+      device:
+        applicationVersion: 33
+        dateCode: '20211118'
+        friendlyName: '0x588e81fffe8e38d5'
+        hardwareVersion: 1
+        ieeeAddr: '0x588e81fffe8e38d5'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: E1603/E1702/E1708
+        networkAddress: 36474
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.089
+        stackVersion: 98
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 587765297
+        latest_version: 587765297
+        state: idle
+      update_available: false
+      friendly_name: Ledslinga
+      state: 'off'
+    light.matrum_1:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      effect:
+      color_mode: brightness
+      brightness: 199
+      device:
+        applicationVersion: 16
+        dateCode: '20200826'
+        friendlyName: '0x50325ffffec8d18c'
+        hardwareVersion: 1
+        ieeeAddr: '0x50325ffffec8d18c'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1934G3_E27
+        networkAddress: 58939
+        powerSource: Mains (single phase)
+        softwareBuildID: 1.0.010
+        stackVersion: 103
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 65552
+        latest_version: 16842756
+        state: available
+      update_available: true
+      friendly_name: Matrum_1
+      supported_features: 44
+      state: 'on'
+    light.matrum_2:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      effect:
+      color_mode: brightness
+      brightness: 54
+      device:
+        applicationVersion: 16
+        dateCode: '20200826'
+        friendlyName: '0x50325ffffec8f6df'
+        hardwareVersion: 1
+        ieeeAddr: '0x50325ffffec8f6df'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1934G3_E27
+        networkAddress: 65133
+        powerSource: Mains (single phase)
+        softwareBuildID: 1.0.010
+        stackVersion: 103
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 65552
+        latest_version: 16842756
+        state: available
+      update_available: true
+      friendly_name: Matrum_2
+      supported_features: 44
+      state: 'on'
+    light.kok_1:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode:
+      brightness:
+      color_temp_kelvin:
+      color_temp:
+      hs_color:
+      rgb_color:
+      xy_color:
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0x842e14fffeb2a40e'
+        hardwareVersion: 1
+        ieeeAddr: '0x842e14fffeb2a40e'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 3043
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        stackVersion: 98
+        type: Router
+        zclVersion: 2
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 587814449
+        latest_version: 587814449
+        state: idle
+      update_available: false
+      friendly_name: Kök_1
+      supported_features: 44
+      state: 'off'
+    light.kok_2:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode:
+      brightness:
+      color_temp_kelvin:
+      color_temp:
+      hs_color:
+      rgb_color:
+      xy_color:
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0x842e14fffe7dd957'
+        hardwareVersion: 1
+        ieeeAddr: '0x842e14fffe7dd957'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 31478
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        type: Router
+        zclVersion: 2
+      level_config:
+        on_level: previous
+      linkquality: 167
+      power_on_behavior:
+      update:
+        installed_version: 587814449
+        latest_version: 587814449
+        state: idle
+      update_available: false
+      friendly_name: Kök_2
+      supported_features: 44
+      state: 'off'
+    switch.ledlist:
+      device:
+        applicationVersion: 33
+        dateCode: '20211118'
+        friendlyName: '0xbc33acfffe727539'
+        hardwareVersion: 1
+        ieeeAddr: '0xbc33acfffe727539'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: E1603/E1702/E1708
+        networkAddress: 36579
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.089
+        stackVersion: 98
+        type: Router
+        zclVersion: 3
+      linkquality:
+      power_on_behavior: previous
+      update:
+        installed_version: 587765297
+        latest_version: 587765297
+        state: idle
+      update_available: false
+      friendly_name: Ledlist 0xbc33acfffe727539
+      state: 'on'
+    light.ledstrip:
+      min_color_temp_kelvin: 2000
+      max_color_temp_kelvin: 6666
+      min_mireds: 150
+      max_mireds: 500
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode: color_temp
+      brightness: 120
+      color_temp_kelvin: 2020
+      color_temp: 495
+      hs_color:
+      - 30.512
+      - 93.472
+      rgb_color:
+      - 255
+      - 137
+      - 16
+      xy_color:
+      - 0.597
+      - 0.383
+      device:
+        applicationVersion: 0
+        dateCode: '20221220'
+        friendlyName: '0xa4c13810d94b9718'
+        hardwareVersion: 2
+        ieeeAddr: '0xa4c13810d94b9718'
+        manufacturerID: 4687
+        manufacturerName: GLEDOPTO
+        model: GL-C-006P
+        networkAddress: 40815
+        powerSource: Mains (single phase)
+        softwareBuildID: '10951203'
+        stackVersion: 2
+        type: Router
+        zclVersion: 3
+      linkquality: 111
+      update:
+        installed_version: -1
+        latest_version: -1
+        state: idle
+      update_available: false
+      friendly_name: Ledstrip 0xa4c13810d94b9718
+      supported_features: 44
+      state: 'on'
+    switch.0xa4c138dc8f921e12:
+      child_lock: UNLOCK
+      current: 0
+      device:
+        applicationVersion: 77
+        dateCode: ''
+        friendlyName: '0xa4c138dc8f921e12'
+        hardwareVersion: 1
+        ieeeAddr: '0xa4c138dc8f921e12'
+        manufacturerID: 4417
+        manufacturerName: _TZ3000_gjnozsaz
+        model: TS011F_plug_1
+        networkAddress: 839
+        powerSource: Mains (single phase)
+        stackVersion: 0
+        type: Router
+        zclVersion: 3
+      energy: 2.07
+      indicator_mode: off/on
+      linkquality:
+      power: 0
+      power_outage_memory: restore
+      update:
+        installed_version: -1
+        latest_version: -1
+        state:
+      update_available:
+      voltage: 225
+      friendly_name: Hallspegeln 0xa4c138dc8f921e12
+      state: 'on'
+    lock.hallspegeln_child_lock:
+      child_lock: UNLOCK
+      current: 0
+      device:
+        applicationVersion: 77
+        dateCode: ''
+        friendlyName: '0xa4c138dc8f921e12'
+        hardwareVersion: 1
+        ieeeAddr: '0xa4c138dc8f921e12'
+        manufacturerID: 4417
+        manufacturerName: _TZ3000_gjnozsaz
+        model: TS011F_plug_1
+        networkAddress: 839
+        powerSource: Mains (single phase)
+        stackVersion: 0
+        type: Router
+        zclVersion: 3
+      energy: 2.07
+      indicator_mode: off/on
+      linkquality:
+      power: 0
+      power_outage_memory: restore
+      update:
+        installed_version: -1
+        latest_version: -1
+        state:
+      update_available:
+      voltage: 225
+      friendly_name: Hallspegeln child lock
+      supported_features: 0
+      state: unlocked
+    select.hallspegeln_indicator_mode:
+      options:
+      - 'off'
+      - off/on
+      - on/off
+      - 'on'
+      child_lock: UNLOCK
+      current: 0
+      device:
+        applicationVersion: 77
+        dateCode: ''
+        friendlyName: '0xa4c138dc8f921e12'
+        hardwareVersion: 1
+        ieeeAddr: '0xa4c138dc8f921e12'
+        manufacturerID: 4417
+        manufacturerName: _TZ3000_gjnozsaz
+        model: TS011F_plug_1
+        networkAddress: 839
+        powerSource: Mains (single phase)
+        stackVersion: 0
+        type: Router
+        zclVersion: 3
+      energy: 2.07
+      indicator_mode: off/on
+      linkquality:
+      power: 0
+      power_outage_memory: restore
+      update:
+        installed_version: -1
+        latest_version: -1
+        state:
+      update_available:
+      voltage: 225
+      friendly_name: Hallspegeln indicator mode
+      state: off/on
+    switch.babylampa:
+      friendly_name: Babylampa
+      state: 'off'
+    light.barskaplampa_0x842e14fffe4171ea:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      effect:
+      color_mode:
+      brightness:
+      device:
+        applicationVersion: 32
+        dateCode: '20181203'
+        friendlyName: '0x842e14fffe4171ea'
+        hardwareVersion: 2
+        ieeeAddr: '0x842e14fffe4171ea'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1836G9
+        networkAddress: 548
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.093
+        stackVersion: 99
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 587806257
+        latest_version: 587806257
+        state: idle
+      update_available: false
+      friendly_name: Barskåplampa
+      supported_features: 44
+      state: 'off'
+  metadata:
+    light.barskaplampa_0x842e14fffe4171ea:
+      entity_only: true
+- id: '1640095374850'
+  name: Tänd huset
+  entities:
+    light.hall1:
+      supported_color_modes:
+      - brightness
+      color_mode: brightness
+      brightness: 128
+      friendly_name: Hall1
+      supported_features: 32
+      state: 'on'
+    light.hall2:
+      supported_color_modes:
+      - brightness
+      color_mode: brightness
+      brightness: 128
+      friendly_name: Hall2
+      supported_features: 32
+      state: 'on'
+    light.tvatt1:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Tvätt1
+      supported_features: 32
+      state: 'off'
+    light.tvatt2:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Tvätt2
+      supported_features: 32
+      state: 'off'
+    light.tvatt3:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Tvätt3
+      supported_features: 32
+      state: 'off'
+    light.0xbc33acfffe7a9547:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode: color_temp
+      brightness: 134
+      color_temp_kelvin: 2570
+      color_temp: 389
+      hs_color:
+      - 28.696
+      - 70.045
+      rgb_color:
+      - 255
+      - 162
+      - 76
+      xy_color:
+      - 0.539
+      - 0.389
+      device:
+        applicationVersion: 33
+        dateCode: '20190312'
+        friendlyName: '0xbc33acfffe7a9547'
+        hardwareVersion: 1
+        ieeeAddr: '0xbc33acfffe7a9547'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1903C5/LED1835C6
+        networkAddress: 29527
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.087
+        stackVersion: 98
+        type: Router
+        zclVersion: 3
+      level_config:
+        on_level: previous
+      linkquality: 239
+      power_on_behavior:
+      update:
+        installed_version: 587757105
+        latest_version: 587757105
+        state: idle
+      update_available: false
+      friendly_name: Pianot
+      supported_features: 44
+      state: 'on'
+    light.vardagsrum_1:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode: color_temp
+      brightness: 89
+      color_temp_kelvin: 2747
+      color_temp: 364
+      hs_color:
+      - 28.295
+      - 64.242
+      rgb_color:
+      - 255
+      - 168
+      - 91
+      xy_color:
+      - 0.521
+      - 0.387
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0xccccccfffe36bc2f'
+        hardwareVersion: 1
+        ieeeAddr: '0xccccccfffe36bc2f'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 27878
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        stackVersion: 98
+        type: Router
+        zclVersion: 2
+      level_config:
+        on_level: previous
+      linkquality: 247
+      power_on_behavior:
+      update:
+        installed_version: 587814449
+        latest_version: 587814449
+        state: idle
+      update_available: false
+      friendly_name: Vardagsrum_1
+      supported_features: 44
+      state: 'on'
+    light.vardagsrum_2:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode: color_temp
+      brightness: 87
+      color_temp_kelvin: 2624
+      color_temp: 381
+      hs_color:
+      - 28.567
+      - 68.208
+      rgb_color:
+      - 255
+      - 164
+      - 81
+      xy_color:
+      - 0.533
+      - 0.389
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0x14b457fffef68ab5'
+        hardwareVersion: 1
+        ieeeAddr: '0x14b457fffef68ab5'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 51682
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        stackVersion: 98
+        type: Router
+        zclVersion: 2
+      level_config:
+        on_level: previous
+      linkquality: 215
+      power_on_behavior:
+      update:
+        installed_version: 587814449
+        latest_version: 587814449
+        state: idle
+      update_available: false
+      friendly_name: Vardagsrum_2
+      supported_features: 44
+      state: 'on'
+    light.vardagsrum_3:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      effect:
+      color_mode: brightness
+      brightness: 89
+      device:
+        applicationVersion: 32
+        dateCode: '20181203'
+        friendlyName: '0x842e14fffe8e3534'
+        hardwareVersion: 2
+        ieeeAddr: '0x842e14fffe8e3534'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1836G9
+        networkAddress: 25242
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.093
+        stackVersion: 99
+        type: Router
+        zclVersion: 3
+      level_config:
+        on_level: previous
+      linkquality: 159
+      power_on_behavior:
+      update:
+        installed_version: 587806257
+        latest_version: 587806257
+        state: idle
+      update_available: false
+      friendly_name: Vardagsrum_3
+      supported_features: 44
+      state: 'on'
+    light.vardagsrum_4:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      supported_color_modes:
+      - color_temp
+      - hs
+      color_mode: hs
+      brightness: 76
+      color_temp_kelvin:
+      color_temp:
+      hs_color:
+      - 30.422
+      - 64.704
+      rgb_color:
+      - 255
+      - 174
+      - 90
+      xy_color:
+      - 0.515
+      - 0.394
+      friendly_name: Vardagsrum_4
+      supported_features: 32
+      state: 'on'
+    switch.ledslinga:
+      device:
+        applicationVersion: 33
+        dateCode: '20211118'
+        friendlyName: '0x588e81fffe8e38d5'
+        hardwareVersion: 1
+        ieeeAddr: '0x588e81fffe8e38d5'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: E1603/E1702/E1708
+        networkAddress: 11819
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.089
+        stackVersion: 98
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 587765297
+        latest_version: 587765297
+        state: idle
+      update_available: false
+      friendly_name: Ledslinga
+      state: 'on'
+    light.matrum_1:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      effect:
+      color_mode: brightness
+      brightness: 195
+      device:
+        applicationVersion: 16
+        dateCode: '20200826'
+        friendlyName: '0x50325ffffec8d18c'
+        hardwareVersion: 1
+        ieeeAddr: '0x50325ffffec8d18c'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1934G3_E27
+        networkAddress: 58939
+        powerSource: Mains (single phase)
+        softwareBuildID: 1.0.010
+        stackVersion: 103
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 65552
+        latest_version: 16842756
+        state: available
+      update_available: true
+      friendly_name: Matrum_1
+      supported_features: 44
+      state: 'on'
+    light.matrum_2:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      effect:
+      color_mode: brightness
+      brightness: 54
+      device:
+        applicationVersion: 16
+        dateCode: '20200826'
+        friendlyName: '0x50325ffffec8f6df'
+        hardwareVersion: 1
+        ieeeAddr: '0x50325ffffec8f6df'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1934G3_E27
+        networkAddress: 65133
+        powerSource: Mains (single phase)
+        softwareBuildID: 1.0.010
+        stackVersion: 103
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 65552
+        latest_version: 16842756
+        state: available
+      update_available: true
+      friendly_name: Matrum_2
+      supported_features: 44
+      state: 'on'
+    light.kok_1:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode: color_temp
+      brightness: 184
+      color_temp_kelvin: 2398
+      color_temp: 417
+      hs_color:
+      - 29.157
+      - 76.348
+      rgb_color:
+      - 255
+      - 155
+      - 60
+      xy_color:
+      - 0.557
+      - 0.39
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0x842e14fffeb2a40e'
+        hardwareVersion: 1
+        ieeeAddr: '0x842e14fffeb2a40e'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 3043
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        stackVersion: 98
+        type: Router
+        zclVersion: 2
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 587814449
+        latest_version: 587814449
+        state: idle
+      update_available: false
+      friendly_name: Kök_1
+      supported_features: 44
+      state: 'on'
+    light.kok_2:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode: color_temp
+      brightness: 100
+      color_temp_kelvin: 2481
+      color_temp: 403
+      hs_color:
+      - 28.925
+      - 73.215
+      rgb_color:
+      - 255
+      - 158
+      - 68
+      xy_color:
+      - 0.549
+      - 0.389
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0x842e14fffe7dd957'
+        hardwareVersion: 1
+        ieeeAddr: '0x842e14fffe7dd957'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 31478
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        type: Router
+        zclVersion: 2
+      level_config:
+        on_level: previous
+      linkquality: 159
+      power_on_behavior:
+      update:
+        installed_version: 587814449
+        latest_version: 587814449
+        state: idle
+      update_available: false
+      friendly_name: Kök_2
+      supported_features: 44
+      state: 'on'
+    switch.ledlist:
+      device:
+        applicationVersion: 33
+        dateCode: '20211118'
+        friendlyName: '0xbc33acfffe727539'
+        hardwareVersion: 1
+        ieeeAddr: '0xbc33acfffe727539'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: E1603/E1702/E1708
+        networkAddress: 36579
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.089
+        stackVersion: 98
+        type: Router
+        zclVersion: 3
+      linkquality:
+      power_on_behavior: previous
+      update:
+        installed_version: 587765297
+        latest_version: 587765297
+        state: idle
+      update_available: false
+      friendly_name: Ledlist 0xbc33acfffe727539
+      state: 'on'
+    script.visa_elpriset:
+      last_triggered: '2025-12-06T20:57:38.489030+00:00'
+      mode: single
+      current: 0
+      friendly_name: Visa elpriset
+      state: 'off'
+    light.ledstrip:
+      min_color_temp_kelvin: 2000
+      max_color_temp_kelvin: 6666
+      min_mireds: 150
+      max_mireds: 500
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode: color_temp
+      brightness: 61
+      color_temp_kelvin: 2020
+      color_temp: 495
+      hs_color:
+      - 30.512
+      - 93.472
+      rgb_color:
+      - 255
+      - 138
+      - 17
+      xy_color:
+      - 0.596
+      - 0.384
+      device:
+        applicationVersion: 0
+        dateCode: '20221220'
+        friendlyName: '0xa4c13810d94b9718'
+        hardwareVersion: 2
+        ieeeAddr: '0xa4c13810d94b9718'
+        manufacturerID: 4687
+        manufacturerName: GLEDOPTO
+        model: GL-C-006P
+        networkAddress: 22882
+        powerSource: Mains (single phase)
+        softwareBuildID: '10951203'
+        stackVersion: 2
+        type: Router
+        zclVersion: 3
+      linkquality: 71
+      update:
+        installed_version: -1
+        latest_version: -1
+        state: idle
+      update_available: false
+      friendly_name: Ledstrip 0xa4c13810d94b9718
+      supported_features: 44
+      state: 'on'
+    switch.babylampa:
+      icon: mdi:lightbulb
+      friendly_name: Babylampa
+      state: 'on'
+    light.barskaplampa_0x842e14fffe4171ea:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      effect:
+      color_mode: brightness
+      brightness: 112
+      device:
+        applicationVersion: 32
+        dateCode: '20181203'
+        friendlyName: '0x842e14fffe4171ea'
+        hardwareVersion: 2
+        ieeeAddr: '0x842e14fffe4171ea'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1836G9
+        networkAddress: 6167
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.093
+        stackVersion: 99
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 587806257
+        latest_version: 587806257
+        state: idle
+      update_available: false
+      friendly_name: Barskåplampa
+      supported_features: 44
+      state: 'on'
+    switch.diskbanken:
+      icon: mdi:lightbulb
+      friendly_name: Diskbänken
+      state: 'on'
+    light.ledstrip_0xa4c138e54c3428f5:
+      min_color_temp_kelvin: 2020
+      max_color_temp_kelvin: 6329
+      min_mireds: 158
+      max_mireds: 495
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      - xy
+      effect:
+      color_mode: color_temp
+      brightness: 64
+      color_temp_kelvin: 2242
+      color_temp: 446
+      hs_color:
+      - 29.65
+      - 82.775
+      rgb_color:
+      - 255
+      - 148
+      - 44
+      xy_color:
+      - 0.574
+      - 0.388
+      color:
+        x: 0.5016
+        y: 0.4153
+      device:
+        applicationVersion: 1
+        dateCode: '20241017'
+        friendlyName: '0xa4c138e54c3428f5'
+        hardwareVersion: 2
+        ieeeAddr: '0xa4c138e54c3428f5'
+        manufacturerID: 4687
+        manufacturerName: GLEDOPTO
+        model: GL-C-008P
+        networkAddress: 27215
+        powerSource: Mains (single phase)
+        softwareBuildID: '20951203'
+        stackVersion: 2
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      update:
+        installed_version: -1
+        latest_version: -1
+        state: idle
+      update_available: false
+      friendly_name: Ledstrip
+      supported_features: 44
+      state: 'on'
+    light.fonster:
+      supported_color_modes:
+      - onoff
+      color_mode: onoff
+      friendly_name: Fönster
+      supported_features: 0
+      state: 'on'
+  metadata:
+    light.0xbc33acfffe7a9547:
+      entity_only: true
+    script.visa_elpriset:
+      entity_only: true
+    light.barskaplampa_0x842e14fffe4171ea:
+      entity_only: true
+    light.fonster:
+      entity_only: true
+- id: '1645329103945'
+  name: Släck huset
+  entities:
+    light.hall1:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Hall1
+      supported_features: 32
+      state: 'off'
+    light.hall2:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Hall2
+      supported_features: 32
+      state: 'off'
+    light.tvatt1:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Tvätt1
+      supported_features: 32
+      state: 'off'
+    light.tvatt2:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Tvätt2
+      supported_features: 32
+      state: 'off'
+    light.tvatt3:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Tvätt3
+      supported_features: 32
+      state: 'off'
+    light.0xbc33acfffe7a9547:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode:
+      brightness:
+      color_temp_kelvin:
+      color_temp:
+      hs_color:
+      rgb_color:
+      xy_color:
+      device:
+        applicationVersion: 33
+        dateCode: '20190312'
+        friendlyName: '0xbc33acfffe7a9547'
+        hardwareVersion: 1
+        ieeeAddr: '0xbc33acfffe7a9547'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1903C5/LED1835C6
+        networkAddress: 29527
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.087
+        stackVersion: 98
+        type: Router
+        zclVersion: 3
+      level_config:
+        on_level: previous
+      linkquality: 239
+      power_on_behavior:
+      update:
+        installed_version: 587757105
+        latest_version: 587757105
+        state: idle
+      update_available: false
+      friendly_name: Pianot
+      supported_features: 44
+      state: 'off'
+    light.vardagsrum_1:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode:
+      brightness:
+      color_temp_kelvin:
+      color_temp:
+      hs_color:
+      rgb_color:
+      xy_color:
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0xccccccfffe36bc2f'
+        hardwareVersion: 1
+        ieeeAddr: '0xccccccfffe36bc2f'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 27878
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        stackVersion: 98
+        type: Router
+        zclVersion: 2
+      level_config:
+        on_level: previous
+      linkquality: 239
+      power_on_behavior:
+      update:
+        installed_version: 587814449
+        latest_version: 587814449
+        state: idle
+      update_available: false
+      friendly_name: Vardagsrum_1
+      supported_features: 44
+      state: 'off'
+    light.vardagsrum_2:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode:
+      brightness:
+      color_temp_kelvin:
+      color_temp:
+      hs_color:
+      rgb_color:
+      xy_color:
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0x14b457fffef68ab5'
+        hardwareVersion: 1
+        ieeeAddr: '0x14b457fffef68ab5'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 51682
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        stackVersion: 98
+        type: Router
+        zclVersion: 2
+      level_config:
+        on_level: previous
+      linkquality: 215
+      power_on_behavior:
+      update:
+        installed_version: 587814449
+        latest_version: 587814449
+        state: idle
+      update_available: false
+      friendly_name: Vardagsrum_2
+      supported_features: 44
+      state: 'off'
+    light.vardagsrum_3:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      effect:
+      color_mode:
+      brightness:
+      device:
+        applicationVersion: 32
+        dateCode: '20181203'
+        friendlyName: '0x842e14fffe8e3534'
+        hardwareVersion: 2
+        ieeeAddr: '0x842e14fffe8e3534'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1836G9
+        networkAddress: 25242
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.093
+        stackVersion: 99
+        type: Router
+        zclVersion: 3
+      level_config:
+        on_level: previous
+      linkquality: 151
+      power_on_behavior:
+      update:
+        installed_version: 587806257
+        latest_version: 587806257
+        state: idle
+      update_available: false
+      friendly_name: Vardagsrum_3
+      supported_features: 44
+      state: 'off'
+    light.vardagsrum_4:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      supported_color_modes:
+      - color_temp
+      - hs
+      color_mode:
+      brightness:
+      color_temp_kelvin:
+      color_temp:
+      hs_color:
+      rgb_color:
+      xy_color:
+      friendly_name: Vardagsrum_4
+      supported_features: 32
+      state: 'off'
+    switch.ledslinga:
+      device:
+        applicationVersion: 33
+        dateCode: '20211118'
+        friendlyName: '0x588e81fffe8e38d5'
+        hardwareVersion: 1
+        ieeeAddr: '0x588e81fffe8e38d5'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: E1603/E1702/E1708
+        networkAddress: 11819
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.089
+        stackVersion: 98
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 587765297
+        latest_version: 587765297
+        state: idle
+      update_available: false
+      friendly_name: Ledslinga
+      state: 'off'
+    light.matrum_1:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      effect:
+      color_mode: brightness
+      brightness: 195
+      device:
+        applicationVersion: 16
+        dateCode: '20200826'
+        friendlyName: '0x50325ffffec8d18c'
+        hardwareVersion: 1
+        ieeeAddr: '0x50325ffffec8d18c'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1934G3_E27
+        networkAddress: 58939
+        powerSource: Mains (single phase)
+        softwareBuildID: 1.0.010
+        stackVersion: 103
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 65552
+        latest_version: 16842756
+        state: available
+      update_available: true
+      friendly_name: Matrum_1
+      supported_features: 44
+      state: 'on'
+    light.matrum_2:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      effect:
+      color_mode: brightness
+      brightness: 54
+      device:
+        applicationVersion: 16
+        dateCode: '20200826'
+        friendlyName: '0x50325ffffec8f6df'
+        hardwareVersion: 1
+        ieeeAddr: '0x50325ffffec8f6df'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1934G3_E27
+        networkAddress: 65133
+        powerSource: Mains (single phase)
+        softwareBuildID: 1.0.010
+        stackVersion: 103
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 65552
+        latest_version: 16842756
+        state: available
+      update_available: true
+      friendly_name: Matrum_2
+      supported_features: 44
+      state: 'on'
+    light.kok_1:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode:
+      brightness:
+      color_temp_kelvin:
+      color_temp:
+      hs_color:
+      rgb_color:
+      xy_color:
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0x842e14fffeb2a40e'
+        hardwareVersion: 1
+        ieeeAddr: '0x842e14fffeb2a40e'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 3043
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        stackVersion: 98
+        type: Router
+        zclVersion: 2
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 587814449
+        latest_version: 587814449
+        state: idle
+      update_available: false
+      friendly_name: Kök_1
+      supported_features: 44
+      state: 'off'
+    light.kok_2:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode: color_temp
+      brightness: 100
+      color_temp_kelvin: 2481
+      color_temp: 403
+      hs_color:
+      - 28.925
+      - 73.215
+      rgb_color:
+      - 255
+      - 158
+      - 68
+      xy_color:
+      - 0.549
+      - 0.389
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0x842e14fffe7dd957'
+        hardwareVersion: 1
+        ieeeAddr: '0x842e14fffe7dd957'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 31478
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        type: Router
+        zclVersion: 2
+      level_config:
+        on_level: previous
+      linkquality: 183
+      power_on_behavior:
+      update:
+        installed_version: 587814449
+        latest_version: 587814449
+        state: idle
+      update_available: false
+      friendly_name: Kök_2
+      supported_features: 44
+      state: 'on'
+    switch.ledlist:
+      device:
+        applicationVersion: 33
+        dateCode: '20211118'
+        friendlyName: '0xbc33acfffe727539'
+        hardwareVersion: 1
+        ieeeAddr: '0xbc33acfffe727539'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: E1603/E1702/E1708
+        networkAddress: 36579
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.089
+        stackVersion: 98
+        type: Router
+        zclVersion: 3
+      linkquality:
+      power_on_behavior: previous
+      update:
+        installed_version: 587765297
+        latest_version: 587765297
+        state: idle
+      update_available: false
+      friendly_name: Ledlist 0xbc33acfffe727539
+      state: 'on'
+    light.ledstrip:
+      min_color_temp_kelvin: 2000
+      max_color_temp_kelvin: 6666
+      min_mireds: 150
+      max_mireds: 500
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode:
+      brightness:
+      color_temp_kelvin:
+      color_temp:
+      hs_color:
+      rgb_color:
+      xy_color:
+      device:
+        applicationVersion: 0
+        dateCode: '20221220'
+        friendlyName: '0xa4c13810d94b9718'
+        hardwareVersion: 2
+        ieeeAddr: '0xa4c13810d94b9718'
+        manufacturerID: 4687
+        manufacturerName: GLEDOPTO
+        model: GL-C-006P
+        networkAddress: 22882
+        powerSource: Mains (single phase)
+        softwareBuildID: '10951203'
+        stackVersion: 2
+        type: Router
+        zclVersion: 3
+      linkquality: 79
+      update:
+        installed_version: -1
+        latest_version: -1
+        state: idle
+      update_available: false
+      friendly_name: Ledstrip 0xa4c13810d94b9718
+      supported_features: 44
+      state: 'off'
+    switch.0xa4c138dc8f921e12:
+      child_lock: UNLOCK
+      current: 0.05
+      device:
+        applicationVersion: 77
+        dateCode: ''
+        friendlyName: '0xa4c138dc8f921e12'
+        hardwareVersion: 1
+        ieeeAddr: '0xa4c138dc8f921e12'
+        manufacturerID: 4417
+        manufacturerName: _TZ3000_gjnozsaz
+        model: TS011F_plug_1
+        networkAddress: 52096
+        powerSource: Mains (single phase)
+        stackVersion: 0
+        type: Router
+        zclVersion: 3
+      energy: 40.24
+      indicator_mode: off/on
+      linkquality: 183
+      power: 7
+      power_outage_memory: restore
+      update:
+        installed_version: -1
+        latest_version: -1
+        state:
+      update_available:
+      voltage: 226
+      friendly_name: Trädet 0xa4c138dc8f921e12
+      state: 'on'
+    lock.hallspegeln_child_lock:
+      child_lock: UNLOCK
+      current: 0.05
+      device:
+        applicationVersion: 77
+        dateCode: ''
+        friendlyName: '0xa4c138dc8f921e12'
+        hardwareVersion: 1
+        ieeeAddr: '0xa4c138dc8f921e12'
+        manufacturerID: 4417
+        manufacturerName: _TZ3000_gjnozsaz
+        model: TS011F_plug_1
+        networkAddress: 52096
+        powerSource: Mains (single phase)
+        stackVersion: 0
+        type: Router
+        zclVersion: 3
+      energy: 40.24
+      indicator_mode: off/on
+      linkquality: 183
+      power: 7
+      power_outage_memory: restore
+      update:
+        installed_version: -1
+        latest_version: -1
+        state:
+      update_available:
+      voltage: 226
+      friendly_name: Trädet child lock
+      supported_features: 0
+      state: unlocked
+    select.hallspegeln_indicator_mode:
+      options:
+      - 'off'
+      - off/on
+      - on/off
+      - 'on'
+      child_lock: UNLOCK
+      current: 0.05
+      device:
+        applicationVersion: 77
+        dateCode: ''
+        friendlyName: '0xa4c138dc8f921e12'
+        hardwareVersion: 1
+        ieeeAddr: '0xa4c138dc8f921e12'
+        manufacturerID: 4417
+        manufacturerName: _TZ3000_gjnozsaz
+        model: TS011F_plug_1
+        networkAddress: 52096
+        powerSource: Mains (single phase)
+        stackVersion: 0
+        type: Router
+        zclVersion: 3
+      energy: 40.24
+      indicator_mode: off/on
+      linkquality: 183
+      power: 7
+      power_outage_memory: restore
+      update:
+        installed_version: -1
+        latest_version: -1
+        state:
+      update_available:
+      voltage: 226
+      friendly_name: Trädet indicator mode
+      state: off/on
+    switch.babylampa:
+      icon: mdi:lightbulb
+      friendly_name: Babylampa
+      state: 'off'
+    light.barskaplampa_0x842e14fffe4171ea:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      effect:
+      color_mode:
+      brightness:
+      device:
+        applicationVersion: 32
+        dateCode: '20181203'
+        friendlyName: '0x842e14fffe4171ea'
+        hardwareVersion: 2
+        ieeeAddr: '0x842e14fffe4171ea'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1836G9
+        networkAddress: 6167
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.093
+        stackVersion: 99
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 587806257
+        latest_version: 587806257
+        state: idle
+      update_available: false
+      friendly_name: Barskåplampa
+      supported_features: 44
+      state: 'off'
+    light.nattljus_badrum:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Nattljus - Badrum
+      supported_features: 0
+      state: 'off'
+    light.takspottar_badrum:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Takspottar - Badrum
+      supported_features: 0
+      state: 'off'
+    light.ledstrip_bastu_badrum:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Ledstrip bastu - Badrum
+      supported_features: 0
+      state: 'off'
+    light.spottar_i_dusch_badrum:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Spottar i dusch - Badrum
+      supported_features: 0
+      state: 'off'
+    light.lampa_over_spegel_badrum:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Lampa över spegel - Badrum
+      supported_features: 0
+      state: 'off'
+    light.spottar_vid_spegel_badrum:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Spottar vid spegel - Badrum
+      supported_features: 0
+      state: 'off'
+    switch.diskbanken:
+      icon: mdi:lightbulb
+      friendly_name: Diskbänken
+      state: 'off'
+    light.ledstrip_0xa4c138e54c3428f5:
+      min_color_temp_kelvin: 2020
+      max_color_temp_kelvin: 6329
+      min_mireds: 158
+      max_mireds: 495
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      - xy
+      effect:
+      color_mode:
+      brightness:
+      color_temp_kelvin:
+      color_temp:
+      hs_color:
+      rgb_color:
+      xy_color:
+      color:
+        x: 0.5016
+        y: 0.4153
+      device:
+        applicationVersion: 1
+        dateCode: '20241017'
+        friendlyName: '0xa4c138e54c3428f5'
+        hardwareVersion: 2
+        ieeeAddr: '0xa4c138e54c3428f5'
+        manufacturerID: 4687
+        manufacturerName: GLEDOPTO
+        model: GL-C-008P
+        networkAddress: 27215
+        powerSource: Mains (single phase)
+        softwareBuildID: '20951203'
+        stackVersion: 2
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      update:
+        installed_version: -1
+        latest_version: -1
+        state: idle
+      update_available: false
+      friendly_name: Ledstrip
+      supported_features: 44
+      state: 'off'
+    light.fonster:
+      supported_color_modes:
+      - onoff
+      color_mode:
+      friendly_name: Fönster
+      supported_features: 0
+      state: 'off'
+  metadata:
+    light.fonster:
+      entity_only: true
+- id: '1650662348510'
+  name: Matbelysning
+  entities:
+    light.matrum_1:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      device:
+        applicationVersion: 16
+        dateCode: '20200826'
+        friendlyName: '0x50325ffffec8d18c'
+        hardwareVersion: 1
+        ieeeAddr: '0x50325ffffec8d18c'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1934G3_E27
+        networkAddress: 58939
+        powerSource: Mains (single phase)
+        softwareBuildID: 1.0.010
+        stackVersion: 103
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 65552
+        latest_version: 69638
+        state: available
+      update_available: true
+      friendly_name: Matrum_1
+      supported_features: 44
+      color_mode: brightness
+      brightness: 199
+      state: 'on'
+    light.matrum_2:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      device:
+        applicationVersion: 16
+        dateCode: '20200826'
+        friendlyName: '0x50325ffffec8f6df'
+        hardwareVersion: 1
+        ieeeAddr: '0x50325ffffec8f6df'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1934G3_E27
+        networkAddress: 65133
+        powerSource: Mains (single phase)
+        softwareBuildID: 1.0.010
+        stackVersion: 103
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 65552
+        latest_version: 69638
+        state: available
+      update_available: true
+      friendly_name: Matrum_2
+      supported_features: 44
+      color_mode: brightness
+      brightness: 54
+      state: 'on'
+  icon: mdi:ceiling-light-multiple
+  metadata: {}
+- id: '1650698095683'
+  name: Släck Matbelysning
+  entities:
+    light.matrum_1:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      friendly_name: Matrum_1
+      supported_features: 44
+      device:
+        applicationVersion: 16
+        dateCode: '20200826'
+        friendlyName: '0x50325ffffec8d18c'
+        hardwareVersion: 1
+        ieeeAddr: '0x50325ffffec8d18c'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1934G3_E27
+        networkAddress: 58939
+        powerSource: Mains (single phase)
+        softwareBuildID: 1.0.010
+        stackVersion: 103
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      update:
+        state: idle
+      update_available: false
+      state: 'off'
+    light.matrum_2:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      friendly_name: Matrum_2
+      supported_features: 44
+      device:
+        applicationVersion: 16
+        dateCode: '20200826'
+        friendlyName: '0x50325ffffec8f6df'
+        hardwareVersion: 1
+        ieeeAddr: '0x50325ffffec8f6df'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1934G3_E27
+        networkAddress: 65133
+        powerSource: Mains (single phase)
+        softwareBuildID: 1.0.010
+        stackVersion: 103
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      update:
+        state: idle
+      update_available: false
+      state: 'off'
+  icon: mdi:ceiling-light-multiple
+  metadata: {}
+- id: '1650743685622'
+  name: Tänd Kökslamporna
+  entities:
+    switch.kok_ledslinga:
+      friendly_name: Kök ledslinga
+      state: 'on'
+    light.kok_1:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0x842e14fffeb2a40e'
+        hardwareVersion: 1
+        ieeeAddr: '0x842e14fffeb2a40e'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 18098
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        stackVersion: 98
+        type: Router
+        zclVersion: 2
+      linkquality: 255
+      power_on_behavior:
+      update:
+        state: idle
+      update_available: false
+      friendly_name: Kök_1
+      supported_features: 44
+      color_mode: color_temp
+      brightness: 152
+      color_temp_kelvin: 2710
+      color_temp: 369
+      hs_color:
+      - 28.373
+      - 65.405
+      rgb_color:
+      - 255
+      - 167
+      - 88
+      xy_color:
+      - 0.524
+      - 0.388
+      state: 'on'
+    light.kok_2:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0x842e14fffe7dd957'
+        hardwareVersion: 1
+        ieeeAddr: '0x842e14fffe7dd957'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 31478
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        type: Router
+        zclVersion: 2
+      linkquality: 255
+      power_on_behavior:
+      update:
+        state:
+      update_available:
+      friendly_name: Kök_2
+      supported_features: 44
+      color_mode: color_temp
+      brightness: 152
+      color_temp_kelvin: 2638
+      color_temp: 379
+      hs_color:
+      - 28.534
+      - 67.741
+      rgb_color:
+      - 255
+      - 164
+      - 82
+      xy_color:
+      - 0.532
+      - 0.388
+      state: 'on'
+  metadata: {}
+- id: '1650743710918'
+  name: Släck Kökslamporna
+  entities:
+    switch.kok_ledslinga:
+      friendly_name: Kök ledslinga
+      state: 'off'
+    light.kok_1:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0x842e14fffeb2a40e'
+        hardwareVersion: 1
+        ieeeAddr: '0x842e14fffeb2a40e'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 18098
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        stackVersion: 98
+        type: Router
+        zclVersion: 2
+      linkquality: 255
+      power_on_behavior:
+      update:
+        state: idle
+      update_available: false
+      friendly_name: Kök_1
+      supported_features: 44
+      state: 'off'
+    light.kok_2:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0x842e14fffe7dd957'
+        hardwareVersion: 1
+        ieeeAddr: '0x842e14fffe7dd957'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 31478
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        type: Router
+        zclVersion: 2
+      linkquality: 255
+      power_on_behavior:
+      update:
+        state:
+      update_available:
+      friendly_name: Kök_2
+      supported_features: 44
+      state: 'off'
+  metadata: {}
+- id: '1651606697218'
+  name: 'Tänd i vardagsrummet '
+  entities:
+    light.vardagsrum_1:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0xccccccfffe36bc2f'
+        hardwareVersion: 1
+        ieeeAddr: '0xccccccfffe36bc2f'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 27878
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        stackVersion: 98
+        type: Router
+        zclVersion: 2
+      linkquality: 231
+      power_on_behavior:
+      update:
+        state: idle
+      update_available: false
+      friendly_name: Vardagsrum_1
+      supported_features: 44
+      color_mode: color_temp
+      brightness: 127
+      color_temp_kelvin: 2202
+      color_temp: 454
+      hs_color:
+      - 29.79
+      - 84.553
+      rgb_color:
+      - 255
+      - 146
+      - 39
+      xy_color:
+      - 0.579
+      - 0.388
+      state: 'on'
+    light.vardagsrum_2:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0x14b457fffef68ab5'
+        hardwareVersion: 1
+        ieeeAddr: '0x14b457fffef68ab5'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 48867
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        stackVersion: 98
+        type: Router
+        zclVersion: 2
+      linkquality: 231
+      power_on_behavior:
+      update:
+        state: idle
+      update_available: false
+      friendly_name: Vardagsrum_2
+      supported_features: 44
+      color_mode: color_temp
+      brightness: 127
+      color_temp_kelvin: 2202
+      color_temp: 454
+      hs_color:
+      - 29.79
+      - 84.553
+      rgb_color:
+      - 255
+      - 146
+      - 39
+      xy_color:
+      - 0.579
+      - 0.388
+      state: 'on'
+    light.vardagsrum_3:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      friendly_name: Vardagsrum_3
+      supported_features: 44
+      device:
+        applicationVersion: 32
+        dateCode: '20181203'
+        friendlyName: '0x842e14fffe8e3534'
+        hardwareVersion: 2
+        ieeeAddr: '0x842e14fffe8e3534'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1836G9
+        networkAddress: 61870
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.093
+        stackVersion: 99
+        type: Router
+        zclVersion: 3
+      linkquality: 223
+      update:
+        state: idle
+      update_available: false
+      color_mode: brightness
+      brightness: 127
+      state: 'on'
+    light.vardagsrum_4:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      friendly_name: Vardagsrum_4
+      supported_features: 44
+      device:
+        applicationVersion: 32
+        dateCode: '20181203'
+        friendlyName: '0x842e14fffe417c29'
+        hardwareVersion: 2
+        ieeeAddr: '0x842e14fffe417c29'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1836G9
+        networkAddress: 64028
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.093
+        stackVersion: 99
+        type: Router
+        zclVersion: 3
+      linkquality: 239
+      update:
+        state: idle
+      update_available: false
+      color_mode: brightness
+      brightness: 127
+      state: 'on'
+  metadata: {}
+- id: '1651606740656'
+  name: Släck i vardagsrummet
+  entities:
+    light.vardagsrum_1:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0xccccccfffe36bc2f'
+        hardwareVersion: 1
+        ieeeAddr: '0xccccccfffe36bc2f'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 27878
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        stackVersion: 98
+        type: Router
+        zclVersion: 2
+      linkquality: 223
+      power_on_behavior:
+      update:
+        state: idle
+      update_available: false
+      friendly_name: Vardagsrum_1
+      supported_features: 44
+      state: 'off'
+    light.vardagsrum_2:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0x14b457fffef68ab5'
+        hardwareVersion: 1
+        ieeeAddr: '0x14b457fffef68ab5'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 48867
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        stackVersion: 98
+        type: Router
+        zclVersion: 2
+      linkquality: 239
+      power_on_behavior:
+      update:
+        state: idle
+      update_available: false
+      friendly_name: Vardagsrum_2
+      supported_features: 44
+      state: 'off'
+    light.vardagsrum_3:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      friendly_name: Vardagsrum_3
+      supported_features: 44
+      device:
+        applicationVersion: 32
+        dateCode: '20181203'
+        friendlyName: '0x842e14fffe8e3534'
+        hardwareVersion: 2
+        ieeeAddr: '0x842e14fffe8e3534'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1836G9
+        networkAddress: 61870
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.093
+        stackVersion: 99
+        type: Router
+        zclVersion: 3
+      linkquality: 231
+      update:
+        state: idle
+      update_available: false
+      state: 'off'
+    light.vardagsrum_4:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      friendly_name: Vardagsrum_4
+      supported_features: 44
+      device:
+        applicationVersion: 32
+        dateCode: '20181203'
+        friendlyName: '0x842e14fffe417c29'
+        hardwareVersion: 2
+        ieeeAddr: '0x842e14fffe417c29'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1836G9
+        networkAddress: 64028
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.093
+        stackVersion: 99
+        type: Router
+        zclVersion: 3
+      linkquality: 239
+      update:
+        state: idle
+      update_available: false
+      state: 'off'
+  metadata: {}
+- id: '1653415047469'
+  name: Kamera borta
+  entities: {}
+  metadata: {}
+- id: '1655298623684'
+  name: Kamera hemma
+  entities:
+    automation.stang_av_kameran:
+      last_triggered:
+      mode: single
+      current: 0
+      id: '1655299745680'
+      friendly_name: Stäng av kameran
+      state: 'on'
+  metadata:
+    automation.stang_av_kameran:
+      entity_only: true
+- id: '1655468438004'
+  name: Stäng av AppleTV
+  entities:
+    media_player.hemmabio:
+      source_list:
+      - App Store
+      - Arcade
+      - balls
+      - Bilder
+      - C More
+      - Datorer
+      - Demolition Derby Crash Racing
+      - discovery+
+      - Disney+
+      - DS photo
+      - DS video
+      - Explorer for Google Photos
+      - FileBrowserTV
+      - Filmer
+      - HBO
+      - HBO Max
+      - Hungry Shark
+      - Infuse
+      - Inställningar
+      - Minion Rush
+      - MUBI
+      - Musik
+      - Netflix
+      - Podcaster
+      - Prime Video
+      - Red Bull TV
+      - Spotify
+      - SVT Play
+      - Sök
+      - Telia Play
+      - Trials Frontier
+      - TV
+      - TV4 Play
+      - Viafree
+      - Viaplay
+      - VLC
+      - YouTube
+      app_id: ''
+      friendly_name: Hemmabio
+      supported_features: 450487
+      state: idle
+    remote.hemmabio:
+      friendly_name: Hemmabio
+      supported_features: 0
+      state: 'on'
+  metadata:
+    media_player.hemmabio:
+      entity_only: false
+    remote.hemmabio:
+      entity_only: false
+- id: '1655470944628'
+  name: Slå på AppleTV
+  entities: {}
+  metadata: {}
+- id: '1693647307342'
+  name: Starta radion
+  entities:
+    script.satt_pa_radion:
+      last_triggered: '2023-09-02T09:39:57.581454+00:00'
+      mode: single
+      current: 0
+      friendly_name: Starta radion
+      state: 'off'
+  metadata:
+    script.satt_pa_radion:
+      entity_only: true
+- id: '1695051711273'
+  name: Öppna garaget
+  entities:
+    script.oppna_garaget:
+      last_triggered: '2023-09-18T09:13:41.308592+00:00'
+      mode: single
+      current: 0
+      friendly_name: Öppna garaget
+      state: 'off'
+  metadata:
+    script.oppna_garaget:
+      entity_only: true
+- id: '1695051743405'
+  name: Stäng garaget
+  entities:
+    script.stang_garaget:
+      last_triggered: '2023-09-18T09:16:24.138662+00:00'
+      mode: single
+      current: 0
+      friendly_name: Stäng garaget
+      state: 'off'
+  metadata:
+    script.stang_garaget:
+      entity_only: true
+- id: '1704197493293'
+  name: Släck huset på kvällen
+  entities:
+    light.hall1:
+      supported_color_modes:
+      - brightness
+      color_mode: brightness
+      brightness: 124
+      friendly_name: Hall1
+      supported_features: 32
+      state: 'on'
+    light.hall2:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Hall2
+      supported_features: 32
+      state: 'off'
+    light.tvatt1:
+      supported_color_modes:
+      - brightness
+      color_mode: brightness
+      brightness: 124
+      friendly_name: Tvätt1
+      supported_features: 32
+      state: 'on'
+    light.tvatt2:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Tvätt2
+      supported_features: 32
+      state: 'off'
+    light.tvatt3:
+      supported_color_modes:
+      - brightness
+      color_mode: brightness
+      brightness: 124
+      friendly_name: Tvätt3
+      supported_features: 32
+      state: 'on'
+    light.0xbc33acfffe7a9547:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode: color_temp
+      brightness: 124
+      color_temp_kelvin: 2202
+      color_temp: 454
+      hs_color:
+      - 29.79
+      - 84.553
+      rgb_color:
+      - 255
+      - 146
+      - 39
+      xy_color:
+      - 0.579
+      - 0.388
+      device:
+        applicationVersion: 33
+        dateCode: '20190312'
+        friendlyName: '0xbc33acfffe7a9547'
+        hardwareVersion: 1
+        ieeeAddr: '0xbc33acfffe7a9547'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1903C5/LED1835C6
+        networkAddress: 42458
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.087
+        stackVersion: 98
+        type: Router
+        zclVersion: 3
+      level_config:
+        on_level: previous
+      linkquality: 191
+      power_on_behavior:
+      update:
+        installed_version: 587757105
+        latest_version: 587757105
+        state: idle
+      update_available: false
+      friendly_name: Pianot
+      supported_features: 44
+      state: 'on'
+    light.vardagsrum_1:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode:
+      brightness:
+      color_temp_kelvin:
+      color_temp:
+      hs_color:
+      rgb_color:
+      xy_color:
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0xccccccfffe36bc2f'
+        hardwareVersion: 1
+        ieeeAddr: '0xccccccfffe36bc2f'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 27878
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        stackVersion: 98
+        type: Router
+        zclVersion: 2
+      level_config:
+        on_level: previous
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 587814449
+        latest_version: 587814449
+        state: idle
+      update_available: false
+      friendly_name: Vardagsrum_1
+      supported_features: 44
+      state: 'off'
+    light.vardagsrum_2:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode: color_temp
+      brightness: 124
+      color_temp_kelvin: 2202
+      color_temp: 454
+      hs_color:
+      - 29.79
+      - 84.553
+      rgb_color:
+      - 255
+      - 146
+      - 39
+      xy_color:
+      - 0.579
+      - 0.388
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0x14b457fffef68ab5'
+        hardwareVersion: 1
+        ieeeAddr: '0x14b457fffef68ab5'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 48867
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        stackVersion: 98
+        type: Router
+        zclVersion: 2
+      level_config:
+        on_level: previous
+      linkquality: 231
+      power_on_behavior:
+      update:
+        installed_version: 587814449
+        latest_version: 587814449
+        state: idle
+      update_available: false
+      friendly_name: Vardagsrum_2
+      supported_features: 44
+      state: 'on'
+    light.vardagsrum_3:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      effect:
+      color_mode: brightness
+      brightness: 124
+      device:
+        applicationVersion: 32
+        dateCode: '20181203'
+        friendlyName: '0x842e14fffe8e3534'
+        hardwareVersion: 2
+        ieeeAddr: '0x842e14fffe8e3534'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1836G9
+        networkAddress: 25785
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.093
+        stackVersion: 99
+        type: Router
+        zclVersion: 3
+      level_config:
+        on_level: previous
+      linkquality: 199
+      power_on_behavior:
+      update:
+        installed_version: 587806257
+        latest_version: 587806257
+        state: idle
+      update_available: false
+      friendly_name: Vardagsrum_3
+      supported_features: 44
+      state: 'on'
+    light.vardagsrum_4:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      supported_color_modes:
+      - color_temp
+      - hs
+      color_mode:
+      brightness:
+      color_temp_kelvin:
+      color_temp:
+      hs_color:
+      rgb_color:
+      xy_color:
+      friendly_name: Vardagsrum_4
+      supported_features: 32
+      state: 'off'
+    switch.ledslinga:
+      device:
+        applicationVersion: 33
+        dateCode: '20211118'
+        friendlyName: '0x588e81fffe8e38d5'
+        hardwareVersion: 1
+        ieeeAddr: '0x588e81fffe8e38d5'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: E1603/E1702/E1708
+        networkAddress: 36474
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.089
+        stackVersion: 98
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 587765297
+        latest_version: 587765297
+        state: idle
+      update_available: false
+      friendly_name: Ledslinga
+      state: 'on'
+    light.matrum_1:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      effect:
+      color_mode: brightness
+      brightness: 199
+      device:
+        applicationVersion: 16
+        dateCode: '20200826'
+        friendlyName: '0x50325ffffec8d18c'
+        hardwareVersion: 1
+        ieeeAddr: '0x50325ffffec8d18c'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1934G3_E27
+        networkAddress: 58939
+        powerSource: Mains (single phase)
+        softwareBuildID: 1.0.010
+        stackVersion: 103
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 65552
+        latest_version: 16842756
+        state: available
+      update_available: true
+      friendly_name: Matrum_1
+      supported_features: 44
+      state: 'on'
+    light.matrum_2:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      effect:
+      color_mode: brightness
+      brightness: 54
+      device:
+        applicationVersion: 16
+        dateCode: '20200826'
+        friendlyName: '0x50325ffffec8f6df'
+        hardwareVersion: 1
+        ieeeAddr: '0x50325ffffec8f6df'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1934G3_E27
+        networkAddress: 65133
+        powerSource: Mains (single phase)
+        softwareBuildID: 1.0.010
+        stackVersion: 103
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 65552
+        latest_version: 16842756
+        state: available
+      update_available: true
+      friendly_name: Matrum_2
+      supported_features: 44
+      state: 'on'
+    light.kok_1:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode:
+      brightness:
+      color_temp_kelvin:
+      color_temp:
+      hs_color:
+      rgb_color:
+      xy_color:
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0x842e14fffeb2a40e'
+        hardwareVersion: 1
+        ieeeAddr: '0x842e14fffeb2a40e'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 3043
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        stackVersion: 98
+        type: Router
+        zclVersion: 2
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 587814449
+        latest_version: 587814449
+        state: idle
+      update_available: false
+      friendly_name: Kök_1
+      supported_features: 44
+      state: 'off'
+    light.kok_2:
+      min_color_temp_kelvin: 2202
+      max_color_temp_kelvin: 4000
+      min_mireds: 250
+      max_mireds: 454
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode: color_temp
+      brightness: 124
+      color_temp_kelvin: 2202
+      color_temp: 454
+      hs_color:
+      - 29.79
+      - 84.553
+      rgb_color:
+      - 255
+      - 146
+      - 39
+      xy_color:
+      - 0.579
+      - 0.388
+      device:
+        applicationVersion: 33
+        dateCode: '20220928'
+        friendlyName: '0x842e14fffe7dd957'
+        hardwareVersion: 1
+        ieeeAddr: '0x842e14fffe7dd957'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1732G11
+        networkAddress: 31478
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.095
+        type: Router
+        zclVersion: 2
+      level_config:
+        on_level: previous
+      linkquality: 191
+      power_on_behavior:
+      update:
+        installed_version: 587814449
+        latest_version: 587814449
+        state: idle
+      update_available: false
+      friendly_name: Kök_2
+      supported_features: 44
+      state: 'on'
+    switch.ledlist:
+      device:
+        applicationVersion: 33
+        dateCode: '20211118'
+        friendlyName: '0xbc33acfffe727539'
+        hardwareVersion: 1
+        ieeeAddr: '0xbc33acfffe727539'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: E1603/E1702/E1708
+        networkAddress: 36579
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.089
+        stackVersion: 98
+        type: Router
+        zclVersion: 3
+      linkquality:
+      power_on_behavior: previous
+      update:
+        installed_version: 587765297
+        latest_version: 587765297
+        state: idle
+      update_available: false
+      friendly_name: Ledlist 0xbc33acfffe727539
+      state: 'on'
+    light.ledstrip:
+      min_color_temp_kelvin: 2000
+      max_color_temp_kelvin: 6666
+      min_mireds: 150
+      max_mireds: 500
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      effect:
+      color_mode: color_temp
+      brightness: 120
+      color_temp_kelvin: 2020
+      color_temp: 495
+      hs_color:
+      - 30.512
+      - 93.472
+      rgb_color:
+      - 255
+      - 138
+      - 17
+      xy_color:
+      - 0.596
+      - 0.384
+      device:
+        applicationVersion: 0
+        dateCode: '20221220'
+        friendlyName: '0xa4c13810d94b9718'
+        hardwareVersion: 2
+        ieeeAddr: '0xa4c13810d94b9718'
+        manufacturerID: 4687
+        manufacturerName: GLEDOPTO
+        model: GL-C-006P
+        networkAddress: 53637
+        powerSource: Mains (single phase)
+        softwareBuildID: '10951203'
+        stackVersion: 2
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      update:
+        installed_version: -1
+        latest_version: -1
+        state: idle
+      update_available: false
+      friendly_name: Ledstrip 0xa4c13810d94b9718
+      supported_features: 44
+      state: 'on'
+    light.husets_lampor:
+      min_color_temp_kelvin: 2000
+      max_color_temp_kelvin: 6666
+      min_mireds: 150
+      max_mireds: 500
+      effect_list:
+      - blink
+      - breathe
+      - channel_change
+      - finish_effect
+      - okay
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      - hs
+      effect:
+      color_mode: color_temp
+      brightness: 124
+      color_temp_kelvin: 2156
+      color_temp: 463
+      hs_color:
+      - 29.958
+      - 86.673
+      rgb_color:
+      - 255
+      - 144
+      - 34
+      xy_color:
+      - 0.583
+      - 0.387
+      entity_id:
+      - light.barskap
+      - light.hall1
+      - light.hall2
+      - light.kok_1
+      - light.kok_2
+      - light.ledslinga
+      - light.ledstrip
+      - light.matrum_1
+      - light.matrum_2
+      - light.0xbc33acfffe7a9547
+      - light.tvatt1
+      - light.tvatt2
+      - light.tvatt3
+      - light.vardagsrum_1
+      - light.vardagsrum_2
+      - light.vardagsrum_3
+      - light.vardagsrum_4
+      icon: mdi:lightbulb-group
+      friendly_name: Husets lampor
+      supported_features: 44
+      state: 'on'
+    switch.babylampa:
+      friendly_name: Babylampa
+      state: 'off'
+    light.barskaplampa_0x842e14fffe4171ea:
+      effect_list:
+      - blink
+      - breathe
+      - okay
+      - channel_change
+      - finish_effect
+      - stop_effect
+      supported_color_modes:
+      - brightness
+      effect:
+      color_mode:
+      brightness:
+      device:
+        applicationVersion: 32
+        dateCode: '20181203'
+        friendlyName: '0x842e14fffe4171ea'
+        hardwareVersion: 2
+        ieeeAddr: '0x842e14fffe4171ea'
+        manufacturerID: 4476
+        manufacturerName: IKEA of Sweden
+        model: LED1836G9
+        networkAddress: 52605
+        powerSource: Mains (single phase)
+        softwareBuildID: 2.3.093
+        stackVersion: 99
+        type: Router
+        zclVersion: 3
+      linkquality: 255
+      power_on_behavior:
+      update:
+        installed_version: 587806257
+        latest_version: 587806257
+        state: idle
+      update_available: false
+      friendly_name: Barskåplampa
+      supported_features: 44
+      state: 'off'
+    switch.diskbanken:
+      friendly_name: Diskbänken
+      state: 'off'
+  metadata:
+    light.husets_lampor:
+      entity_only: true
+    light.barskaplampa_0x842e14fffe4171ea:
+      entity_only: true
+- id: '1737307291765'
+  name: Släck badrum
+  entities:
+    light.nattljus_badrum:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Nattljus - Badrum
+      supported_features: 0
+      state: 'off'
+    light.takspottar_badrum:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Takspottar - Badrum
+      supported_features: 0
+      state: 'off'
+    light.ledstrip_bastu_badrum:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Ledstrip bastu - Badrum
+      supported_features: 0
+      state: 'off'
+    light.lampa_over_spegel_badrum:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Lampa över spegel - Badrum
+      supported_features: 0
+      state: 'off'
+    light.spottar_i_dusch_badrum:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Spottar i dusch - Badrum
+      supported_features: 0
+      state: 'off'
+    light.spottar_vid_spegel_badrum:
+      supported_color_modes:
+      - brightness
+      color_mode:
+      brightness:
+      friendly_name: Spottar vid spegel - Badrum
+      supported_features: 0
+      state: 'off'
+  metadata: {}
+- id: '1737474883479'
+  name: Släck huset2
+  entities:
+    light.husets_lampor:
+      min_color_temp_kelvin: 2000
+      max_color_temp_kelvin: 6666
+      min_mireds: 150
+      max_mireds: 500
+      effect_list:
+      - blink
+      - breathe
+      - channel_change
+      - finish_effect
+      - okay
+      - stop_effect
+      supported_color_modes:
+      - color_temp
+      - hs
+      icon: mdi:lightbulb-group
+      friendly_name: Husets lampor
+      supported_features: 44
+      effect:
+      color_mode: color_temp
+      brightness: 124
+      color_temp_kelvin: 2020
+      color_temp: 495
+      hs_color:
+      - 30.512
+      - 93.472
+      rgb_color:
+      - 255
+      - 138
+      - 17
+      xy_color:
+      - 0.596
+      - 0.384
+      entity_id:
+      - light.barskap
+      - light.hall1
+      - light.hall2
+      - light.kok_1
+      - light.kok_2
+      - light.ledslinga
+      - light.ledstrip
+      - light.matrum_1
+      - light.matrum_2
+      - light.0xbc33acfffe7a9547
+      - light.tvatt1
+      - light.tvatt2
+      - light.tvatt3
+      - light.vardagsrum_1
+      - light.vardagsrum_2
+      - light.vardagsrum_3
+      - light.vardagsrum_4
+      - light.nattljus_badrum
+      - light.takspottar_badrum
+      - light.ledstrip_bastu_badrum
+      - light.lampa_over_spegel_badrum
+      - light.spottar_vid_spegel_badrum
+      - light.spottar_i_dusch_badrum
+      - light.barskaplampa_0x842e14fffe4171ea
+      - light.shelly1_c45bbe769f57
+      state: 'on'
+  metadata:
+    light.husets_lampor:
+      entity_only: true
+- id: '1737574143787'
+  name: Släck huset
+  entities: {}
+  metadata: {}
